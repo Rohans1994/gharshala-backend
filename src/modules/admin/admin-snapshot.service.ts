@@ -429,7 +429,7 @@ export async function buildAdminDashboardSnapshot() {
       title: String(n.title ?? ''),
       message: String(n.message ?? ''),
       priority: String(n.priority || 'info'),
-      createdByName: String(n.created_by_name || 'GharShala Admin'),
+      createdByName: String(n.created_by_name || 'GharShalaHub Admin'),
       createdAt: String(n.created_at ?? new Date().toISOString()),
       readCount: readCountByNotifId.get(String(n.id)) ?? 0,
     }));

@@ -71,31 +71,31 @@ function buildOtpEmail(params: {
   const roleLower = roleLabel.toLowerCase();
   const isReset = params.mode === 'reset';
   const action = isReset
-    ? `reset the password for your GharShala ${roleLower} account`
+    ? `reset the password for your GharShalaHub ${roleLower} account`
     : params.mode === 'signup'
-      ? `complete your GharShala ${roleLower} account sign-up`
-      : `sign in to your GharShala ${roleLower} account`;
+      ? `complete your GharShalaHub ${roleLower} account sign-up`
+      : `sign in to your GharShalaHub ${roleLower} account`;
   const subject = isReset
-    ? `${params.code} is your GharShala ${roleLabel} password reset code`
-    : `${params.code} is your GharShala ${roleLabel} verification code`;
+    ? `${params.code} is your GharShalaHub ${roleLabel} password reset code`
+    : `${params.code} is your GharShalaHub ${roleLabel} verification code`;
 
   const text = [
     `Hello ${params.name},`,
     '',
-    `Your 6-digit GharShala ${isReset ? 'password reset' : 'verification'} code is: ${params.code}`,
+    `Your 6-digit GharShalaHub ${isReset ? 'password reset' : 'verification'} code is: ${params.code}`,
     '',
     `Enter this code to ${action}. It expires in 10 minutes.`,
     '',
     'If you did not request this code, you can safely ignore this email.',
     '',
-    '— GharShala Team',
+    '— GharShalaHub Team',
   ].join('\n');
 
   const html = `
     <div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f7f5f0;padding:32px 16px;color:#1f2937;">
       <div style="max-width:520px;margin:0 auto;background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:32px;">
         <p style="margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#0f766e;">
-          GharShala · ${roleLabel} ${isReset ? 'Password Reset' : 'Verification'}
+          GharShalaHub · ${roleLabel} ${isReset ? 'Password Reset' : 'Verification'}
         </p>
         <h1 style="margin:0 0 16px;font-size:22px;line-height:1.3;color:#111827;">
           ${isReset ? 'Reset your password' : 'Verify your email address'}

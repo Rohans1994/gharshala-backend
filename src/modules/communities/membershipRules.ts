@@ -41,7 +41,7 @@ export const JOIN_BLOCKED_MESSAGES: Record<Exclude<JoinBlockedReason, null>, str
   verify_id: 'Please verify your Government ID before joining a circle. Upload it from your account page.',
   id_pending: 'Your Government ID is being reviewed. You can join circles once our team approves it.',
   id_rejected: 'Your Government ID could not be approved. Please upload a clearer ID from your account page.',
-  removed: 'You were removed from this circle by the GharShala team. Please contact support if this is a mistake.',
+  removed: 'You were removed from this circle by the GharShalaHub team. Please contact support if this is a mistake.',
   blocked: 'Your account is restricted. Please contact support.',
 };
 

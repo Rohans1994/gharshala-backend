@@ -54,7 +54,7 @@ const envSchema = z.object({
   // --- Brevo transactional email (OTP) ---
   BREVO_API_KEY: optionalString,
   BREVO_SENDER_EMAIL: optionalString,
-  BREVO_SENDER_NAME: z.string().default('GharShala'),
+  BREVO_SENDER_NAME: z.string().default('GharShalaHub'),
   BREVO_SMTP_LOGIN: optionalString,
 
   // --- Admin portal ---

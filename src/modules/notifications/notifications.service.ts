@@ -61,7 +61,7 @@ export async function listMyNotifications(auth: VerifiedAccessToken): Promise<Re
     title: String(row.title ?? ''),
     message: String(row.message ?? ''),
     priority: String(row.priority || 'info'),
-    createdByName: String(row.created_by_name || 'GharShala Admin'),
+    createdByName: String(row.created_by_name || 'GharShalaHub Admin'),
     createdAt: String(row.created_at ?? new Date().toISOString()),
     isRead: Boolean(row.is_read),
   }));

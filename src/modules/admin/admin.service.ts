@@ -330,7 +330,7 @@ function mapNotification(row: Record<string, unknown>): AdminNotificationDto {
     title: String(row.title ?? ''),
     message: String(row.message ?? ''),
     priority: String(row.priority ?? 'info'),
-    createdByName: String(row.createdByName || 'GharShala Admin'),
+    createdByName: String(row.createdByName || 'GharShalaHub Admin'),
     createdAt: String(row.createdAt ?? new Date().toISOString()),
     readCount: Number(row.readCount ?? 0),
   };

@@ -279,7 +279,7 @@ export async function setMeetupStatusAsAdmin(params: {
     .from('community_meetups')
     .update(
       params.action === 'cancel'
-        ? { status: 'cancelled', cancelled_reason: params.reason ?? 'Cancelled by the GharShala team', cancelled_by: params.adminLabel, cancelled_at: now, updated_at: now }
+        ? { status: 'cancelled', cancelled_reason: params.reason ?? 'Cancelled by the GharShalaHub team', cancelled_by: params.adminLabel, cancelled_at: now, updated_at: now }
         : { status: 'scheduled', cancelled_reason: null, cancelled_by: null, cancelled_at: null, updated_at: now }
     )
     .eq('id', params.meetupId);
@@ -295,7 +295,7 @@ export async function setMeetupStatusAsAdmin(params: {
         title: params.action === 'cancel' ? `Cancelled: ${m.title}` : `Back on: ${m.title}`,
         body:
           params.action === 'cancel'
-            ? `${formatWhen(String(m.starts_at))} in ${circle.name} was cancelled by the GharShala team${params.reason ? `: ${params.reason}` : '.'}`
+            ? `${formatWhen(String(m.starts_at))} in ${circle.name} was cancelled by the GharShalaHub team${params.reason ? `: ${params.reason}` : '.'}`
             : `${formatWhen(String(m.starts_at))} in ${circle.name} is going ahead. Your RSVP is unchanged.`,
         linkTab: 'meetups' as const,
       }))

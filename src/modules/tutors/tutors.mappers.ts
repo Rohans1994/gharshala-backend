@@ -384,7 +384,7 @@ export function mapTutorRow(row: Row, variant: 'directory' | 'portal', fallbackK
     rates: mapRates(row.rates),
     verifiedOnSource: Boolean(row.verified_on_source),
     adminVerifiedCredentials: Boolean(row.admin_verified_credentials),
-    source: row.source ? String(row.source) : isDirectory ? undefined : 'GharShala Tutor Portal',
+    source: row.source ? String(row.source) : isDirectory ? undefined : 'GharShalaHub Tutor Portal',
     bio: String(row.bio || ''),
     tmaSupport: Boolean(row.tma_support),
     timingBuckets,

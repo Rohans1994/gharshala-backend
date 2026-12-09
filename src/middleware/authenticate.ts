@@ -64,7 +64,7 @@ export function revokeAccessToken(auth: Pick<VerifiedAccessToken, 'jti' | 'exp'>
 type SessionCheck = { ok: true } | { ok: false; error: ApiError };
 
 const blockedError = (who: string) =>
-  ApiError.forbidden(`This ${who} account has been blocked or deactivated by GharShala Admin.`);
+  ApiError.forbidden(`This ${who} account has been blocked or deactivated by GharShalaHub Admin.`);
 
 function isRowBlocked(row: Record<string, unknown>): boolean {
   return Boolean(row.is_blocked) || Boolean(row.deleted_at) || row.is_active === false;

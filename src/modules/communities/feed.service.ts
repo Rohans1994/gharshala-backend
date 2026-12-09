@@ -151,7 +151,7 @@ async function notifyRemoved(params: { authorId: string; circleId: string; circl
       circleId: params.circleId,
       postId: params.postId,
       title: `Your ${params.kind} in ${params.circleName} was removed`,
-      body: `Removed by ${params.by === 'host' ? 'the circle host' : 'the GharShala team'} for not following the community guidelines: “${preview(params.body, 60)}”`,
+      body: `Removed by ${params.by === 'host' ? 'the circle host' : 'the GharShalaHub team'} for not following the community guidelines: “${preview(params.body, 60)}”`,
       linkTab: 'posts',
     },
   ]);
@@ -1048,7 +1048,7 @@ export async function actOnReports(params: {
             ? { status: 'scheduled', cancelled_reason: null, cancelled_by: null, cancelled_at: null, updated_at: now }
             : {
                 status: 'cancelled',
-                cancelled_reason: params.note ?? 'Cancelled by the GharShala team',
+                cancelled_reason: params.note ?? 'Cancelled by the GharShalaHub team',
                 cancelled_by: params.adminLabel,
                 cancelled_at: now,
                 updated_at: now,
@@ -1153,7 +1153,7 @@ async function notifyMeetupCancelledByTeam(meetupId: string, circleId: string, n
       circleId,
       meetupId,
       title: `Cancelled: ${m.title}`,
-      body: `${formatWhen(String(m.starts_at))} was cancelled by the GharShala team${note ? `: ${note}` : '.'}`,
+      body: `${formatWhen(String(m.starts_at))} was cancelled by the GharShalaHub team${note ? `: ${note}` : '.'}`,
       linkTab: 'meetups' as const,
     }))
   );
