@@ -1,0 +1,379 @@
+{
+  "subjectCode": "A102",
+  "sourcePdfUrl": "https://nios.ac.in/media/documents/OBE_SLM/EVS_Level_A_english_medium.pdf",
+  "extractedAt": "2026-12-04T04:47:08.813Z",
+  "pdfPageCount": 183,
+  "coverText": "Open Basic Education (Adult) Environmental Studies Level - A (Equivalent to Class 3) National Institute of Open Schooling A 24-25, Institutional Area, Sector-62, Noida-201309 (U.P.) Website: www.nios.ac.in Toll free no. 18001809393 (A 102)",
+  "edition": "adult",
+  "textSource": "pdf-text",
+  "needsOcr": false,
+  "tocPdfPage": 7,
+  "nonLessonEntries": [
+    {
+      "label": "Assessment Sheet - 1",
+      "printedPage": 58
+    },
+    {
+      "label": "Assessment Sheet - 2",
+      "printedPage": 113
+    },
+    {
+      "label": "Assessment Sheet - 3",
+      "printedPage": 166
+    },
+    {
+      "label": "Sample Question Paper",
+      "printedPage": 169
+    },
+    {
+      "label": "Oral Test",
+      "printedPage": 175
+    }
+  ],
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Concept of Family and Interpersonal Relations",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 1,
+      "pdfStartPage": 9,
+      "pdfEndPage": 22,
+      "objectives": [
+        "The concept of a family",
+        "The importance of relations in a family",
+        "The responsibility of parents (guardians) towards children",
+        "The status of girls and women in the society"
+      ],
+      "sections": [
+        "1.1 What is a Family?",
+        "1.2 Responsibilities of Parents (Guardians)",
+        "1.3 The Status of Girls and Women in the Society",
+        "1.4 Measures for Raising Status of Women in the Society",
+        "1.5 Respect for Elders",
+        "1.6 Respect for Physically and Mentally Challenged People"
+      ],
+      "officialActivities": [
+        {
+          "kind": "Let's do and learn",
+          "text": "1. Listen to the childhood instance of an elder and write it in your own words.",
+          "pdfPage": 21,
+          "printedPage": 13
+        }
+      ],
+      "exerciseQuestionCount": 7
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Our Social Environment",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 15,
+      "pdfStartPage": 23,
+      "pdfEndPage": 40,
+      "objectives": [
+        "What are the different professions around us?",
+        "We should respect people associated with every profession",
+        "Who are the public services around us?",
+        "What is the role of family, neighbourhood and community in the development of society?"
+      ],
+      "sections": [
+        "2.1 The Professions in our Neighbourhood",
+        "2.2 Why has this change come about?",
+        "2.3 Respect of People associated with Neighbourhood",
+        "2.4 Public Services Around Us",
+        "2.5 Role of Family, Neighbourhood and Community in the"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 9
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Our Festivals",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 33,
+      "pdfStartPage": 41,
+      "pdfEndPage": 52,
+      "objectives": [
+        "Festivals celebrated in different parts of the country",
+        "Festivals of different religions",
+        "Our national festivals"
+      ],
+      "sections": [
+        "3.1 Makara Sankranti",
+        "3.2 Holi",
+        "3.3 Eid-ul-Fitr",
+        "3.4 Guruparva (Guru Nanak Jayanti)",
+        "3.5 Durga puja and Dashahra",
+        "3.6 Deepawali",
+        "3.7 Christmas",
+        "3.8 Some Other Festivals",
+        "3.9 National Festivals"
+      ],
+      "officialActivities": [
+        {
+          "kind": "Let’s do and learn",
+          "text": "1. Try to tell us any one bad habit on a festival - like smoking, chewing of tobacco, drinking of alcohol, etc. 2. Clean the neighbourhood and the village with the help of villagers and people of neighbourhood on every festival.",
+          "pdfPage": 52,
+          "printedPage": 44
+        }
+      ],
+      "exerciseQuestionCount": 3
+    },
+    {
+      "lessonNumber": 4,
+      "title": "The Environment",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 45,
+      "pdfStartPage": 53,
+      "pdfEndPage": 65,
+      "objectives": [
+        "The meaning of Environment",
+        "Environments at different places",
+        "Physical and Biological Environments",
+        "Living Organisms - Plants and Animals",
+        "Non-Living Things - Natural and Man Made"
+      ],
+      "sections": [
+        "4.1 Meaning of Environment",
+        "4.2 Environments of Different Places",
+        "4.3 Living Things - Plants and Trees, Animals and Other",
+        "4.4 Non-Living Things",
+        "4.5 Identification of Common Plants and Animals"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 17
+    },
+    {
+      "lessonNumber": 5,
+      "title": "Conservation of Environment",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 61,
+      "pdfStartPage": 69,
+      "pdfEndPage": 88,
+      "objectives": [
+        "Useful animals and their care",
+        "Main parts of plants and uses of plants",
+        "Food chain and food web",
+        "How to conserve the environment",
+        "How to conserve water"
+      ],
+      "sections": [
+        "5.1 Useful Animals and their care",
+        "5.2 Looking after Animals",
+        "5.3 Parts of Plants and their uses",
+        "5.4 Food Chain and Food Web",
+        "5.5 Balance in Nature",
+        "5.6 Conservation of Environment",
+        "5.7 Conservation of Forests",
+        "5.8 Conservation of Water"
+      ],
+      "officialActivities": [
+        {
+          "kind": "Let’s do and learn",
+          "text": "i. With the help of other villagers make your village pond deeper. Collect rainwater in it. Arrange for its cleanliness. ii. Prepare compost from the garbage generated at your place.",
+          "pdfPage": 86,
+          "printedPage": 78
+        }
+      ],
+      "exerciseQuestionCount": 9
+    },
+    {
+      "lessonNumber": 6,
+      "title": "Sun-Moon-Stars, Day-Night and Seasons",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 81,
+      "pdfStartPage": 89,
+      "pdfEndPage": 100,
+      "objectives": [
+        "About Sun, Moon and Stars",
+        "Difference between Stars and Planets",
+        "Relationship between Sun and Planets",
+        "About Day and Night",
+        "About changes in the Seasons The role of the Sun, the Moon and the Stars is very important in the life of human beings. No human life is possible without them. In ancient times, people used to think about these in different ways. It was believed that the Earth was static and the Sun moved."
+      ],
+      "sections": [
+        "6.1 Our Solar System",
+        "6.2 How do Day and Night Occur?",
+        "6.3 How do Seasons Occur?"
+      ],
+      "officialActivities": [
+        {
+          "kind": "Let’s do and learn",
+          "text": "1. See, when the days and nights are equal. 2. When does the longest day and the longest night occur? 3. When does the smallest day and the smallest night occur? 4. See the Ursa Major, Milky Way or Comet, Pole Star at night .From where do these rise and at what time?",
+          "pdfPage": 99,
+          "printedPage": 91
+        }
+      ],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 7,
+      "title": "Our Basic Needs",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 93,
+      "pdfStartPage": 101,
+      "pdfEndPage": 108,
+      "objectives": [
+        "What are our basic needs?",
+        "Why Air, water, food, clothing and shelter (house) are necessary for our life?",
+        "Which things should be taken care of while fulfilling our basic needs?",
+        "Which care is to be taken byus about air, water, food, clothing and shelter (house)?"
+      ],
+      "sections": [
+        "7.1 Air",
+        "7.2 Water",
+        "7.3 Food",
+        "7.4 Clothing",
+        "7.5 Shelter (house)"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 4
+    },
+    {
+      "lessonNumber": 8,
+      "title": "Food",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 101,
+      "pdfStartPage": 109,
+      "pdfEndPage": 120,
+      "objectives": [
+        "Why should we have food?",
+        "Main components of food and their functions.",
+        "What is balanced food?",
+        "What precautions related to food should be followed?"
+      ],
+      "sections": [
+        "8.1 Why is Food necessary for us?",
+        "8.2 Components of Food",
+        "8.3 Sources and functions of main components of food",
+        "8.4 Drinking water: An important component of food",
+        "8.5 Sources of drinking water and arrangement for clean water",
+        "8.6 Clean food - healthy body"
+      ],
+      "officialActivities": [
+        {
+          "kind": "Let's do and learn",
+          "text": "Write in a copy what you ate the whole day. Repeat the same activity for full one week. After one week, try to find out whether you have eaten balanced food or not. If not, try to make your food balanced.",
+          "pdfPage": 119,
+          "printedPage": 111
+        }
+      ],
+      "exerciseQuestionCount": 3
+    },
+    {
+      "lessonNumber": 9,
+      "title": "Care and cleanliness of external organs",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 115,
+      "pdfStartPage": 123,
+      "pdfEndPage": 132,
+      "objectives": [
+        "External body organs.",
+        "Functions of external organs.",
+        "Cleanliness and care of external organs.",
+        "Cleanliness of sex organs."
+      ],
+      "sections": [
+        "9.1 External body organs",
+        "9.2 Care and cleanliness of body parts/organs",
+        "9.3 Private Parts",
+        "9.4 Skin"
+      ],
+      "officialActivities": [
+        {
+          "kind": "Let's do and learn",
+          "text": "Some questions are given below. You have to answer the questions in 'Yes' or 'No'. Put (•) mark if answer is 'yes'. Mark (•) if answer is 'No' • Do you daily brush your teeth after getting up in the morning and before going to bed? Yes/No • Do you always rinse your mouth after eating anything? Yes/No • Do you always use clean water after defecation? Yes/No • Do you wash your hands before eating food? Yes/No • Do you take bath daily? Yes/No • Do you wash your hands with soap and water after defecation Yes/No • Do you take care of cleanliness of your private parts? Yes/No • Do you put a handkerchief to your nose while sneezing? Yes/No • Do you clean your hair regularly? Yes/No • Do you comb your hair daily? Yes/No • Are you careful about cleanliness of your nails? Yes/No Now see, how conscious you are? • If your 10 answers are YES, you are fully conscious. • If your 8-9 answers are YES, you are conscious. • If your 5-7 answers are YES, you are less conscious. • If your 3-6 answers are YES, you are very little conscious. • If your less than 3 answers are YES, then you cannot be called conscious at all See your answers. Form a habit to perform those activities whose answers are is NO. When you develop the habit, then all of your answers will be YES, and you will become fully conscious.",
+          "pdfPage": 130,
+          "printedPage": 122
+        }
+      ],
+      "exerciseQuestionCount": 3
+    },
+    {
+      "lessonNumber": 10,
+      "title": "Transport and Communication",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 125,
+      "pdfStartPage": 133,
+      "pdfEndPage": 150,
+      "objectives": [
+        "The development of means of transport and communication.",
+        "Different types of these means.",
+        "Advantages from them.",
+        "The symbols and signs of transport.",
+        "The effect of these means on the environment."
+      ],
+      "sections": [
+        "10.1 Transport System",
+        "10.2 Means of Communication",
+        "10.5 Danger, hospital ahead, Railway Crossing"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 5
+    },
+    {
+      "lessonNumber": 11,
+      "title": "National Identity",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 143,
+      "pdfStartPage": 151,
+      "pdfEndPage": 160,
+      "objectives": [
+        "The importance of national flag and messages of its different colours.",
+        "The national days.",
+        "The national anthem and national song.",
+        "The national symbol, national animal, national bird and national sport."
+      ],
+      "sections": [
+        "11.1 Our National Flag",
+        "11.2 National Symbol",
+        "11.3 Indian Currency-Symbol of Rupee",
+        "11.4 National Animal",
+        "11.5 National Bird",
+        "11.6 National Flower",
+        "11.7 National Game",
+        "11.8 National Anthem",
+        "11.9 National Song",
+        "11.10 Our National Days or Festivals"
+      ],
+      "officialActivities": [
+        {
+          "kind": "Let’s do and learn",
+          "text": "1. File the complaint of the person who kills the national animal/bird. 2. Celebrate the national days 26th January, 15th August with the villagers.",
+          "pdfPage": 160,
+          "printedPage": 152
+        }
+      ],
+      "exerciseQuestionCount": 6
+    },
+    {
+      "lessonNumber": 12,
+      "title": "Our Social and Economic Environment",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 153,
+      "pdfStartPage": 161,
+      "pdfEndPage": 173,
+      "objectives": [
+        "What is globalization?",
+        "Facilities provided to children under 'Right to Education Act'",
+        "Benefits of 'Right to Information Act'",
+        "MNREGA and its benefits to rural population"
+      ],
+      "sections": [
+        "12.1 Globalization",
+        "12.2 Right to Education",
+        "12.3 Right to Information",
+        "12.4 Mahatma Gandhi National Rural Employment Guarantee"
+      ],
+      "officialActivities": [
+        {
+          "kind": "Let’s do and learn",
+          "text": "1. Under right to information, get information about funds released by the government for development of your village/ward, expenditure made and work completed. 2. Try to get non-school children enrolled in school.",
+          "pdfPage": 172,
+          "printedPage": 164
+        }
+      ],
+      "exerciseQuestionCount": 4
+    }
+  ],
+  "warnings": []
+}

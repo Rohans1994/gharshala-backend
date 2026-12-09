@@ -1,0 +1,201 @@
+{
+  "subjectCode": "B103",
+  "sourcePdfUrl": "https://nios.ac.in/media/documents/OBE_SLM/Math_Level_B_english_medium.pdf",
+  "extractedAt": "2026-12-04T04:47:10.904Z",
+  "pdfPageCount": 203,
+  "coverText": "Open Basic Education (Adult) MATHEMATICS Level - B (Equivalent to Class 5) National Institute of Open Schooling A 24-25, Institutional Area, Sector-62, Noida-201309 (U.P.) Website: www.nios.ac.in Toll free no. 18001809393 (B 103)",
+  "edition": "adult",
+  "textSource": "pdf-text",
+  "needsOcr": false,
+  "tocPdfPage": 5,
+  "nonLessonEntries": [],
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "NUMBERS",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 1,
+      "pdfStartPage": 7,
+      "pdfEndPage": 28,
+      "objectives": [
+        "Reading and writing of numbers from 1001 (one Thousand one) to 1,00,00,000 (one crore) in digits and words.",
+        "To understand the place value of digits in numerals.",
+        "To write the numerals in expanded form.",
+        "Comparing the numerals and writing them is ascending and descending order.",
+        "Framing smallest and greatest four digit numbers with the help of given digits."
+      ],
+      "sections": [
+        "1.1 Let us understand to write and to read numbers from 1000 to 9999",
+        "1.2 Let us understand numbers beyond 9999",
+        "1.3 Let us understand the place of digits in numbers",
+        "1.4 Let us understand the expanded form of numbers",
+        "1.5 Let us learnt compare numbers",
+        "1.6 Let us learn to write numbers in ascending order",
+        "1.7 Let us understand forming smallest and greatest number from the given"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 2,
+      "title": "ADDITION, SUBTRACTION MULTIPLICATION AND DIVISION",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 23,
+      "pdfStartPage": 29,
+      "pdfEndPage": 57,
+      "objectives": [
+        "Addition and subtraction with numbers.",
+        "Multiplication and division by numbers upto three digits.",
+        "Estimate the product and quotient while multiplying and dividing numbers and verify the same through actual process.",
+        "Solving daily life problems based on four fundamental operations."
+      ],
+      "sections": [
+        "2.1 Let us learn to add two or more numbers",
+        "2.2 Let us learn subtraction",
+        "2.3 Let us learn the importance of multiplication",
+        "2.4 Let us learn to multiply a 3 digit number by a three digit number",
+        "2.5 Let us learn to multiply numbers with more than three digits by three",
+        "2.6 Let us understand some properties of multiplication",
+        "2.7 Let us learn Division",
+        "2.8 Let us learn to divide four digit numbers by two digit numbers",
+        "2.9 Let us understand properties of division",
+        "2.10 Let us learn to divide seven digit numbers by two digit number",
+        "2.11 Let us learn to estimate of numbers in 10, 100 & 1000"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 3,
+      "title": "FRACTIONS",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 52,
+      "pdfStartPage": 58,
+      "pdfEndPage": 93,
+      "objectives": [],
+      "sections": [
+        "3.1 Let us learn about fractions and understand reading and writing",
+        "3.2 Let us know the Equivalent Fraction for a given Fraction.",
+        "3.3 Let us learn to find the unknow num. or deno. of a fraction and to make",
+        "3.4 Let us learn to make the fraction in it’s lowerst or simplest form:",
+        "3.5 Let us learn the like fractions",
+        "3.6 Let us Learn to Compare Fractions",
+        "3.7 Let us learn to write fractions in descending and ascending order",
+        "3.8 Let us understand proper, improper and mixed fraction",
+        "3.9 Let us learn to add and subtract fractions",
+        "3.10 Let us learn the multiplication of fractions",
+        "3.11 Let us learn division of a fraction by another fraction",
+        "3.12 Let us learn to solve daily life problems related to fractions"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 4,
+      "title": "DECIMALS",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 88,
+      "pdfStartPage": 94,
+      "pdfEndPage": 153,
+      "objectives": [
+        "To know about decimals",
+        "Writing fractions, with denominator 10, 100, 1000 etc., in decimal form",
+        "Convert decimal fractions into simple fractions and simple fractions into decimals",
+        "Comparing decimals and arrange them in descending and ascending order",
+        "Operations with decimals i.e addition, subtraction, multiplication and division by only whole numbers.",
+        "Understanding fractions, with denominator 100, in the form of percent",
+        "Convert decimals into percent and vice versa",
+        "In units with decimals change them in higher or lower units.",
+        "Solving based on decimals and percent, the daily life problems"
+      ],
+      "sections": [
+        "5.1 Let us understand the different units to measure length and the relation",
+        "5.2 Let us learn about the units of mesure of weight",
+        "5.3 Let us know about volume/Capacity",
+        "5.4 Let us learn about temperature",
+        "5.5 Let us learn the units of measurement of time",
+        "5.6 Let us know about Indian currency",
+        "5.10 I. (a) `8.50 (b) `172.05 (c) `305.25"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 5,
+      "title": "PERIMETER, AREAAND VOLUME",
+      "titleVerifiedOnPage": false,
+      "printedStartPage": 148,
+      "pdfStartPage": 154,
+      "pdfEndPage": 169,
+      "objectives": [
+        "Meaning of perimeter, it's utility, to find the perimeter of plane figures.",
+        "Meaning of area, it's utility, to find the area of plane figures.",
+        "Meaning of volume, it's utility, to find the volume of solid figures."
+      ],
+      "sections": [
+        "6.1 Let us learn the meaning of perimeter, it's utility, to find the perimeter of",
+        "6.2 Let us learn the meaning, utility and to calculate the area of plane figures",
+        "6.3 Let us learn the meaning of volume, it's"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 6,
+      "title": "GEOMETRY",
+      "titleVerifiedOnPage": false,
+      "printedStartPage": 164,
+      "pdfStartPage": 170,
+      "pdfEndPage": 191,
+      "objectives": [
+        "Knowledge of different figures around us.",
+        "Understanding the meaning of symmetry, to recognize symmetrical objects/figures.",
+        "Recognition of simple and curved lines, straight line, segment and a ray.",
+        "Recognition of cones in different figure.",
+        "Recognition of angles as a cute, right and obtuse angles.",
+        "Measuring and drawing angles with the help of a protractor.",
+        "Understanding the meaning of circle, drawing a circle with and without using a compass.",
+        "Recognising different elements related to a cirlce i.e. center, radius, diameter and circumfrence.",
+        "Recognition of parallel and perpendicular lines in the surroudning environement."
+      ],
+      "sections": [
+        "7.1 Information regarding different types of figures/objects in our surrounding",
+        "7.2 Let us understand the meaing of symmetry, symmetrical objects and",
+        "7.4 Let us learn about angle",
+        "7.5 Let us know about circle",
+        "7.6 Let us learn about parallel and perpendicular line",
+        "7.7 Let us learn about perpendicular lines",
+        "7.3 Ray"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 7,
+      "title": "DATA HANDLING",
+      "titleVerifiedOnPage": false,
+      "printedStartPage": 186,
+      "pdfStartPage": 192,
+      "pdfEndPage": 203,
+      "objectives": [
+        "What are data and the need of data?",
+        "Methods of data collection.",
+        "Understanding data in graphical form."
+      ],
+      "sections": [
+        "8.1 Understanding data and their importance",
+        "8.2 Let us learn the methods of data collection",
+        "8.3 Let us learn to arrange the data in a systematic way",
+        "8.4 Let us understand the data with the help of graphs",
+        "8.5 Let us learn some more ways of representing data"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    }
+  ],
+  "warnings": [
+    "Lesson 5: title not found on its start page (PDF page 154); check manually.",
+    "Lesson 6: title not found on its start page (PDF page 170); check manually.",
+    "Lesson 7: title not found on its start page (PDF page 192); check manually."
+  ]
+}

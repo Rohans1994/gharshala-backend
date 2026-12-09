@@ -1,0 +1,336 @@
+{
+  "subjectCode": "C109",
+  "sourcePdfUrl": "https://www.nios.ac.in/media/documents/OBE_SLM/OBEEnglish_LevelC.pdf",
+  "extractedAt": "2026-12-04T04:47:12.602Z",
+  "pdfPageCount": 112,
+  "coverText": "OPEN BASIC EDUCATION ‒ C LEVEL MY BOOK OF ENGLISH NATIONAL INSTITUTE OF OPEN SCHOOLING (An Autonomous Institution under the Ministry of Education, Govt. of India) A-24/25, Sector-62, NOIDA-201 309, Uttar Pradesh.",
+  "edition": "unknown",
+  "textSource": "pdf-text",
+  "needsOcr": false,
+  "tocPdfPage": 2,
+  "nonLessonEntries": [
+    {
+      "label": "Student’s Assignment 1",
+      "printedPage": 20
+    },
+    {
+      "label": "Student’s Assignment 2",
+      "printedPage": 48
+    },
+    {
+      "label": "Student’s Assignment 3",
+      "printedPage": 72
+    },
+    {
+      "label": "Student’s Assignment 4",
+      "printedPage": 98
+    },
+    {
+      "label": "Sample Question Paper",
+      "printedPage": 104
+    }
+  ],
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Beena and Amit",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 1,
+      "pdfStartPage": 4,
+      "pdfEndPage": 5,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Amit’s Family",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 3,
+      "pdfStartPage": 6,
+      "pdfEndPage": 8,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Things I Do",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 6,
+      "pdfStartPage": 9,
+      "pdfEndPage": 13,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Beena’s School",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 11,
+      "pdfStartPage": 14,
+      "pdfEndPage": 18,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 5,
+      "title": "My Hands And Legs",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 16,
+      "pdfStartPage": 19,
+      "pdfEndPage": 22,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 6,
+      "title": "Let’s Travel",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 22,
+      "pdfStartPage": 25,
+      "pdfEndPage": 27,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 7,
+      "title": "Fruits and Vegetables",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 25,
+      "pdfStartPage": 28,
+      "pdfEndPage": 33,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 8,
+      "title": "Visiting Grandmother",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 31,
+      "pdfStartPage": 34,
+      "pdfEndPage": 37,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 9,
+      "title": "Games I Play",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 35,
+      "pdfStartPage": 38,
+      "pdfEndPage": 40,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 10,
+      "title": "Kamla’s Family",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 38,
+      "pdfStartPage": 41,
+      "pdfEndPage": 43,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 11,
+      "title": "Going To School",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 41,
+      "pdfStartPage": 44,
+      "pdfEndPage": 47,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 12,
+      "title": "We are Playing Games Now",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 45,
+      "pdfStartPage": 48,
+      "pdfEndPage": 50,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 13,
+      "title": "I’II be a Pilot",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 50,
+      "pdfStartPage": 53,
+      "pdfEndPage": 56,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 14,
+      "title": "Trees And Flowers",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 54,
+      "pdfStartPage": 57,
+      "pdfEndPage": 58,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 15,
+      "title": "What Will You Buy?",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 56,
+      "pdfStartPage": 59,
+      "pdfEndPage": 61,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 16,
+      "title": "The Village Fair",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 59,
+      "pdfStartPage": 62,
+      "pdfEndPage": 66,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 17,
+      "title": "We Missed You Father",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 64,
+      "pdfStartPage": 67,
+      "pdfEndPage": 71,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 18,
+      "title": "Mohan Uses Please………",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 69,
+      "pdfStartPage": 72,
+      "pdfEndPage": 74,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 19,
+      "title": "Little Brown Puppy",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 75,
+      "pdfStartPage": 78,
+      "pdfEndPage": 78,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 20,
+      "title": "My Zoo",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 76,
+      "pdfStartPage": 79,
+      "pdfEndPage": 83,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 21,
+      "title": "Water Harvesting",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 81,
+      "pdfStartPage": 84,
+      "pdfEndPage": 88,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 22,
+      "title": "How To Be In The Cricket Team?",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 86,
+      "pdfStartPage": 89,
+      "pdfEndPage": 91,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 23,
+      "title": "The Drum",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 89,
+      "pdfStartPage": 92,
+      "pdfEndPage": 97,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 24,
+      "title": "I Wonder",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 95,
+      "pdfStartPage": 98,
+      "pdfEndPage": 98,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 25,
+      "title": "I Love My Country",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 96,
+      "pdfStartPage": 99,
+      "pdfEndPage": 100,
+      "objectives": [],
+      "sections": [],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    }
+  ],
+  "warnings": []
+}

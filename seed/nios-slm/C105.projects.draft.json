@@ -1,0 +1,655 @@
+{
+  "subjectCode": "C105",
+  "subjectName": "Science (C105)",
+  "stageCode": "LEVEL_C",
+  "status": "draft",
+  "sourcePdfUrl": "https://nios.ac.in/media/documents/OBE_SLM/Science_Level_C.pdf",
+  "sourceEdition": "adult",
+  "notes": "One project per real book lesson, for children of about 12–14 years (Level C). source=official: the book's own activity, reworded for a child (adult-only or unsafe parts replaced, see adaptationNote). source=derived: the lesson has no activity; the project is built from the lesson's own sections, cited in basedOn.",
+  "projects": [
+    {
+      "lessonNumber": 1,
+      "lessonTitle": "Why should We Study Science?",
+      "source": "official",
+      "sourcePdfPage": 18,
+      "bookActivity": "Activity 1.1: Prepare a list of tools available in your house using application of Science and Technology. Try to find out the benefit to every member of your house from these tools.",
+      "basedOn": [
+        "1.1 What is Science",
+        "1.5 Relationship between science and technology"
+      ],
+      "projectTitle": "Science Hiding in My Home",
+      "childInstructions": [
+        "Walk through every room and list 10 machines or tools that use science (pressure cooker, fan, mobile phone, water filter, bicycle).",
+        "Make a table with columns: Tool, Science idea behind it, Who in the family uses it, How it helps them.",
+        "Ask two family members which tool they could not live without, and why.",
+        "Pick one tool and write one problem it causes (noise, electricity use, plastic waste) and one way to reduce it.",
+        "Write a 3-line conclusion: how is science different from technology?"
+      ],
+      "materials": [
+        "Notebook",
+        "Pen or pencil",
+        "Ruler for the table"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Answer the interview questions and help explain the science behind one or two tools.",
+      "adaptationNote": "The book's long list of pollution problems is reduced to one problem-and-solution per child-chosen tool. Only touch or open appliances when switched off; do not open any plugged-in device."
+    },
+    {
+      "lessonNumber": 2,
+      "lessonTitle": "Living and their habitat",
+      "source": "official",
+      "sourcePdfPage": 24,
+      "bookActivity": "Activity 2.1: Tie a small piece of Mishri with a thread. Take a half water filled glass and mix sugar until sugar stops mixing, now hang the mishri tied with thread in this solution and see if some growth takes place. How this growth is different from the living beings growth?",
+      "basedOn": [
+        "2.1 Characteristics of Living Beings",
+        "2.5 Adaptation"
+      ],
+      "projectTitle": "Does a Sugar Crystal Grow Like a Plant?",
+      "childInstructions": [
+        "Ask a grown-up to pour warm water into a glass; stir in sugar spoon by spoon until no more dissolves, and count the spoons.",
+        "Tie a small piece of mishri to a thread, hang it from a pencil laid across the glass so it dips into the syrup.",
+        "At the same time, place a few moong seeds on wet cotton in a bowl next to it.",
+        "Every day for 5 days, draw both the crystal and the seeds and note their size in a table.",
+        "Write a conclusion: the crystal grew from outside, the seeds grew from inside. Which one is living, and which other signs of life (breathing, eating, reacting) prove it?"
+      ],
+      "materials": [
+        "Glass or steel tumbler",
+        "Sugar",
+        "Mishri (rock sugar)",
+        "Cotton thread",
+        "Pencil",
+        "Moong seeds",
+        "Cotton wool and a small bowl"
+      ],
+      "durationMinutes": 40,
+      "parentRole": "Pour the warm water and keep the glass out of reach of ants and younger siblings.",
+      "adaptationNote": "Book uses plain water; warm water from an adult makes more sugar dissolve and gives faster crystal growth. Seed comparison added to bring out the difference between living and non-living growth. Do not taste the syrup. Activity 2.2 (list of adaptations) is also in the book."
+    },
+    {
+      "lessonNumber": 3,
+      "lessonTitle": "Plants and Animal World",
+      "source": "official",
+      "sourcePdfPage": 42,
+      "bookActivity": "Activity 3.3: Take one glass, fill it with red ink, dip branch of a plant inside it, see if water rises; If the veins of the leaves and branches are also colored red?",
+      "basedOn": [
+        "3.1 Classification of plants and trees",
+        "3.2 Classification of plants on the basis of different functions"
+      ],
+      "projectTitle": "The Coloured Water Climb",
+      "childInstructions": [
+        "Fill a glass with water and add a few drops of red or blue food colour.",
+        "Ask a grown-up to cut a fresh stem of a white flower, celery or a balsam plant, and stand it in the coloured water.",
+        "Check after 1 hour, 4 hours and the next morning; draw the stem and leaves each time and colour in where the dye has reached.",
+        "Ask a grown-up to cut the stem across, then look at the cut end with a magnifying glass and draw the coloured dots (the water pipes).",
+        "Write a conclusion: which part of a plant carries water up, and how do the leaf veins help?"
+      ],
+      "materials": [
+        "Glass",
+        "Water",
+        "Food colour",
+        "A fresh stem with leaves (white flower, celery or balsam)",
+        "Magnifying glass (optional)",
+        "Notebook and colour pencils"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Do the cutting with a knife and help the child check at the set times.",
+      "adaptationNote": "Food colour used in place of red ink, which can stain and is not meant for handling. Other book activities: 3.1 (types of plants around the house), 3.2 (plant parts and roots), 3.4 and 3.5 (leaf venation), 3.6 (leaves in a plastic bag)."
+    },
+    {
+      "lessonNumber": 4,
+      "lessonTitle": "Biological Processes I (Respiration, Circulation and Excretion)",
+      "source": "official",
+      "sourcePdfPage": 63,
+      "bookActivity": "Activity 4.2: The process of breathing in and out can also be understood by a small model. Cut the base of a 500ml cold drink bottle. Make a hole in the cap of the bottle and fit an empty pen refill in it. Tie a small balloon on the inner side of the refill and close the cap. Cut a large balloon, stretch it and tie it on the base of the bottle. It will work as the diaphragm. The moment this balloon will be pulled downwards the air will rush through the refill and will fill the smaller balloon. The air reaches our lungs in the same way.",
+      "basedOn": [
+        "4.1 Why is it essential to breathe?",
+        "4.2 Process of Respiration in the Human Body",
+        "4.8 Circulatory System"
+      ],
+      "projectTitle": "Balloon Lung Model and Pulse Check",
+      "childInstructions": [
+        "Ask a grown-up to cut the bottom off a plastic bottle and make a hole in the cap.",
+        "Push a pen refill or straw through the cap, tie a small balloon to its inner end with a rubber band and screw the cap back on.",
+        "Stretch a cut big balloon over the open bottom; pull it down and push it up, and watch the small balloon fill and empty.",
+        "Label a drawing of your model: bottle = chest, small balloon = lung, big balloon = diaphragm, straw = windpipe.",
+        "Count your pulse for one minute at rest, then after 2 minutes of skipping; also measure your chest with a tape after breathing out and breathing in. Record all numbers in a table and explain what changed."
+      ],
+      "materials": [
+        "Empty 500 ml plastic bottle",
+        "Two balloons",
+        "Straw or empty pen refill",
+        "Rubber bands",
+        "Cello tape",
+        "Measuring tape",
+        "Clock or phone timer"
+      ],
+      "durationMinutes": 60,
+      "parentRole": "Cut the bottle and cap safely and time the pulse counts.",
+      "adaptationNote": "Combines Activity 4.2 with 4.1 (chest measurement) and 4.5 (pulse). Activity 4.3 is not used because it needs quick lime, which gets very hot and burns skin. Activity 4.4 (breathing on a mirror) is a safe extra."
+    },
+    {
+      "lessonNumber": 5,
+      "lessonTitle": "Biological Processes II (Reproduction in Animals)",
+      "source": "official",
+      "sourcePdfPage": 98,
+      "bookActivity": "Activity 5.1 and 5.2: Put a branch of money plant in a container full of water and observe how much time it takes to sprout new roots and leaves. Take a potato and observe its eyes with the help of a magnifying lens. Cut a potato into pieces, making sure that each piece has an eye in it. Plant these in soil and water them every day. Observe the changes taking place. After some days, dig out these pieces. What do you see?",
+      "basedOn": [
+        "5.3 Asexual reproduction",
+        "5.4 Reproduction in plants"
+      ],
+      "projectTitle": "New Plants Without Seeds",
+      "childInstructions": [
+        "Look at the eyes of a potato with a magnifying glass and draw the tiny buds you see.",
+        "Ask a grown-up to cut the potato into 3 pieces, each with one eye; plant them in a pot of soil and water lightly.",
+        "Put a money plant cutting with at least one node in a bottle of water on a sunny window.",
+        "Every 2 days for 2 weeks, record in a table: date, new roots (yes/no and length), new shoots or leaves.",
+        "At the end, dig out one potato piece, draw what grew, and write which part of the plant made the new plant."
+      ],
+      "materials": [
+        "One potato",
+        "Pot or old container with soil",
+        "Money plant cutting",
+        "Glass bottle with water",
+        "Magnifying glass (optional)",
+        "Notebook"
+      ],
+      "durationMinutes": 40,
+      "parentRole": "Cut the potato and remind the child to check and water the plants every two days.",
+      "adaptationNote": "Activities 5.1 and 5.2 combined into one two-week observation. Other book activities: 5.3 (setting curd), 5.5 (flower parts of hibiscus/mustard), 5.6 (watching insect pollination). Wash hands after handling soil."
+    },
+    {
+      "lessonNumber": 6,
+      "lessonTitle": "Different Types of Materials - 1",
+      "source": "official",
+      "sourcePdfPage": 117,
+      "bookActivity": "Activity 6.2: Prepare a mixture of dried sand with powdered dry leaves. Keep this mixture on a plate and see whether they can be separated out easily? Now tilt the plate slightly, so that the mixture slides out slowly. What happens? Do both the components fall at the same place? Is there a component that blows away with air? Now find out some more examples in your surroundings where separation is done by sieving.",
+      "basedOn": [
+        "6.3 Mixtures",
+        "6.1 States of Material"
+      ],
+      "projectTitle": "Mixture Separation Challenge",
+      "childInstructions": [
+        "Mix 2 spoons of dry sand with crushed dry leaves on a plate.",
+        "On a balcony or terrace with a grown-up, tilt the plate slowly in front of a table fan on low speed; note which part blows away (winnowing).",
+        "Mix rice with a little atta; shake it through a kitchen sieve and record what stays and what passes (sieving).",
+        "Stir salt into water, pour into a wide plate and keep it in the sun for 2 days; draw what is left (evaporation).",
+        "Make a table: Mixture, Method used, Why it worked (size, weight, dissolving)."
+      ],
+      "materials": [
+        "Dry sand",
+        "Dry leaves",
+        "Plate",
+        "Table fan",
+        "Rice and atta",
+        "Kitchen sieve",
+        "Salt",
+        "Wide steel plate"
+      ],
+      "durationMinutes": 60,
+      "parentRole": "Supervise near the fan and help pick a sunny spot for the salt plate.",
+      "adaptationNote": "Book suggests standing on a raised platform in an open ground; replaced by a low-speed fan at home. Activity 6.3 boils salt water on a flame; here the sun evaporates it instead. Activity 6.1 (ice, water, steam) is also in the book."
+    },
+    {
+      "lessonNumber": 7,
+      "lessonTitle": "Different Types of Materials - II",
+      "source": "official",
+      "sourcePdfPage": 125,
+      "bookActivity": "Activity 7.1: Let's add some common items in the following table. Also write the materials they are made of in the next column. (Example: Bucket - Plastic, Iron, Brass, Aluminium.)",
+      "basedOn": [
+        "7.2 Metals and Non-metals",
+        "7.3 Uses of Metals and Non-metals",
+        "7.6 Polymer"
+      ],
+      "projectTitle": "Metal or Not? Kitchen Detective",
+      "childInstructions": [
+        "Collect 10 small objects: steel spoon, aluminium foil, copper wire, key, pencil lead, wooden spoon, plastic lid, coal or charcoal piece, rubber band, glass marble.",
+        "Test each one: Is it shiny? Does it ring when tapped with a coin? Does it bend without breaking? Does a magnet pull it?",
+        "Record answers in a table with a tick or cross for each test.",
+        "Sort the objects into metals and non-metals, and write which ones are polymers (plastic, rubber).",
+        "Write why cooking pots are metal but their handles are plastic or wood."
+      ],
+      "materials": [
+        "10 small household objects",
+        "A coin",
+        "A fridge magnet",
+        "Notebook"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Help find the objects and check the table together.",
+      "adaptationNote": "Property tests come from section 7.2 of the lesson. Activity 7.2 (rust tested with litmus paper) is skipped because litmus paper is not usually at home; do not scrape rust from objects."
+    },
+    {
+      "lessonNumber": 8,
+      "lessonTitle": "How do Changes Take Place",
+      "source": "official",
+      "sourcePdfPage": 155,
+      "bookActivity": "Activity 8.7: Turmeric - A natural indicator. Take a tablespoonful of turmeric powder. Add a little water and make a paste. Make turmeric paper by depositing turmeric paste on blotting paper/filter paper and drying it. Cut thin strips of the yellow paper obtained. Put a drop of soap solution on the strip of turmeric paper. What do you observe? Now repeat the same exercise with other solutions (lemon juice, orange juice, vinegar, baking soda, sugar, common salt) and write your experiences.",
+      "basedOn": [
+        "8.4 Acid, Base and Salt",
+        "8.2 Different Types of changes"
+      ],
+      "projectTitle": "Turmeric Colour-Change Detective",
+      "childInstructions": [
+        "Mix a spoon of haldi with a little water, paint it on white paper or a coffee filter and let it dry; cut it into strips.",
+        "In small cups prepare: lemon juice, vinegar, soap water, baking soda water, sugar water and salt water. Label each cup.",
+        "Put one drop from each cup on a fresh strip and watch the colour.",
+        "Record in a table: Test solution, Colour seen, Acid / Base / Neutral.",
+        "Soak 2 hibiscus (gudhal) petals in warm water to make a second indicator and test the same cups; compare both results."
+      ],
+      "materials": [
+        "Turmeric powder",
+        "White paper or coffee filter",
+        "Lemon",
+        "Vinegar",
+        "Soap",
+        "Baking soda",
+        "Sugar",
+        "Salt",
+        "Small cups or katoris",
+        "Hibiscus petals (optional)"
+      ],
+      "durationMinutes": 60,
+      "parentRole": "Provide warm water for the petals and make sure nothing is tasted.",
+      "adaptationNote": "The book numbers two activities as 8.7 (OCR/print duplicate). The other 8.7 (p. 152) uses quick lime, which gives off strong heat and burns skin, so it is not used. China rose test from Activity 8.8 added. Activities 8.1–8.6 (balloon, paper boat, roti dough) show reversible/irreversible changes and are a good warm-up. No tasting; turmeric stains clothes."
+    },
+    {
+      "lessonNumber": 9,
+      "lessonTitle": "Fibres and Fabrics",
+      "source": "official",
+      "sourcePdfPage": 175,
+      "bookActivity": "Activity 9.7: Insert a hook or iron nail in a wall. Take a cotton thread (whose strength is to be measured) of suitable length. Tie it to the hook or iron nail. Suspend a pan to the free end of the thread so that weights can be placed in it. Add weights one by one till the thread breaks. Note down the total weight required to break the thread. This weight indicates the strength of the fibre. Repeat the same with other threads.",
+      "basedOn": [
+        "9.2 Different kinds of Fibres",
+        "9.3 Some Plant Fibres",
+        "9.6 Synthetic Fibres and Plastics"
+      ],
+      "projectTitle": "Which Thread is Strongest?",
+      "childInstructions": [
+        "Collect 30 cm pieces of cotton thread, woollen yarn, silk or nylon thread and polyester sewing thread.",
+        "Tie one thread to a door handle or chair back and hang a small polythene bag from its other end.",
+        "Drop coins into the bag one at a time until the thread breaks; count the coins.",
+        "Repeat for every thread and record: Thread type, Natural or synthetic, Coins needed to break.",
+        "Pull a yarn out of an old cloth and split its end with your nail to see the fibres; draw it and write which thread you would use for a school bag strap and why."
+      ],
+      "materials": [
+        "Different threads (cotton, wool, nylon/silk, polyester)",
+        "Small polythene bag",
+        "Coins of one kind",
+        "Old cloth scrap",
+        "Scissors"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Help tie the threads and gather the coins after each test.",
+      "adaptationNote": "Wall nail and weight pan replaced by a door handle and a bag of coins. Burning tests in Activities 9.5 and 9.8 are not used (open flame, melting synthetic fibres can stick to skin). Yarn splitting from 9.1/9.2 added. Others: 9.3 (feel body hair), 9.4 (compare silk scraps), 9.6 (silk moth rearing), 9.9 (clothing comparison table)."
+    },
+    {
+      "lessonNumber": 10,
+      "lessonTitle": "Heat",
+      "source": "official",
+      "sourcePdfPage": 192,
+      "bookActivity": "Activity 10.7 and 10.8: Take two identical tin cans. Paint the outer surface of one black and of the other white. Pour equal amounts of water in each and leave them in the mid-day sun. After some time measure the temperature of water in both the cans. Then fill the two cans with the same amount of hot water at the same temperature and leave them in a shade. After 10-15 minutes note the temperature of water in each can. Does the temperature of water in both the cans fall by the same amount?",
+      "basedOn": [
+        "10.3 Propagation of Heat",
+        "10.5 Properties of clothes we wear in summer and winter"
+      ],
+      "projectTitle": "Black Can, White Can",
+      "childInstructions": [
+        "Wrap one steel tumbler or tin with black paper and another with white paper.",
+        "Pour the same amount of tap water into both and keep them in strong sunlight for 1 hour.",
+        "Check the water every 15 minutes with a thermometer (or by dipping a finger) and record in a table.",
+        "Next, ask a grown-up to fill both with warm water from the same jug and keep them in the shade; record again after 15 minutes.",
+        "Write a conclusion: which colour takes in more heat and loses more heat, and what colour clothes should you wear in May and in January?"
+      ],
+      "materials": [
+        "Two same-size steel tumblers or empty tins (smooth edges)",
+        "Black and white paper",
+        "Rubber bands or tape",
+        "Water",
+        "Kitchen or room thermometer if available",
+        "Clock"
+      ],
+      "durationMinutes": 90,
+      "parentRole": "Pour the warm water and check that tin edges are not sharp.",
+      "adaptationNote": "Paper wrapping replaces paint; warm (not boiling) water used. Not used: 10.2–10.4 (heating metal and boiling water), 10.5 (potassium permanganate on a flame), 10.6, 10.9, 10.10 (candle flames). 10.1 (three bowls of cold, lukewarm and warm water) is a safe extra if the hot bowl is only warm."
+    },
+    {
+      "lessonNumber": 11,
+      "lessonTitle": "Nutrition in living beings and plants",
+      "source": "official",
+      "sourcePdfPage": 212,
+      "bookActivity": "Activity 11.1: Make different solutions of the following items: sugar water, salty water, lime juice, neem or bitter gourd juice. Close your friend's eyes with a cloth. Ask your friend to keep his tongue in front. Now keep two drops of these items on the tongue as per the indication of taste cells in the picture. Ask him in which part he is experiencing sweet, salty, sour and bitter.",
+      "basedOn": [
+        "11.4 Human Digestion",
+        "11.2 Process of photosynthesis in plants"
+      ],
+      "projectTitle": "Journey of a Roti: Senses and the 9-Metre Food Tube",
+      "childInstructions": [
+        "Blindfold a family member and let them only smell 5 kitchen items (lemon, ginger, jeera, coffee, mint); record which they guess right.",
+        "Draw the digestive system: mouth, food pipe, stomach, small intestine, large intestine. Write one job of each part.",
+        "Cut a string about 9 metres long (the length of the food tube in an adult) and mark each part on it with tape and labels.",
+        "Lay the string around the room and compare it with your height; write how a long tube helps take in food.",
+        "Write a conclusion: how do plants make their food differently from us?"
+      ],
+      "materials": [
+        "Cloth for blindfold",
+        "5 strong-smelling kitchen items",
+        "Ball of string or sutli",
+        "Measuring tape",
+        "Masking tape and pen",
+        "Notebook"
+      ],
+      "durationMinutes": 60,
+      "parentRole": "Prepare the smell items and help measure the string.",
+      "adaptationNote": "The book activity puts drops of solutions on a blindfolded friend's tongue; tasting is not allowed in GharShala projects, so it is replaced with a smell test. Note: the 'tongue taste map' in the book is an old idea; all parts of the tongue can sense all tastes. String model added from section 11.4."
+    },
+    {
+      "lessonNumber": 12,
+      "lessonTitle": "Micro Organisms",
+      "source": "official",
+      "sourcePdfPage": 223,
+      "bookActivity": "Activity 12.1: Place some flour in a utensil. Add some sugar and salt to it. Make dough with warm water and leave it in the kitchen. Check it after 4 to 6 hours. Do you find any difference in flour? Did you find flour plump?",
+      "basedOn": [
+        "12.3 Various types of Micro Organisms",
+        "12.4 Beneficiary and harmful Micro Organisms",
+        "12.6 Food Storage"
+      ],
+      "projectTitle": "Tiny Helpers in the Dough",
+      "childInstructions": [
+        "Make two small balls of atta dough with lukewarm water and a pinch of sugar; add half a teaspoon of dry yeast to only one ball.",
+        "Put each ball in a clear glass, mark its top level with a marker and keep them in a warm corner of the kitchen.",
+        "Mark the level every hour for 4 hours and record the height in a table.",
+        "Press the yeast dough and look for bubbles; write what gas the yeast made.",
+        "List 5 ways your family keeps food from spoiling (drying, salting, fridge, boiling milk, pickling) and the reason each one stops microbes."
+      ],
+      "materials": [
+        "Atta",
+        "Sugar",
+        "Dry yeast (from a grocery shop)",
+        "Lukewarm water",
+        "Two clear glasses",
+        "Marker",
+        "Notebook"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Provide lukewarm water and use the dough for cooking afterwards or throw it away.",
+      "adaptationNote": "A yeast vs no-yeast ball is added for comparison; lukewarm water instead of hot. Do not eat raw dough. Other book activities: 12.2 (list of vaccines from the health centre), 12.3 (finding where mosquitoes breed; do this only with an adult), 12.4 (food storage list, used in step 5)."
+    },
+    {
+      "lessonNumber": 13,
+      "lessonTitle": "Crop Production",
+      "source": "official",
+      "sourcePdfPage": 237,
+      "bookActivity": "Activity 13.2: Take some seeds of wheat in a utensil full of water. You will see that some of the seeds will start floating on water. These floating seeds are hollow because of decay. This is one of the techniques to differentiate between good and bad quality of seeds.",
+      "basedOn": [
+        "13.2 Planting Crops",
+        "13.4 Storage",
+        "13.1 Types of Crops"
+      ],
+      "projectTitle": "Good Seed, Bad Seed Mini-Farm",
+      "childInstructions": [
+        "Put a handful of wheat or chana seeds in a bowl of water and wait 10 minutes; count how many float and how many sink.",
+        "Plant 5 sinking seeds and 5 floating seeds in two labelled cups of soil and water them lightly every day.",
+        "Record in a table for 7 days how many seeds sprout in each cup.",
+        "Mix a spoon of garden soil in a glass of water, let it settle and draw the layers you see (sand, clay, floating humus).",
+        "Write whether the float test works, and whether wheat is a rabi or kharif crop."
+      ],
+      "materials": [
+        "Wheat or chana seeds",
+        "Bowl of water",
+        "Two paper or plastic cups with soil",
+        "Glass",
+        "Spoon",
+        "Notebook"
+      ],
+      "durationMinutes": 40,
+      "parentRole": "Help get a little garden soil and remind the child to water the cups.",
+      "adaptationNote": "Combines Activity 13.2 with 13.1 (soil layers in water). Wash hands after handling soil. The lesson's insecticide section is discussed only; no pesticides are used."
+    },
+    {
+      "lessonNumber": 14,
+      "lessonTitle": "Magnet and Electric Current",
+      "source": "official",
+      "sourcePdfPage": 253,
+      "bookActivity": "Activity 14.4 and 14.5: Making electric circuit. Take a piece of cardboard. Bind one or two cells (making a battery) to it with thread. Join wires to the terminals with cello tape. Add a torch bulb and a switch so that all wires are closed. You can also use an LED in place of the torch bulb; the longer leg of the LED touches the +ve terminal. Then replace the switch with various things (like pen, rubber, spoon, safety pin, wooden piece) and find out which items let current flow (good conductors) and which do not (bad conductors).",
+      "basedOn": [
+        "14.4 Electric Current",
+        "14.1 Magnet"
+      ],
+      "projectTitle": "Torch-Cell Circuit and Conductor Test",
+      "childInstructions": [
+        "Tape two 1.5V pencil cells end to end on a cardboard and tape a wire to each end.",
+        "Join one wire to a torch bulb or LED (long leg to +), and leave a small gap in the other wire.",
+        "Touch the two loose wire ends together and see the bulb glow: this is a closed circuit.",
+        "Put 10 objects in the gap one by one (spoon, key, eraser, pencil lead, safety pin, wooden stick, coin, plastic scale, foil, paper) and record: Object, Bulb lights?, Conductor or insulator.",
+        "Test the same 10 objects with a fridge magnet and add a column: Magnetic? Write whether every conductor is also magnetic."
+      ],
+      "materials": [
+        "Two 1.5V AA cells",
+        "Torch bulb with holder or an LED",
+        "Insulated wires (or foil strips)",
+        "Cello tape",
+        "Cardboard",
+        "Fridge magnet",
+        "10 small objects"
+      ],
+      "durationMinutes": 60,
+      "parentRole": "Check the circuit uses only torch cells and help strip the wire ends.",
+      "adaptationNote": "Only 1.5V torch cells; never use plug points or mains wires. Not used: 14.3 (cutting open a cell exposes chemicals), 14.7 (salt solution circuit), 14.8 (electrolysis with carbon rods from old cells), 14.6 (electromagnet with four cells can heat the wire; only with an adult). 14.1 and 14.2 (magnetic objects, iron filings) are partly included in step 5."
+    },
+    {
+      "lessonNumber": 15,
+      "lessonTitle": "Movable Objects, Force, Friction and Motion",
+      "source": "official",
+      "sourcePdfPage": 271,
+      "bookActivity": "Activity 15.5: Make a sloping surface on a table, for this you can use a wooden piece on a brick stand. At any point 'A' make a mark on the slope. Now let a pencil cell roll down from this point and observe the distance of its stopping point from the slope. Now place a cloth on the table without a single wrinkle and repeat. Repeat by placing a thin layer of sand on the table. Take the same slope every time. In which case does the pencil cell cover the least distance? Why?",
+      "basedOn": [
+        "15.5 Friction",
+        "15.7 Increasing and decreasing friction",
+        "15.2 Length, Measurement of Distance or length"
+      ],
+      "projectTitle": "Ramp Race: How Far Will It Roll?",
+      "childInstructions": [
+        "Make a ramp with a tray or thick book resting on 3 other books; mark a start line near the top.",
+        "Let a pencil cell or toy car roll down from the start line onto the bare floor; measure how far it travels with a scale or tape.",
+        "Repeat on a towel, on newspaper and on a thin layer of sand or atta, keeping the same ramp height. Do each 3 times.",
+        "Record in a table: Surface, Distance 1, 2, 3, Average.",
+        "Write which surface has the most friction and give 2 examples of friction being useful at home (walking, writing, brakes)."
+      ],
+      "materials": [
+        "Tray or hard book for a ramp",
+        "Books",
+        "Pencil cell or toy car",
+        "Measuring tape or scale",
+        "Towel",
+        "Newspaper",
+        "A little sand or atta"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Help keep the ramp at the same height and clean up the sand.",
+      "adaptationNote": "Brick stand replaced with books. The book prints two activities as 15.5 (also p. 269, ball hitting a scale). Activity 15.9 (heating a tin box) is not used because it needs a flame and hot steam. Other safe book activities: 15.1–15.4 (types of motion, measuring length, pushing a ball), 15.6 (pencil rollers), 15.7–15.8 (brick in sand pressure), 15.10–15.12 (water pressure through holes in a bottle)."
+    },
+    {
+      "lessonNumber": 16,
+      "lessonTitle": "Sound",
+      "source": "official",
+      "sourcePdfPage": 287,
+      "bookActivity": "Activity 16.5: Take a plastic or tin box. Cut both the ends of the box. Place a balloon on one end and bind it with the help of an elastic rubber; place rice or wheat grains or thermocol above it. Now speak 'Hurray Hurray' on the other end and see what happens to grains. Ear drum is just like a stretched rubber sheet.",
+      "basedOn": [
+        "16.2 What is Vibration?",
+        "16.5 Listening Sound",
+        "16.6 Noise Pollution"
+      ],
+      "projectTitle": "Dancing Rice Ear-Drum",
+      "childInstructions": [
+        "Stretch a cut balloon tightly over the top of a plastic bowl or open tin and hold it with a rubber band.",
+        "Sprinkle a few grains of rice on the balloon skin.",
+        "Shout, hum softly, and bang a steel plate with a spoon near it; record in a table how much the rice jumps for each sound.",
+        "Gently touch a steel plate just after hitting it and feel the vibration, then hold it tightly and note what happens to the sound.",
+        "Draw the human ear and label the ear drum; write two ways to reduce noise at home."
+      ],
+      "materials": [
+        "Plastic bowl or open tin with smooth edges",
+        "Balloon",
+        "Rubber band",
+        "Rice grains",
+        "Steel plate and spoon",
+        "Notebook"
+      ],
+      "durationMinutes": 30,
+      "parentRole": "Cut the balloon and keep sounds at a comfortable level.",
+      "adaptationNote": "Uses a bowl instead of cutting both ends of a tin box. Step 4 is from Activities 16.1 and 16.2. Activity 16.3 (stone pendulum) is also in the book; Activity 16.4 was not found in the extraction. Never put anything inside the ear."
+    },
+    {
+      "lessonNumber": 17,
+      "lessonTitle": "Light",
+      "source": "official",
+      "sourcePdfPage": 306,
+      "bookActivity": "Activity 17.8: Take a compact disc. Divide the upper layer of the CD into 7 sections. Colour these sections with the seven colours. Make a small hole in the centre of the CD and put the tip of a ball pen through the hole. Now make this disc move fast in sunlight and you will find that the disc is seen in white colour. This disc is called Newton disc.",
+      "basedOn": [
+        "17.8 Sunlight",
+        "17.4 Travelling of Light",
+        "17.5 Reflection of Light"
+      ],
+      "projectTitle": "Spin a Newton Disc",
+      "childInstructions": [
+        "Trace an old CD on white card, cut it out and divide it into 7 equal parts like a pizza.",
+        "Colour the parts violet, indigo, blue, green, yellow, orange and red (VIBGYOR) and stick the card on the CD.",
+        "Push a pencil through the centre hole and spin it fast like a top; record what colour you see.",
+        "Shine a torch through a straight pipe and then a bent pipe at a wall; draw and write what this tells you about how light travels.",
+        "Look at your face in the front and back of a steel spoon and draw both images."
+      ],
+      "materials": [
+        "Old CD",
+        "White card",
+        "Sketch pens or colours",
+        "Glue",
+        "Pencil",
+        "Torch",
+        "Paper or plastic pipe",
+        "Steel spoon"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Help divide the disc into 7 equal parts and cut the card.",
+      "adaptationNote": "Step 4 adapts Activity 17.1 using a torch instead of a lit candle; step 5 is Activity 17.3. Not used: 17.2 and 17.6 (lit candles), 17.4 and 17.5 (focusing sunlight to burn paper — fire risk and harmful to eyes). 17.7 (prism) needs a glass prism. Never look at the sun."
+    },
+    {
+      "lessonNumber": 18,
+      "lessonTitle": "Natural Calamities and Disaster Management",
+      "source": "official",
+      "sourcePdfPage": 314,
+      "bookActivity": "Activity 18.1: Bind two blown balloons with a thread. Hang them close together and then blow air from your mouth into the gap between the balloons. You will find that both balloons come closer to each other. This happens because of low air pressure between them. The greater the difference of air pressure between two places, the more the speed of wind. Very high speed wind may take the form of a cyclone.",
+      "basedOn": [
+        "18.2 Air Currents",
+        "18.5 Thunderstorm and Cyclone",
+        "18.6 Earthquake and its causes"
+      ],
+      "projectTitle": "Wind Pressure and Our Family Safety Kit",
+      "childInstructions": [
+        "Hang two blown balloons by threads about 5 cm apart and blow hard into the gap; record what happens and why.",
+        "Make a list of the disasters that can happen in your area (flood, cyclone, earthquake, heat wave, lightning).",
+        "With your family, write a safety plan: a meeting place, 3 emergency phone numbers (112, 101, 108) and what to do in an earthquake (drop, cover, hold).",
+        "Make a checklist for an emergency kit (torch, cells, water bottles, dry food, first-aid box, copies of documents, whistle) and tick what your home already has.",
+        "Draw a poster of 'Do's and Don'ts in a thunderstorm' and stick it near the door."
+      ],
+      "materials": [
+        "Two balloons",
+        "Thread",
+        "Chart paper",
+        "Sketch pens",
+        "Notebook"
+      ],
+      "durationMinutes": 60,
+      "parentRole": "Sit with the child to make the family plan and check the kit together.",
+      "adaptationNote": "Extraction labels this 'Activity 8.1' (OCR/print error for 18.1). The disaster part is a family plan and kit checklist only; no real hazards are visited. Activity 18.2 (balloons rubbed with wool to show charge, like lightning) is a safe extra."
+    },
+    {
+      "lessonNumber": 19,
+      "lessonTitle": "Natural Resource - I (Physical)",
+      "source": "official",
+      "sourcePdfPage": 325,
+      "bookActivity": "Activity 19.1: Take a glass. Push a crumpled paper to the bottom of the glass. Now place this glass upside down in a tub full of water. What do you see? Water does not go inside the glass and the paper is not wet. Now tilt the glass in the water. You will find bubbles coming out of the glass and water going inside. These bubbles are made by the air present in the glass. Every object even if seen empty, has air in it.",
+      "basedOn": [
+        "19.2 Air",
+        "19.3 Water",
+        "19.6 Conservation of limited resources"
+      ],
+      "projectTitle": "Air Takes Space and Our Water Diary",
+      "childInstructions": [
+        "Push a crumpled tissue to the bottom of a clear plastic cup so it stays stuck.",
+        "Turn the cup upside down and push it straight down into a bucket of water; lift it out and check if the tissue is dry.",
+        "Repeat, but tilt the cup under water; draw the bubbles and write what came out and what went in.",
+        "For one day, record every use of water at home in a table (bathing, cooking, washing, plants) with an estimated number of buckets.",
+        "Write 3 ways your family can save water and note which soil type is found in your area and what crops grow in it."
+      ],
+      "materials": [
+        "Clear plastic cup",
+        "Tissue paper",
+        "Bucket of water",
+        "Notebook"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Help estimate the family's water use and reuse the bucket water for plants.",
+      "adaptationNote": "Plastic cup used instead of a glass to avoid breakage. Step 5 includes Activity 19.2 (identify local soil and crops)."
+    },
+    {
+      "lessonNumber": 20,
+      "lessonTitle": "Natural Resources - II (Biological Resources)",
+      "source": "derived",
+      "sourcePdfPage": 340,
+      "bookActivity": null,
+      "basedOn": [
+        "20.2 Main Biological resources: forest and its importance",
+        "20.4 Cutting of forests and its harmful effects",
+        "20.5 Conservation of forests and other forest animals"
+      ],
+      "projectTitle": "Forest Gifts in Our Home",
+      "childInstructions": [
+        "Hunt around your home for 10 things that come from forests (wood, paper, honey, tamarind, spices, bamboo, gum, medicines like neem).",
+        "Make a table: Item, Which plant or animal it comes from, How we use it.",
+        "With a grown-up, count the trees on your street or society and do a leaf rubbing of 3 different trees.",
+        "Count how many sheets of paper your family uses in one week and work out how to cut that by half.",
+        "Write a short pledge with 3 actions to protect trees and animals, and get your family to sign it."
+      ],
+      "materials": [
+        "Notebook",
+        "Plain paper",
+        "Crayons for leaf rubbing",
+        "Pen"
+      ],
+      "durationMinutes": 60,
+      "parentRole": "Go along on the tree count walk and sign the pledge.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 21,
+      "lessonTitle": "Disposal of garbage waste and Swach Bharat Abhiyan",
+      "source": "derived",
+      "sourcePdfPage": 350,
+      "bookActivity": null,
+      "basedOn": [
+        "21.3 Various types of garbage",
+        "21.5 Four measures of garbage disposal (4Rs)",
+        "21.7 Swach Bharat Abhiyan (Clean India Campaign)"
+      ],
+      "projectTitle": "One-Day Home Waste Audit",
+      "childInstructions": [
+        "For one day, help sort your home's waste into three bins: wet (kitchen), dry (paper, plastic, metal) and harmful (old cells, medicines, broken glass) — only point to the harmful items, do not touch them.",
+        "In the evening, count or weigh each type with a grown-up and record it in a table.",
+        "Pick 3 dry items and decide for each: Reduce, Reuse, Recycle or Recover, and write why.",
+        "Make one useful thing from waste (pen stand from a bottle, envelope from newspaper).",
+        "Start a small compost pot with vegetable peels and dry leaves, and note its smell and look every 3 days for 2 weeks."
+      ],
+      "materials": [
+        "Three bags or bins",
+        "Kitchen weighing scale (optional)",
+        "Gloves",
+        "Old bottle or newspaper for the craft",
+        "An old pot or bucket with holes",
+        "Dry leaves"
+      ],
+      "durationMinutes": 60,
+      "parentRole": "Handle harmful waste, supervise the sorting and help set up the compost pot.",
+      "adaptationNote": null
+    }
+  ]
+}

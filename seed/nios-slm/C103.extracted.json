@@ -1,0 +1,524 @@
+{
+  "subjectCode": "C103",
+  "sourcePdfUrl": "https://nios.ac.in/media/documents/OBE_SLM/Math_C_level_103.pdf",
+  "extractedAt": "2026-12-04T04:47:12.278Z",
+  "pdfPageCount": 351,
+  "coverText": "Open Basic Education (Adult) MATHEMATICS Level - C (Equivalent to Class 8) National Institute of Open Schooling A 24-25, Institutional Area, Sector-62, Noida-201309 (U.P.) Website: www.nios.ac.in Toll free no. 18001809393 (C 103)",
+  "edition": "adult",
+  "textSource": "pdf-text",
+  "needsOcr": false,
+  "tocPdfPage": 5,
+  "nonLessonEntries": [],
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Natural and whole numbers (integers)",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 3,
+      "pdfStartPage": 8,
+      "pdfEndPage": 34,
+      "objectives": [
+        "Operations on Natural Numbers and whole numbers and their properties",
+        "Highest Common Factor (HCF) and Lowest common Multiple (LCM) of numbers",
+        "Divisibility of numbers"
+      ],
+      "sections": [
+        "1.1 Natural Numbers and Whole Numbers",
+        "1.2 Subtraction (Difference)",
+        "1.3 Multiplication",
+        "1.4 Division",
+        "1.5 Properties of operations on Whole Numbers",
+        "1.6 Factors and Multiples",
+        "1.7 Twin Primes",
+        "1.8 Highest Common factor (HCF) and Least Common",
+        "1.9 Divisibility Rules"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 8
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Integers",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 30,
+      "pdfStartPage": 35,
+      "pdfEndPage": 48,
+      "objectives": [
+        "Representing Integers on a Number line",
+        "Putting Integers in order",
+        "Finding the absolute valueof Integers",
+        "Operations on Integers andtheir properties"
+      ],
+      "sections": [
+        "2.1 Creating a new number for every natural number",
+        "2.2 Representation of Integers on Number line",
+        "2.4 Addition and Subtraction of integers using Number line",
+        "2.5 Absolute value of an Integer",
+        "2.6 Operations on Integers",
+        "2.7 Use of grouping symbols"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 7
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Square, squareroot and cube, cube root",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 44,
+      "pdfStartPage": 49,
+      "pdfEndPage": 68,
+      "objectives": [
+        "Finding out square and square root of Natural numbers.",
+        "Square of an even number is even number and square of an odd number is an odd number.",
+        "Finding a square root of a number using factorisation method.",
+        "Finding a square root of a number using division method.",
+        "Solving some problems through square root.",
+        "Meaning of Cube and Cube root.",
+        "Finding cube root of a perfect cube number by prime factorisation method."
+      ],
+      "sections": [
+        "3.1 Squares of numbers",
+        "3.2 Squares of Natural numbers",
+        "3.3 Square root",
+        "3.4 Finding a square root of a perfect square by factorisation",
+        "3.5 Finding a square root of a perfect square by division",
+        "3.6 Some problems based on Square root",
+        "3.7 Cube and Cube root",
+        "3.8 Perfect Cube numbers",
+        "3.9 Making any number a Perfect Cubic Number",
+        "3.10 Cube root",
+        "3.11 Finding a cube root of a perfect cube by Prime"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 12
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Introduction to algebra",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 64,
+      "pdfStartPage": 69,
+      "pdfEndPage": 84,
+      "objectives": [
+        "To represent numbers with variables",
+        "To multiply or divide an variables with number",
+        "Addition and subtraction of like terms",
+        "Multiplication of two variables"
+      ],
+      "sections": [
+        "4.1 Constant and Variable",
+        "4.2 Double of a number",
+        "4.3 Perimeter of a square",
+        "4.4 Fundamental operations on numbers and variables",
+        "4.5 Terms and Co-efficient",
+        "4.6 Like and Unlike Terms"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 6
+    },
+    {
+      "lessonNumber": 5,
+      "title": "Algebraic expressions and operations",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 80,
+      "pdfStartPage": 85,
+      "pdfEndPage": 99,
+      "objectives": [
+        "Terms of Algebraic Expression",
+        "Coefficients of the terms containing two or more variables",
+        "Different types of Algebraic Expressions",
+        "Finding the value of an expression for a given value of the variable",
+        "Methods of adding or subtracting Algebraic Expressions (i) Grouping the like terms (ii) Column method",
+        "Multiplying two Algebraic Expressions"
+      ],
+      "sections": [
+        "5.1 Concept of Algebraic Expressions",
+        "5.2 Co-efficient of the terms with two or more variables",
+        "5.3 Like and Unlike terms of Algebraic Expressions",
+        "5.4 Different types of Algebraic Expressions",
+        "5.5 Degree of an Algebraic Expression",
+        "5.6 Value of Algebraic Expression",
+        "5.7 Addition of Algebraic Expressions",
+        "5.8 Subtraction of Algebraic Expressions",
+        "5.9 Multiplication of Algebraic Expressions"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 2
+    },
+    {
+      "lessonNumber": 6,
+      "title": "Linear equations in one variable",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 95,
+      "pdfStartPage": 100,
+      "pdfEndPage": 110,
+      "objectives": [
+        "To convert word problems to Algebraic Equations.",
+        "ax + b = 0 is a linear equation in one variable.",
+        "To understand to solve linear equations",
+        "Solving linear equations in one variable (i) By adding an expression on both sides (ii) By subtracting an expression from both sides Linear Equations in one variable Mathematics9696 Module - II Algebra Note (iii) By dividing or multiplying by some non-zero numberto both sides",
+        "Solving daily life problems with simple language through linear equations."
+      ],
+      "sections": [
+        "6.1 Concept of Equation",
+        "6.2 Linear Equations",
+        "6.3 Solving Linear Equations"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 2
+    },
+    {
+      "lessonNumber": 7,
+      "title": "Ratio and proportion",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 106,
+      "pdfStartPage": 111,
+      "pdfEndPage": 129,
+      "objectives": [
+        "Definition of Ratio",
+        "Definition of Proportion Definition of simple and compound Ratio-III",
+        "Solving some problems using Ratio and proportion",
+        "Solving problems related to \"Time Work\" and \"Time Distance\" using Ratio & Proportion"
+      ],
+      "sections": [
+        "7.1 Ratio",
+        "7.2 Proportion",
+        "7.3 Types of Proportions",
+        "7.4 Unitary method",
+        "7.5 Time and work"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 17
+    },
+    {
+      "lessonNumber": 8,
+      "title": "Percentage and it’s appli cation",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 125,
+      "pdfStartPage": 130,
+      "pdfEndPage": 145,
+      "objectives": [
+        "Writing percent in the form of fraction",
+        "Writing a fraction in the form of percent",
+        "Solving questions based on percentage",
+        "Solving profit and loss questions through the application of percentage",
+        "Solving Discount related questions based on percentage"
+      ],
+      "sections": [
+        "8.1 Fractional form of percent",
+        "8.2 Find out a specific percent of a given amount",
+        "8.3 Profit and Loss",
+        "8.4 Discount"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 14
+    },
+    {
+      "lessonNumber": 9,
+      "title": "Simple and compound interest",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 141,
+      "pdfStartPage": 146,
+      "pdfEndPage": 160,
+      "objectives": [
+        "How Interest is calculated.",
+        "The information required to calculate the Interest."
+      ],
+      "sections": [
+        "9.1 Simple Interest",
+        "9.2 Compound Interest"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 8
+    },
+    {
+      "lessonNumber": 10,
+      "title": "Fundamental geometrical concepts",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 156,
+      "pdfStartPage": 161,
+      "pdfEndPage": 182,
+      "objectives": [
+        "About point, line and plane.",
+        "About various parts of shapes.",
+        "Intersecting, parallel and Concurrent lines.",
+        "Geometrical instruments and their use.",
+        "Methods to measure the line segment.",
+        "Draw a line segment of a given measurement."
+      ],
+      "sections": [
+        "10.4 Figure 10.4 Figure 10.5",
+        "10.38 Figure 10.38",
+        "10.9 Using the scale draw a line segment of given measure"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 7
+    },
+    {
+      "lessonNumber": 11,
+      "title": "Angle and parallel lines",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 178,
+      "pdfStartPage": 183,
+      "pdfEndPage": 216,
+      "objectives": [],
+      "sections": [
+        "11.1 Rotation",
+        "11.2 Angle",
+        "11.3 Measure of Angles",
+        "11.4 Drawing Angles",
+        "11.6 Pairs of Angles",
+        "11.21 AOB and BOC are Adjacent angles. OB is their common",
+        "11.7 Non-parallel and Parallel Lines",
+        "11.8 Pairs of Parallel Lines",
+        "11.9 Drawing Parallel Lines",
+        "11.10 Perpendicular Lines"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 3
+    },
+    {
+      "lessonNumber": 12,
+      "title": "Triangles and its types",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 212,
+      "pdfStartPage": 217,
+      "pdfEndPage": 236,
+      "objectives": [
+        "About vertices, sides and angles of a triangle",
+        "Relation between angles of a Triangle Turning to the right Turning to the left Speed Breaker Narrow bridge Figure 12.1 (ii) Triangles and its Types 213Mathematics 213 Module - IV Geometrical Note",
+        "Categorization of Triangles (a) On the bases of sides (b) On the bases of angles",
+        "Properties of special type of Triangles"
+      ],
+      "sections": [
+        "12.1 Triangle",
+        "12.2 Drawing a Triangle",
+        "12.3 Vertices, Sides, Angles, Exterior Angles, Vertically opposite",
+        "12.4 Altitudes and Medians of Triangle",
+        "12.5 Sum of Angles of a Triangle",
+        "12.6 Relation between the exterior angle and interior opposite",
+        "12.7 Sum of any two sides of a Triangle",
+        "12.8 Categorisation of Triangles",
+        "12.9 Properties of Isosceles Triangles",
+        "12.10 Property of Sides and Angles of Isosceles Triangles",
+        "12.11 Property of Right Triangle (Pythagoras Theorem)"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 10
+    },
+    {
+      "lessonNumber": 13,
+      "title": "Quadrilaterals and its types",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 232,
+      "pdfStartPage": 237,
+      "pdfEndPage": 243,
+      "objectives": [
+        "different parts of quadrilateral",
+        "sum of angles of a quadrilateral is 360°",
+        "Special type of quadrilaterals, like Trapezium, Parallelogram, Rectangle, Square, Rhombus and Kite Figure 13.1 Figure 13.2 Quadrilaterals and its Types"
+      ],
+      "sections": [
+        "13.1 Quadrilateral and its different parts",
+        "13.2 Sum of angles of a Quadrilateral",
+        "13.3 Trapezium, Parallelogram, Rectangle,"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 4
+    },
+    {
+      "lessonNumber": 14,
+      "title": "Circle",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 239,
+      "pdfStartPage": 244,
+      "pdfEndPage": 252,
+      "objectives": [
+        "Different parts of circle and its elements",
+        "Drawing a circle of given radius",
+        "Angle formed in a semicircle is 90° Figure 14.1 Bangles Circle Mathematics240240 Module - IV Geometrical Note"
+      ],
+      "sections": [
+        "14.1 Parts and elements of circle",
+        "14.2 Drawing a Circle",
+        "14.3 Measure of an angle in a semi-circle",
+        "14.4 Distance of chords from the centre"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 4
+    },
+    {
+      "lessonNumber": 15,
+      "title": "Congruent and symmetric figures",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 248,
+      "pdfStartPage": 253,
+      "pdfEndPage": 263,
+      "objectives": [
+        "About Congruent figures",
+        "About conditions of Congruency of triangles like SSS, SAS, ASA and RHS",
+        "Symmetric figures, especially figures with linear symmetry",
+        "About axis of symmetry of symmetric figures"
+      ],
+      "sections": [
+        "15.1 Congruency",
+        "15.2 Congruency of Triangles",
+        "15.3 Conditions of Congruency of Triangles",
+        "15.4 Symmetry",
+        "15.5 Number of Axis or Lines of symmetry"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 2
+    },
+    {
+      "lessonNumber": 16,
+      "title": "Area of plane figurearea of plane figure",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 259,
+      "pdfStartPage": 264,
+      "pdfEndPage": 286,
+      "objectives": [
+        "About conceptual understanding of perimeter & area of plane regious",
+        "Satandard units of measuring area To find the ways of calculating perimeter and areas of plane figure",
+        "Triangle",
+        "Rectangle",
+        "Square",
+        "Parallelogram",
+        "To know the methods of calculation of perimeter & areas of circle."
+      ],
+      "sections": [
+        "16.1 Area",
+        "16.2 Area of a plane region",
+        "16.3 Standard units of measure of area",
+        "16.4 Perimeter of rectilinear figures",
+        "16.5 Area of a triangle with the help of Graph Paper",
+        "16.6 Area of triangle using formula",
+        "16.7 Perimeter of a rectangle",
+        "16.8 Perimeter of a square",
+        "16.9 Area of a rectangle and square",
+        "16.10 Area of a parallelogram from by graph paper",
+        "16.11 Area of parallelogram",
+        "16.12 Circumference of a circle",
+        "16.13 Area of circle"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 12
+    },
+    {
+      "lessonNumber": 17,
+      "title": "Volume of solids",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 282,
+      "pdfStartPage": 287,
+      "pdfEndPage": 294,
+      "objectives": [
+        "About number of vertices, edges & faces of cuboid.",
+        "Identifying cube as a special cuboid",
+        "Formula for cubes and cuboids for finding surface areas.",
+        "Understanding volume as the three dimensional space",
+        "Formula of calculating volume of cube & cuboid",
+        "Problems based on these concepts"
+      ],
+      "sections": [
+        "17.1 Faces of a Cuboid",
+        "17.2 Edges and Vertices of a Cuboid",
+        "17.3 Cuboid's Special form",
+        "17.4 Surface area of a cube and cuboid",
+        "17.5 Volume",
+        "17.6 The volume of a cube and cuboid"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 10
+    },
+    {
+      "lessonNumber": 18,
+      "title": "Introduction to statistics",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 290,
+      "pdfStartPage": 295,
+      "pdfEndPage": 322,
+      "objectives": [
+        "What are data?",
+        "How many types of data are there?",
+        "How do we collect data? How are data presented?",
+        "Reading bar chart and draw inference.",
+        "Taking appropriate interval for drawing graph and drawing graph with the given data.",
+        "Reading pie-chart and drawing pie-chart of given data."
+      ],
+      "sections": [
+        "18.1 Collection of Data",
+        "18.2 Presentation of Data",
+        "18.3 Use of frequency to present the data",
+        "18.4 Classification of data in different categories",
+        "18.5 Bar Graph",
+        "18.6 Reading the Bar Graph",
+        "18.7 Explanation of Bar Graph",
+        "18.8 Drawing Bar Graph",
+        "18.9 Need of appropriate scale",
+        "18.10 How to draw bar graph on a graph sheet?",
+        "18.11 Pie-chart"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 16
+    },
+    {
+      "lessonNumber": 19,
+      "title": "Introduction of vedic mathematics",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 318,
+      "pdfStartPage": 323,
+      "pdfEndPage": 333,
+      "objectives": [
+        "Developing interest in teaching-learning mathematics",
+        "Increase in the confidence level for competitive exams",
+        "To save time by solving problem in shortest possible time",
+        "Developing learner's brain to a level so that he/she could solve their life problems",
+        "Developing reasoning power using vedic mathematics sutras",
+        "Developing self confidence by solving problems using Vedic Mathematics",
+        "Developing speed & accuracy for caculations among learners",
+        "Increasing memory power of learners"
+      ],
+      "sections": [
+        "19.1 Importance of teaching-learning Vedic Mathematics",
+        "19.2 Vedic Mathematics Sutras and their meaning",
+        "19.3 Using double sign digits (Using fouOkqQy e v ad )",
+        "19.5 Addition",
+        "19.6 Sutra Ending with zero (' kwU; kar )",
+        "19.7 Addition (Sutra-Nikhlam)",
+        "19.8 Subtraction",
+        "19.9 Operations using addition and subtraction"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 13
+    },
+    {
+      "lessonNumber": 20,
+      "title": "Application of vedic mathematics",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 329,
+      "pdfStartPage": 334,
+      "pdfEndPage": 351,
+      "objectives": [
+        "Multiplication of two numbers",
+        "To find the square of numbers",
+        "To find the cube of numbers",
+        "To find the cube root of numbers 20.1Multiplication - first method - Sutra , d U; wusu i wosZ. k"
+      ],
+      "sections": [
+        "20.2 Multiplication Sutra - , d 5f/ d 9: r F55 v *R; 59nZ' 5d 9_f4",
+        "20.3 Multiplication Sutra f:f- 5< 2~(Base-such base)",
+        "20.4 Sutra fuf[ ky e and v kuq: I; s. k (Sub-base)",
+        "20.5 Multiplication Sutra - mèoZfr ; ZXH; ke~",
+        "20.6 Three digits multiplication using & Sutra - mèoZfr ; ZXH; ke",
+        "20.7 To find the square - sutra ; 57n;:0",
+        "20.8 Sutra > *> ; 59x",
+        "20.9 Sutra ; konwua} kj k Cube",
+        "20.10 Sutra v kuq: I; s. k for cube",
+        "20.12 Cube root of six or less than six digit numbers"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 5
+    }
+  ],
+  "warnings": []
+}

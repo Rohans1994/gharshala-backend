@@ -1,0 +1,216 @@
+{
+  "subjectCode": "B104",
+  "sourcePdfUrl": "https://nios.ac.in/media/documents/OBE_SLM/basic_computer_level_b.pdf",
+  "extractedAt": "2026-12-04T04:47:11.483Z",
+  "pdfPageCount": 120,
+  "coverText": "Open Basic Education (Adult) Basic Computer Skills Level - B (Equivalent to Class 5) National Institute of Open Schooling A 24-25, Institutional Area, Sector-62, Noida-201309 (U.P.) Website: www.nios.ac.in Toll free no. 18001809393 (B 104)",
+  "edition": "adult",
+  "textSource": "pdf-text",
+  "needsOcr": false,
+  "tocPdfPage": 5,
+  "nonLessonEntries": [],
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Introduction to Computers",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 1,
+      "pdfStartPage": 6,
+      "pdfEndPage": 19,
+      "objectives": [
+        "tools & equipments;",
+        "what a computer is;",
+        "the uses of a computer;",
+        "start and close a computer;",
+        "precautions while using a computer;",
+        "the places where a computer is used;",
+        "create, save and delete a file."
+      ],
+      "sections": [
+        "1.1 What is a computer and how it is beneficial to us?",
+        "1.2 Starting and closing a computer and precautions for use",
+        "1.3 Places where computers are used",
+        "1.4 Creating, Saving and Opening File in Word"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 5
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Word Processing: Advantage and Features",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 15,
+      "pdfStartPage": 20,
+      "pdfEndPage": 38,
+      "objectives": [
+        "know about Word Processor.",
+        "know the importance of Word Processor.",
+        "use Word Processing.",
+        "create tables and adding data.",
+        "add pictures to a word document.",
+        "type in Hindi.",
+        "use Mail Merge."
+      ],
+      "sections": [
+        "2.1 What is Word Processing ?",
+        "2.2 Places where Word Processor is used",
+        "2.3 Precautions/ways to work in word processor",
+        "2.4 Adding picture in table and arranging it",
+        "2.5 Typing in Hindi",
+        "2.6 Mail Merge"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 8
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Spreadsheet",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 34,
+      "pdfStartPage": 39,
+      "pdfEndPage": 62,
+      "objectives": [
+        "know about spreadsheet and its advantages.",
+        "create a spreadsheet.",
+        "know Ms-Excel window.",
+        "enter data in a spreadsheet.",
+        "make corrections in spreadsheet.",
+        "save, print and close a file.",
+        "open an existing file."
+      ],
+      "sections": [
+        "3.2 Opening Ms-Excel Window",
+        "3.3 Components of Ms-Excel Window",
+        "3.4 Editing",
+        "3.5 Writing a Formula",
+        "3.6 Cell Formatting",
+        "3.7 Border",
+        "3.8 Background Colour",
+        "3.9 Saving a file",
+        "3.10 Printing a file",
+        "3.11 Creating a New File"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 4
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Presentation",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 58,
+      "pdfStartPage": 63,
+      "pdfEndPage": 78,
+      "objectives": [
+        "explain what is a presentation and its objective;",
+        "demonstrate a presentation is done;",
+        "show how to make a presentation in PowerPoint;",
+        "list ways to make presentation;",
+        "insert pictures, graphs, written text in presentation;",
+        "format a presentation."
+      ],
+      "sections": [
+        "4.1 MS Power Point",
+        "4.2 Opening of MS PowerPoint and its various parts",
+        "4.3 Making Slides",
+        "4.4 Saving and Opening of a Presentation",
+        "4.5 Inserting Slide",
+        "4.6 Inserting Text, Graphics and Charts",
+        "4.7 Text Formatting",
+        "4.8 Presentation of Slides-Slide Show"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 3
+    },
+    {
+      "lessonNumber": 5,
+      "title": "Internet and its Advantages",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 74,
+      "pdfStartPage": 79,
+      "pdfEndPage": 94,
+      "objectives": [
+        "know about Internet; its history and use.",
+        "exchange of information using Internet.",
+        "identify devices required to connect to Internet.",
+        "connect to Internet?",
+        "know world wide web, website and web page.",
+        "open different websites, search information and read newspaper."
+      ],
+      "sections": [
+        "5.1 What is Internet?",
+        "5.2 History of Internet",
+        "5.3 Advantages of Internet",
+        "5.4 Exchange of Information using Internet",
+        "5.5 Devices used for Connecting to Internet",
+        "5.6 How to Connect to Internet?",
+        "5.7 World Wide Web",
+        "5.8 Website and Web page",
+        "5.9 Search Engine",
+        "5.10 Reading news paper and others"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 19
+    },
+    {
+      "lessonNumber": 6,
+      "title": "Computer Security",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 90,
+      "pdfStartPage": 95,
+      "pdfEndPage": 105,
+      "objectives": [
+        "know the need of computer security.",
+        "explain the term computer security.",
+        "create password.",
+        "explain computer virus.",
+        "identify various dangers.",
+        "use methods to keep data and computer safe."
+      ],
+      "sections": [
+        "6.1 Methods of Security",
+        "6.2 What is Security?",
+        "6.3 Password",
+        "6.4 Computer Virus",
+        "6.5 Other types of Danger",
+        "6.6 Other method to keep Computer and Data Safe"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 5
+    },
+    {
+      "lessonNumber": 7,
+      "title": "E-mail",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 101,
+      "pdfStartPage": 106,
+      "pdfEndPage": 120,
+      "objectives": [
+        "learn about e-mail",
+        "create e-mail address",
+        "explain the function of e-mail",
+        "differenciate between general post and e-mail",
+        "identify the benefits of e-mail",
+        "create e-mail account",
+        "send message through e-mail",
+        "attach files."
+      ],
+      "sections": [
+        "7.1 E-mail",
+        "7.2 E-mail Address",
+        "7.3 How e-mail Works?",
+        "7.4 Benefits of e-mail",
+        "7.5 E-mail Account",
+        "7.6 Sending e-mail Message",
+        "7.7 Address Book",
+        "7.8 File Attachment",
+        "7.9 Opening File Attachment",
+        "7.10 Replying the Mail",
+        "7.11 Printing an e-mail",
+        "7.12 Deleting e-mail Message"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,174 @@
+{
+  "subjectCode": "A104",
+  "subjectName": "Basic Computer Skills (A104)",
+  "stageCode": "LEVEL_A",
+  "status": "draft",
+  "sourcePdfUrl": "https://nios.ac.in/media/documents/OBE_SLM/Basic_Computer-skills_Level_A_english_medium.pdf",
+  "sourceEdition": "adult",
+  "notes": "One project per real book lesson, for children of about 7–8 years (Level A). source=official: the book's own activity, reworded for a child (adult-only parts replaced, see adaptationNote). source=derived: the lesson has no activity; the project is built from the lesson's own sections, cited in basedOn.",
+  "projects": [
+    {
+      "lessonNumber": 1,
+      "lessonTitle": "Introduction to Computers",
+      "source": "official",
+      "sourcePdfPage": 24,
+      "bookActivity": "Go to a bank in your area and see how they are doing bank's work using computers.",
+      "basedOn": [
+        "1.3 Where do we use computers?",
+        "1.6 Main parts of a computer",
+        "1.8 Precautions"
+      ],
+      "projectTitle": "Computer Spotter Walk",
+      "childInstructions": [
+        "Go with a grown-up to a shop, chemist, bank or railway counter and look for computers being used.",
+        "Count how many computers you see and what people use them for (printing a bill, booking a ticket).",
+        "At home, draw a computer and label its 4 main parts: CPU, monitor, keyboard and mouse.",
+        "Make a small \"Computer Care\" poster with 3 rules: no food near the computer, keep it clean of dust, and switch off the proper way."
+      ],
+      "materials": [
+        "Paper",
+        "Crayons or colour pencils"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Accompany the outing and help the child see where computers are used.",
+      "adaptationNote": "Book asks the learner to visit a bank alone to watch bank work; changed to an accompanied 'spot the computer' walk at any shop or counter, with no banking tasks. Parts and precautions from 1.6 and 1.8 added."
+    },
+    {
+      "lessonNumber": 2,
+      "lessonTitle": "Working of Computer",
+      "source": "official",
+      "sourcePdfPage": 35,
+      "bookActivity": "Explore all the parts of computer. Learn to start and shut down the computer and try to know about its hardware and software. Share this information with those people who do not know about computer.",
+      "basedOn": [
+        "2.1 Parts of Computer",
+        "2.2 Computer Hardware",
+        "2.3 Computer Software"
+      ],
+      "projectTitle": "Hardware or Software? Sorting Game",
+      "childInstructions": [
+        "With a grown-up, look at the family computer or laptop and touch the parts you can hold: screen, keyboard, mouse, speakers. These are hardware.",
+        "Watch the grown-up switch the computer on. Point to the programs you see on the screen, like Paint or a game. These are software.",
+        "Write 10 names on paper slips (keyboard, Paint, mouse, game, printer...) and sort them into two boxes: Hardware and Software.",
+        "Learn to shut down: click Start, then Shut down, while the grown-up watches.",
+        "Teach a grandparent or younger sibling the difference using your two boxes."
+      ],
+      "materials": [
+        "Family computer or laptop",
+        "Paper slips",
+        "Two small boxes or bowls"
+      ],
+      "durationMinutes": 40,
+      "parentRole": "Switch the computer on at the power socket and supervise the shut down.",
+      "adaptationNote": "The child does not handle the main power switch or UPS; a grown-up does that part. Sharing is done with family members."
+    },
+    {
+      "lessonNumber": 3,
+      "lessonTitle": "Input, Output and Storage Devices",
+      "source": "official",
+      "sourcePdfPage": 54,
+      "bookActivity": "Collect the pictures of the following and paste them in your notebook - Input devices, Output devices, Storage devices",
+      "basedOn": [
+        "3.1 Input Devices (Instruments)",
+        "3.2 Output Devices",
+        "3.3 Storage Devices"
+      ],
+      "projectTitle": "In, Out and Store Scrapbook",
+      "childInstructions": [
+        "Find pictures of computer devices in old newspapers, shop leaflets or magazines (keyboard, mouse, microphone, printer, monitor, speakers, pen drive, CD).",
+        "Cut them out with child-safe scissors.",
+        "Make three pages in your notebook: \"Input – gives to computer\", \"Output – comes from computer\", \"Storage – keeps work safe\".",
+        "Paste each picture on the right page. Draw any device you could not find.",
+        "Tell a grown-up why the mouse is input and the printer is output."
+      ],
+      "materials": [
+        "Old newspapers or leaflets",
+        "Child-safe scissors",
+        "Glue stick",
+        "Notebook",
+        "Crayons"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Help find pictures and check the sorting.",
+      "adaptationNote": "Drawing is allowed when a picture cannot be found."
+    },
+    {
+      "lessonNumber": 4,
+      "lessonTitle": "Operating System",
+      "source": "derived",
+      "sourcePdfPage": 55,
+      "bookActivity": null,
+      "basedOn": [
+        "4.2 To work on Operating System",
+        "4.3 To create a folder"
+      ],
+      "projectTitle": "My Own Desktop Folder",
+      "childInstructions": [
+        "On the family computer, look at the desktop. Find the icons, the Start button and the mouse pointer.",
+        "Right-click on an empty place on the desktop, choose New, then Folder.",
+        "Type your name and press Enter to name the folder.",
+        "Open your folder by double-clicking it, and make one sub folder inside called \"My Drawings\".",
+        "Paper version: draw a desktop on paper and use envelopes as folders, putting your drawings inside."
+      ],
+      "materials": [
+        "Family computer or laptop",
+        "Paper and envelopes for the paper version"
+      ],
+      "durationMinutes": 30,
+      "parentRole": "Log on to the computer for the child and watch while they create the folder.",
+      "adaptationNote": "The book's examples of keeping job and leave applications and bills in sub folders are adult tasks; replaced with a folder for the child's drawings. Password and log on are handled by the parent."
+    },
+    {
+      "lessonNumber": 5,
+      "lessonTitle": "Paint Brush and Computer Games",
+      "source": "official",
+      "sourcePdfPage": 90,
+      "bookActivity": "1. Open a new file in the paint. 2. Make a beautiful picture. 3. Fill colours in the picture. 4. After completing the picture save it by a giving it a name. 5. Close the file. 6. Open the file and see your picture.",
+      "basedOn": [
+        "5.2 To work in paint",
+        "5.3 Let's draw a picture",
+        "5.4 Come Let's Learn File Menu",
+        "5.5 Computer Games"
+      ],
+      "projectTitle": "My First Paint Picture",
+      "childInstructions": [
+        "Open Paint on the computer and start a new file.",
+        "Draw a house, a tree and a sun using the line, rectangle and circle tools.",
+        "Use the fill colour bucket to colour each part.",
+        "Save the picture with a name, like \"My House\", in your own folder. Close Paint.",
+        "Open Paint again, open your file and show your picture to the family. Then play one round of an offline game like Solitaire as a treat."
+      ],
+      "materials": [
+        "Family computer or laptop with Paint"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Help find Paint and the Save button, and keep game time short.",
+      "adaptationNote": "Kept as in the book; a short offline game (5.5) added as a reward. No downloading of games."
+    },
+    {
+      "lessonNumber": 6,
+      "lessonTitle": "Word Processing",
+      "source": "official",
+      "sourcePdfPage": 112,
+      "bookActivity": "1. Make the folder of your name on desktop. 2. Make a document about your description with the help of word processor which should have following text about you: Your name: Your age: Father's name: Mother's name: Address: Save this document in the folder of your name as a name (Bio-Data). Close the file. 3. Open the description file and do following activities on that file and save the file as a name (Bio-Data 1) (i) Make the name bold (ii) Make the age italic (iii) Change the colour of father's name as blue (iv) Underline mother's name (v) Decrease the font size of address 4. Move the address in between the age and father's name in Bio-Data1 and save it as a name Bio-Data 2.",
+      "basedOn": [
+        "6.3 Making a document",
+        "6.5 To make a new file",
+        "6.6 To open a file"
+      ],
+      "projectTitle": "All About Me Page",
+      "childInstructions": [
+        "Open the word processor (like Word or WordPad) and start a new file.",
+        "Type 5 lines: My name, My age, My favourite food, My favourite colour, My city.",
+        "Save it in your own folder as \"All About Me\" and close it.",
+        "Open it again. Make your name bold, your age italic, your favourite colour blue and underline your favourite food.",
+        "Save it again as \"All About Me 2\" and show it to the family."
+      ],
+      "materials": [
+        "Family computer or laptop with a word processor"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Sit with the child and help find the bold, italic, colour and underline buttons.",
+      "adaptationNote": "Bio-data with parents' names and full address replaced by fun facts and city only, to keep personal details private. The step of moving a line (step 4) is skipped to keep it short for a 7–8 year old."
+    }
+  ]
+}

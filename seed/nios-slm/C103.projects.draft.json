@@ -1,0 +1,570 @@
+{
+  "subjectCode": "C103",
+  "subjectName": "Mathematics (C103)",
+  "stageCode": "LEVEL_C",
+  "status": "draft",
+  "sourcePdfUrl": "https://nios.ac.in/media/documents/OBE_SLM/Math_C_level_103.pdf",
+  "sourceEdition": "adult",
+  "notes": "One project per real book lesson, for children of about 12–14 years (Level C). source=official: the book's own activity, reworded for a child (adult-only or unsafe parts replaced, see adaptationNote). source=derived: the lesson has no activity; the project is built from the lesson's own sections, cited in basedOn.",
+  "projects": [
+    {
+      "lessonNumber": 1,
+      "lessonTitle": "Natural and whole numbers (integers)",
+      "source": "derived",
+      "sourcePdfPage": 8,
+      "bookActivity": null,
+      "basedOn": [
+        "1.6 Factors and Multiples",
+        "1.8 Highest Common factor (HCF) and Least Common",
+        "1.9 Divisibility Rules"
+      ],
+      "projectTitle": "Kitchen Packing Puzzle: HCF & LCM",
+      "childInstructions": [
+        "Count two kinds of snacks at home, e.g. 24 biscuits and 36 toffees.",
+        "List all the factors of both numbers and find their HCF.",
+        "Pack them into the largest number of equal gift bags with nothing left over (that number is the HCF).",
+        "Find when two events meet again using LCM: a bus every 12 minutes and another every 18 minutes.",
+        "Test 5 bill totals with divisibility rules for 2, 3, 5, 9 and 11 and check with a calculator."
+      ],
+      "materials": [
+        "Biscuits, toffees or dried beans",
+        "Small paper bags or bowls",
+        "Notebook and pencil"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Provide the counting items and check the factor lists.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 2,
+      "lessonTitle": "Integers",
+      "source": "derived",
+      "sourcePdfPage": 35,
+      "bookActivity": null,
+      "basedOn": [
+        "2.2 Representation of Integers on Number line",
+        "2.4 Addition and Subtraction of integers using Number line",
+        "2.6 Operations on Integers"
+      ],
+      "projectTitle": "Lift and Thermometer Number Line",
+      "childInstructions": [
+        "Draw a long number line from -10 to +10 on a chart paper or with chalk on the floor.",
+        "Pretend the zero is the ground floor of a building; basements are negative floors.",
+        "Use a coin as the lift: start at +3, go down 7 floors and write the answer as 3 + (-7).",
+        "Make 8 such lift or temperature puzzles for a family member and solve them on the line.",
+        "Write the absolute value of each answer (how far the floor is from the ground)."
+      ],
+      "materials": [
+        "Chart paper or chalk",
+        "A coin or bottle cap",
+        "Pencil"
+      ],
+      "durationMinutes": 40,
+      "parentRole": "Solve the child's puzzles and let the child check your answers.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 3,
+      "lessonTitle": "Square, squareroot and cube, cube root",
+      "source": "derived",
+      "sourcePdfPage": 49,
+      "bookActivity": null,
+      "basedOn": [
+        "3.2 Squares of Natural numbers",
+        "3.4 Finding a square root of a perfect square by factorisation",
+        "3.8 Perfect Cube numbers"
+      ],
+      "projectTitle": "Square Tiles and Cube Blocks",
+      "childInstructions": [
+        "Use coins or buttons to build squares of side 1 to 6 and record how many you used each time.",
+        "Pick a square floor tile area (e.g. 144 small squares) and find its side by prime factorisation.",
+        "Stack sugar cubes, dice or small boxes into cubes of side 1, 2 and 3 and count them.",
+        "Make a table of squares up to 20 and cubes up to 10 and stick it on your wall.",
+        "Challenge a family member: guess the square root or cube root of a number from your table."
+      ],
+      "materials": [
+        "Coins or buttons",
+        "Dice, sugar cubes or matchboxes",
+        "Chart paper and sketch pens"
+      ],
+      "durationMinutes": 50,
+      "parentRole": "Play the guess-the-root challenge with the child.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 4,
+      "lessonTitle": "Introduction to algebra",
+      "source": "derived",
+      "sourcePdfPage": 69,
+      "bookActivity": null,
+      "basedOn": [
+        "4.1 Constant and Variable",
+        "4.3 Perimeter of a square",
+        "4.6 Like and Unlike Terms"
+      ],
+      "projectTitle": "Matchstick Pattern Rules",
+      "childInstructions": [
+        "Make a row of squares using ice-cream sticks or ear-buds: 1 square, 2 squares, 3 squares.",
+        "Count the sticks each time and write the rule using a variable, e.g. sticks = 3n + 1.",
+        "Measure one square tile at home and write its perimeter as 4 × s.",
+        "Write 6 terms on chits (like 3x, 5y, 2x, 7, y, 4) and sort them into like and unlike groups."
+      ],
+      "materials": [
+        "Ice-cream sticks or ear-buds",
+        "Measuring tape",
+        "Paper chits and pencil"
+      ],
+      "durationMinutes": 40,
+      "parentRole": "Hand over used matchsticks only and check the rule written.",
+      "adaptationNote": "Use only burnt or unlit matchsticks as counters; never strike them."
+    },
+    {
+      "lessonNumber": 5,
+      "lessonTitle": "Algebraic expressions and operations",
+      "source": "derived",
+      "sourcePdfPage": 85,
+      "bookActivity": null,
+      "basedOn": [
+        "5.1 Concept of Algebraic Expressions",
+        "5.6 Value of Algebraic Expression",
+        "5.7 Addition of Algebraic Expressions"
+      ],
+      "projectTitle": "Kirana Shopping Expressions",
+      "childInstructions": [
+        "Let p = price of one packet of biscuits and m = price of one litre of milk.",
+        "Write an expression for a shopping list, e.g. 3p + 2m, and another for next week's list.",
+        "Add the two expressions by combining like terms.",
+        "Look at real prices on packets at home and find the value of each expression in ₹.",
+        "Write the type (monomial, binomial, trinomial) of each expression you made."
+      ],
+      "materials": [
+        "Grocery packets with printed prices",
+        "Notebook and pencil"
+      ],
+      "durationMinutes": 40,
+      "parentRole": "Help find prices on packets and check the totals.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 6,
+      "lessonTitle": "Linear equations in one variable",
+      "source": "derived",
+      "sourcePdfPage": 100,
+      "bookActivity": null,
+      "basedOn": [
+        "6.1 Concept of Equation",
+        "6.2 Linear Equations",
+        "6.3 Solving Linear Equations"
+      ],
+      "projectTitle": "Balance Scale Mystery Numbers",
+      "childInstructions": [
+        "Make a simple balance from a hanger, string and two paper cups.",
+        "Put a hidden number of coins (x) plus 3 coins in one cup and 7 coins in the other so they balance.",
+        "Write the equation x + 3 = 7 and solve it by removing the same coins from both sides.",
+        "Make 5 word puzzles from home life, e.g. 'Dad is 3 times my age plus 2; he is 41'.",
+        "Solve each puzzle as a linear equation and check by putting the answer back."
+      ],
+      "materials": [
+        "Clothes hanger",
+        "String and two paper cups",
+        "Coins"
+      ],
+      "durationMinutes": 50,
+      "parentRole": "Help set up the balance and try solving the child's puzzles.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 7,
+      "lessonTitle": "Ratio and proportion",
+      "source": "derived",
+      "sourcePdfPage": 111,
+      "bookActivity": null,
+      "basedOn": [
+        "7.1 Ratio",
+        "7.2 Proportion",
+        "7.4 Unitary method"
+      ],
+      "projectTitle": "Recipe Scaling Chef",
+      "childInstructions": [
+        "Pick a family recipe like lemonade or poha and write the ratio of ingredients.",
+        "Use the unitary method to find the amount for 1 person.",
+        "Rewrite the recipe for 2, 5 and 8 people.",
+        "Check that each new recipe is in proportion to the original.",
+        "Make the lemonade for the family using your scaled recipe."
+      ],
+      "materials": [
+        "A simple recipe",
+        "Measuring cups or spoons",
+        "Lemons, sugar, water"
+      ],
+      "durationMinutes": 50,
+      "parentRole": "Supervise in the kitchen and cut the lemons yourself.",
+      "adaptationNote": "A grown-up does any cutting; the child measures and mixes only."
+    },
+    {
+      "lessonNumber": 8,
+      "lessonTitle": "Percentage and it’s application",
+      "source": "derived",
+      "sourcePdfPage": 130,
+      "bookActivity": null,
+      "basedOn": [
+        "8.2 Find out a specific percent of a given amount",
+        "8.3 Profit and Loss",
+        "8.4 Discount"
+      ],
+      "projectTitle": "Sale Season Discount Detective",
+      "childInstructions": [
+        "Collect 5 old bills, newspaper ads or online sale screenshots showing MRP and discount.",
+        "For each item, calculate the discount in ₹ and the selling price.",
+        "Check which offer is better: 'Flat 20% off' or '₹100 off on ₹400'.",
+        "Pretend you run a lemonade stall: buy at ₹50, sell at ₹65 and find the profit percent.",
+        "Make a poster of your best-deal tips."
+      ],
+      "materials": [
+        "Old bills or newspaper ads",
+        "Calculator for checking",
+        "Chart paper"
+      ],
+      "durationMinutes": 50,
+      "parentRole": "Provide old bills or ads and discuss the best deal.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 9,
+      "lessonTitle": "Simple and compound interest",
+      "source": "derived",
+      "sourcePdfPage": 146,
+      "bookActivity": null,
+      "basedOn": [
+        "9.1 Simple Interest",
+        "9.2 Compound Interest"
+      ],
+      "projectTitle": "Pretend Piggy Bank: Simple vs Compound",
+      "childInstructions": [
+        "Set up a pretend bank with play money and make a passbook from a notebook.",
+        "Deposit ₹1,000 of play money at 10% per year.",
+        "Work out the simple interest for 3 years and write it in the passbook.",
+        "Now work out compound interest for the same 3 years, year by year.",
+        "Compare the two totals and draw a bar for each year to show the difference."
+      ],
+      "materials": [
+        "Play money (paper notes)",
+        "Notebook as passbook",
+        "Pencil and ruler"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Act as the bank manager and check each year's interest.",
+      "adaptationNote": "Uses play money and a pretend bank only; no real money, loans or accounts."
+    },
+    {
+      "lessonNumber": 10,
+      "lessonTitle": "Fundamental geometrical concepts",
+      "source": "derived",
+      "sourcePdfPage": 161,
+      "bookActivity": null,
+      "basedOn": [
+        "10.9 Using the scale draw a line segment of given measure"
+      ],
+      "projectTitle": "Geometry Box Treasure Map",
+      "childInstructions": [
+        "Find examples of a point, a line and a plane in your home (a dot on paper, a tight string, the table top).",
+        "Use your ruler and divider to draw line segments of 4 cm, 7.5 cm and 10.2 cm.",
+        "Draw a treasure map of your room with paths as line segments of exact lengths.",
+        "Mark intersecting lines, parallel lines and three lines meeting at one point (concurrent) on the map.",
+        "Ask a family member to follow the map using a ruler to measure."
+      ],
+      "materials": [
+        "Geometry box (ruler, divider, compass)",
+        "A4 paper",
+        "Pencil"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Follow the map and check two measurements.",
+      "adaptationNote": "The extracted sections for this lesson are mostly figure captions; the project follows the lesson's objectives (point, line, plane, instruments, drawing segments)."
+    },
+    {
+      "lessonNumber": 11,
+      "lessonTitle": "Angle and parallel lines",
+      "source": "derived",
+      "sourcePdfPage": 183,
+      "bookActivity": null,
+      "basedOn": [
+        "11.3 Measure of Angles",
+        "11.6 Pairs of Angles",
+        "11.8 Pairs of Parallel Lines"
+      ],
+      "projectTitle": "Angle Hunt at Home",
+      "childInstructions": [
+        "Use a protractor to measure 8 angles at home: an open door, scissors handles (closed), a clock at 4 o'clock, a book corner.",
+        "Classify each as acute, right, obtuse or straight.",
+        "Draw two lines crossing each other and check that vertically opposite angles are equal.",
+        "Find parallel lines at home (railings, window bars) and draw a line crossing them.",
+        "Measure the corresponding and alternate angles and write what you notice."
+      ],
+      "materials": [
+        "Protractor",
+        "Ruler",
+        "Paper and pencil"
+      ],
+      "durationMinutes": 50,
+      "parentRole": "Open the door to different angles for the child to measure.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 12,
+      "lessonTitle": "Triangles and its types",
+      "source": "derived",
+      "sourcePdfPage": 217,
+      "bookActivity": null,
+      "basedOn": [
+        "12.5 Sum of Angles of a Triangle",
+        "12.7 Sum of any two sides of a Triangle",
+        "12.11 Property of Right Triangle (Pythagoras Theorem)"
+      ],
+      "projectTitle": "Straw Triangles Lab",
+      "childInstructions": [
+        "Cut paper triangles of different shapes, tear off the three corners and line them up to see they make 180°.",
+        "Use straws or ice-cream sticks of lengths 3, 4, 5 and 2, 3, 6 to try making triangles; note which ones fail and why.",
+        "Build a 3-4-5 right triangle with a measuring tape and check 3² + 4² = 5².",
+        "Find a right-angled corner at home and check it with the 3-4-5 rule.",
+        "Sort your triangles as equilateral, isosceles, scalene, acute, right or obtuse."
+      ],
+      "materials": [
+        "Paper",
+        "Straws or ice-cream sticks",
+        "Child-safe scissors",
+        "Measuring tape"
+      ],
+      "durationMinutes": 50,
+      "parentRole": "Hold the tape for the 3-4-5 corner check.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 13,
+      "lessonTitle": "Quadrilaterals and its types",
+      "source": "derived",
+      "sourcePdfPage": 237,
+      "bookActivity": null,
+      "basedOn": [
+        "13.1 Quadrilateral and its different parts",
+        "13.2 Sum of angles of a Quadrilateral",
+        "13.3 Trapezium, Parallelogram, Rectangle,"
+      ],
+      "projectTitle": "Four-Sided Shape Spotter",
+      "childInstructions": [
+        "Find and draw 6 four-sided objects at home (a door, a kite, a cutting board, a tile).",
+        "Name each one: square, rectangle, parallelogram, trapezium, rhombus or kite.",
+        "Draw any quadrilateral, measure all four angles and check they add up to 360°.",
+        "Draw a diagonal and show it splits the shape into two triangles (2 × 180°).",
+        "Make a chart listing the properties of each shape."
+      ],
+      "materials": [
+        "Protractor and ruler",
+        "Paper",
+        "Colour pencils"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Help find shapes and check the angle sums.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 14,
+      "lessonTitle": "Circle",
+      "source": "derived",
+      "sourcePdfPage": 244,
+      "bookActivity": null,
+      "basedOn": [
+        "14.1 Parts and elements of circle",
+        "14.2 Drawing a Circle",
+        "14.3 Measure of an angle in a semi-circle"
+      ],
+      "projectTitle": "Bangle Circle Explorer",
+      "childInstructions": [
+        "Trace a bangle or steel plate on paper and label centre, radius, diameter, chord and arc.",
+        "Draw circles of radius 3 cm and 5 cm with a compass.",
+        "Mark a diameter, pick 4 points on the circle and join each to both ends of the diameter.",
+        "Measure each angle you made and write what you notice (all are 90°).",
+        "Draw two chords of equal length and measure their distance from the centre."
+      ],
+      "materials": [
+        "Bangle or plate",
+        "Compass, ruler and protractor",
+        "Paper"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Check that the compass is used carefully and labels are correct.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 15,
+      "lessonTitle": "Congruent and symmetric figures",
+      "source": "derived",
+      "sourcePdfPage": 253,
+      "bookActivity": null,
+      "basedOn": [
+        "15.1 Congruency",
+        "15.4 Symmetry",
+        "15.5 Number of Axis or Lines of symmetry"
+      ],
+      "projectTitle": "Rangoli Symmetry Designer",
+      "childInstructions": [
+        "Cut out two triangles by placing one paper over another, and check they match exactly (congruent).",
+        "Fold paper and cut shapes to find how many lines of symmetry a square, rectangle and circle have.",
+        "Collect 6 letters of the alphabet and draw their lines of symmetry.",
+        "Design a rangoli on paper with 4 lines of symmetry and colour it.",
+        "Show a family member how folding along each line makes the halves match."
+      ],
+      "materials": [
+        "Paper",
+        "Child-safe scissors",
+        "Colour pencils or rangoli colours"
+      ],
+      "durationMinutes": 60,
+      "parentRole": "Admire the rangoli and check the symmetry lines by folding.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 16,
+      "lessonTitle": "Area of plane figure",
+      "source": "derived",
+      "sourcePdfPage": 264,
+      "bookActivity": null,
+      "basedOn": [
+        "16.5 Area of a triangle with the help of Graph Paper",
+        "16.9 Area of a rectangle and square",
+        "16.12 Circumference of a circle",
+        "16.13 Area of circle"
+      ],
+      "projectTitle": "Room Floor and Plate Measuring Project",
+      "childInstructions": [
+        "Measure the length and breadth of your room and find its perimeter and area.",
+        "Count how many floor tiles cover it and compare with your area answer.",
+        "Trace a leaf or a triangle on graph paper and find its area by counting squares.",
+        "Wrap a thread around a round plate to find its circumference and check with 2πr.",
+        "Find the area of the plate using πr²."
+      ],
+      "materials": [
+        "Measuring tape",
+        "Graph paper",
+        "Thread",
+        "Round plate"
+      ],
+      "durationMinutes": 60,
+      "parentRole": "Help hold the tape while measuring the room.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 17,
+      "lessonTitle": "Volume of solids",
+      "source": "derived",
+      "sourcePdfPage": 287,
+      "bookActivity": null,
+      "basedOn": [
+        "17.1 Faces of a Cuboid",
+        "17.4 Surface area of a cube and cuboid",
+        "17.6 The volume of a cube and cuboid"
+      ],
+      "projectTitle": "Box Volume Challenge",
+      "childInstructions": [
+        "Collect 4 boxes (toothpaste, shoe, cereal, sweet box).",
+        "Count faces, edges and vertices of one box.",
+        "Measure length, breadth and height of each and calculate volume (l × b × h).",
+        "Calculate the paper needed to wrap each box (surface area).",
+        "Predict which box holds the most, then fill two with rice or dal to check."
+      ],
+      "materials": [
+        "4 empty boxes",
+        "Ruler or measuring tape",
+        "Rice or dal",
+        "Notebook"
+      ],
+      "durationMinutes": 50,
+      "parentRole": "Help with the rice test and pour the grains back.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 18,
+      "lessonTitle": "Introduction to statistics",
+      "source": "derived",
+      "sourcePdfPage": 295,
+      "bookActivity": null,
+      "basedOn": [
+        "18.1 Collection of Data",
+        "18.3 Use of frequency to present the data",
+        "18.8 Drawing Bar Graph",
+        "18.11 Pie-chart"
+      ],
+      "projectTitle": "Family and Friends Survey with Graphs",
+      "childInstructions": [
+        "Ask 15-20 family members or neighbours (with a grown-up) a question like 'Favourite cricket team?' or 'How many hours of sleep?'.",
+        "Make a tally and frequency table of the answers.",
+        "Draw a bar graph on graph paper with a suitable scale.",
+        "Draw a pie chart of the same data using a protractor.",
+        "Write 3 things your graphs tell you."
+      ],
+      "materials": [
+        "Notebook",
+        "Graph paper",
+        "Protractor and colour pencils"
+      ],
+      "durationMinutes": 60,
+      "parentRole": "Go with the child to ask neighbours or arrange phone calls.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 19,
+      "lessonTitle": "Introduction of vedic mathematics",
+      "source": "derived",
+      "sourcePdfPage": 323,
+      "bookActivity": null,
+      "basedOn": [
+        "19.2 Vedic Mathematics Sutras and their meaning",
+        "19.5 Addition",
+        "19.8 Subtraction"
+      ],
+      "projectTitle": "Vedic Speed-Adding Card Race",
+      "childInstructions": [
+        "Make 20 cards with 2- and 3-digit addition and subtraction sums like 76 + 87.",
+        "Learn the left-to-right adding method from the book (add tens first, then ones).",
+        "Use 'all from nine and the last from ten' to subtract from 100 or 1000 quickly.",
+        "Race a family member: you use Vedic tricks, they use the normal way; time both.",
+        "Record your scores over 3 rounds and see if you get faster."
+      ],
+      "materials": [
+        "Card sheet cut into cards",
+        "Pencil",
+        "Stopwatch or phone timer"
+      ],
+      "durationMinutes": 40,
+      "parentRole": "Be the race opponent and keep time.",
+      "adaptationNote": "Sutra names in the extracted section titles are garbled (Hindi font); the project uses the English meanings from the book."
+    },
+    {
+      "lessonNumber": 20,
+      "lessonTitle": "Application of vedic mathematics",
+      "source": "derived",
+      "sourcePdfPage": 334,
+      "bookActivity": null,
+      "basedOn": [
+        "20.3 Multiplication Sutra (Base-such base)",
+        "20.12 Cube root of six or less than six digit numbers"
+      ],
+      "projectTitle": "Vedic Multiplication Magic Show",
+      "childInstructions": [
+        "Learn the base method from the book for numbers near 100, like 104 × 109 and 97 × 95.",
+        "Practise squaring numbers near 100 like 107² and 98².",
+        "Learn how to find the cube root of a perfect cube like 4913 from its last digit.",
+        "Make 10 'magic trick' cards and perform them for your family, answering faster than their calculator.",
+        "Let them check each answer on a calculator."
+      ],
+      "materials": [
+        "Card sheet",
+        "Pencil",
+        "Calculator for the audience"
+      ],
+      "durationMinutes": 50,
+      "parentRole": "Be the audience and check the answers with a calculator.",
+      "adaptationNote": "Sutra names in the extracted section titles are garbled (Hindi font); the project follows the English examples in the book."
+    }
+  ]
+}

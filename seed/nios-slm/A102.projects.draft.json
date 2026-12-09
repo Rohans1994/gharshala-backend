@@ -1,0 +1,333 @@
+{
+  "subjectCode": "A102",
+  "subjectName": "Environmental Studies (A102)",
+  "stageCode": "LEVEL_A",
+  "status": "draft",
+  "sourcePdfUrl": "https://nios.ac.in/media/documents/OBE_SLM/EVS_Level_A_english_medium.pdf",
+  "sourceEdition": "adult",
+  "notes": "One project per real book lesson, for children of about 7–8 years (Level A). source=official: the book's own activity, reworded for a child (adult-only parts replaced, see adaptationNote). source=derived: the lesson has no activity; the project is built from the lesson's own sections, cited in basedOn.",
+  "projects": [
+    {
+      "lessonNumber": 1,
+      "lessonTitle": "Concept of Family and Interpersonal Relations",
+      "source": "official",
+      "sourcePdfPage": 21,
+      "bookActivity": "Listen to the childhood instance of an elder and write it in your own words.",
+      "basedOn": [
+        "1.1 What is a Family?",
+        "1.5 Respect for Elders"
+      ],
+      "projectTitle": "Grandparent Childhood Story Book",
+      "childInstructions": [
+        "Ask Dadi, Nani or another elder: \"What did you play when you were my age?\"",
+        "Listen to one full story and remember 3 things from it.",
+        "Draw the story in 3 boxes: beginning, middle and end.",
+        "Write one sentence (or tell a grown-up to write your words) under each box.",
+        "Read your story book back to the elder."
+      ],
+      "materials": [
+        "A4 sheet folded into a booklet",
+        "Crayons or colour pencils"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Arrange a call or visit with an elder; help write the sentences if needed.",
+      "adaptationNote": "Book asks the learner to write the story; a child may draw it and dictate the words."
+    },
+    {
+      "lessonNumber": 2,
+      "lessonTitle": "Our Social Environment",
+      "source": "derived",
+      "sourcePdfPage": 23,
+      "bookActivity": null,
+      "basedOn": [
+        "2.1 The Professions in our Neighbourhood",
+        "2.3 Respect of People associated with Neighbourhood",
+        "2.4 Public Services Around Us"
+      ],
+      "projectTitle": "Neighbourhood Helpers Thank-You Cards",
+      "childInstructions": [
+        "On a walk, spot 4 helpers near your home (for example a vegetable seller, watchman, postman or doctor).",
+        "Draw each helper with the tools they use.",
+        "Under each drawing write what they do for us.",
+        "Make one thank-you card and give it to a helper with a grown-up."
+      ],
+      "materials": [
+        "Paper",
+        "Crayons",
+        "Card sheet for the thank-you card"
+      ],
+      "durationMinutes": 60,
+      "parentRole": "Accompany the walk and the card giving.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 3,
+      "lessonTitle": "Our Festivals",
+      "source": "official",
+      "sourcePdfPage": 52,
+      "bookActivity": "1. Try to tell us any one bad habit on a festival - like smoking, chewing of tobacco, drinking of alcohol, etc. 2. Clean the neighbourhood and the village with the help of villagers and people of neighbourhood on every festival.",
+      "basedOn": [
+        "3.1 Makara Sankranti",
+        "3.6 Deepawali",
+        "3.8 Some Other Festivals",
+        "3.9 National Festivals"
+      ],
+      "projectTitle": "Clean & Green Festival Helper",
+      "childInstructions": [
+        "Pick the next festival your family celebrates and draw how you celebrate it.",
+        "Make a list of 3 things that make a festival dirty or unsafe (litter, loud crackers, wasting food).",
+        "After the festival, help a grown-up clean one area: your room, balcony or building entrance.",
+        "Take a before and after photo or drawing."
+      ],
+      "materials": [
+        "Paper",
+        "Crayons",
+        "Dustpan and a cloth bag for litter"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Supervise the clean-up; talk about safe celebration.",
+      "adaptationNote": "Smoking, tobacco and alcohol examples removed for children; replaced with litter, crackers and food waste. Community clean-up scaled to the child's home area."
+    },
+    {
+      "lessonNumber": 4,
+      "lessonTitle": "The Environment",
+      "source": "derived",
+      "sourcePdfPage": 53,
+      "bookActivity": null,
+      "basedOn": [
+        "4.3 Living Things - Plants and Trees, Animals and Other",
+        "4.4 Non-Living Things",
+        "4.5 Identification of Common Plants and Animals"
+      ],
+      "projectTitle": "Living & Non-Living Treasure Hunt",
+      "childInstructions": [
+        "Walk around your home or a park and collect or photograph 10 things.",
+        "Sort them into two groups: living and non-living.",
+        "Paste or draw them on a chart with two columns.",
+        "For each living thing, write one way you know it is alive (grows, eats, breathes)."
+      ],
+      "materials": [
+        "Chart paper",
+        "Glue",
+        "Leaves, stones, pictures from old magazines"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Go along on the hunt; ask \"How do you know it's alive?\"",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 5,
+      "lessonTitle": "Conservation of Environment",
+      "source": "official",
+      "sourcePdfPage": 86,
+      "bookActivity": "i. With the help of other villagers make your village pond deeper. Collect rainwater in it. Arrange for its cleanliness. ii. Prepare compost from the garbage generated at your place.",
+      "basedOn": [
+        "5.6 Conservation of Environment",
+        "5.8 Conservation of Water"
+      ],
+      "projectTitle": "Kitchen-Waste Compost Pot & Rainwater Jar",
+      "childInstructions": [
+        "With a grown-up, put soil in a pot or bucket with holes at the bottom.",
+        "Every day for a week, add vegetable and fruit peels and cover them with a little soil.",
+        "Keep a rain jar or bucket on the balcony and mark the water level each day it rains.",
+        "Draw what changes you see in the compost pot at the end of the week."
+      ],
+      "materials": [
+        "Old pot or bucket",
+        "Soil",
+        "Vegetable peels",
+        "Jar with a marker"
+      ],
+      "durationMinutes": 30,
+      "parentRole": "Set up the pot; continue the compost over the following weeks.",
+      "adaptationNote": "Deepening the village pond is adult community work; replaced with collecting rainwater in a jar at home. The compost activity is kept as in the book."
+    },
+    {
+      "lessonNumber": 6,
+      "lessonTitle": "Sun-Moon-Stars, Day-Night and Seasons",
+      "source": "official",
+      "sourcePdfPage": 99,
+      "bookActivity": "1. See, when the days and nights are equal. 2. When does the longest day and the longest night occur? 3. When does the smallest day and the smallest night occur? 4. See the Ursa Major, Milky Way or Comet, Pole Star at night. From where do these rise and at what time?",
+      "basedOn": [
+        "6.1 Our Solar System",
+        "6.2 How do Day and Night Occur?"
+      ],
+      "projectTitle": "Sunrise-Sunset & Night Sky Diary",
+      "childInstructions": [
+        "For one week, note the sunrise and sunset time (from a newspaper or a grown-up's phone).",
+        "Each evening, look at the Moon and draw its shape.",
+        "On a clear night, look for the Saptarishi (Big Dipper) stars with a grown-up and draw them.",
+        "At the end of the week: did the days get longer or shorter?"
+      ],
+      "materials": [
+        "Notebook",
+        "Pencil"
+      ],
+      "durationMinutes": 20,
+      "parentRole": "Check the times and do the night-sky watching together.",
+      "adaptationNote": "Kept as in the book; equinox/solstice questions are simplified into a one-week sunrise/sunset diary."
+    },
+    {
+      "lessonNumber": 7,
+      "lessonTitle": "Our Basic Needs",
+      "source": "derived",
+      "sourcePdfPage": 101,
+      "bookActivity": null,
+      "basedOn": [
+        "7.1 Air",
+        "7.2 Water",
+        "7.3 Food",
+        "7.4 Clothing",
+        "7.5 Shelter (house)"
+      ],
+      "projectTitle": "My Five Basic Needs Poster",
+      "childInstructions": [
+        "Divide a chart into 5 boxes: Air, Water, Food, Clothing, Shelter.",
+        "In each box draw or paste a picture of how your family gets it.",
+        "Write one way to save or care for each (for example: close the tap, don't waste food).",
+        "Explain your poster to your family."
+      ],
+      "materials": [
+        "Chart paper",
+        "Old magazines",
+        "Glue",
+        "Crayons"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Help find pictures; listen to the explanation.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 8,
+      "lessonTitle": "Food",
+      "source": "official",
+      "sourcePdfPage": 119,
+      "bookActivity": "Write in a copy what you ate the whole day. Repeat the same activity for full one week. After one week, try to find out whether you have eaten balanced food or not. If not, try to make your food balanced.",
+      "basedOn": [
+        "8.2 Components of Food",
+        "8.3 Sources and functions of main components of food"
+      ],
+      "projectTitle": "My One-Week Food Diary & Balanced Plate",
+      "childInstructions": [
+        "Every day for one week, draw or write what you ate for breakfast, lunch and dinner.",
+        "Colour each food: green for vegetables and fruits, yellow for roti/rice, red for dal, milk or eggs.",
+        "At the end of the week, count the colours. Which colour is missing most?",
+        "Draw one balanced plate with all three colours for next week."
+      ],
+      "materials": [
+        "Notebook",
+        "Green, yellow and red crayons"
+      ],
+      "durationMinutes": 15,
+      "parentRole": "Help fill the diary each evening; plan one balanced meal together.",
+      "adaptationNote": "Kept as in the book; a colour code makes 'balanced food' checkable for a child."
+    },
+    {
+      "lessonNumber": 9,
+      "lessonTitle": "Care and cleanliness of external organs",
+      "source": "official",
+      "sourcePdfPage": 130,
+      "bookActivity": "Answer Yes/No questions about daily hygiene habits (brushing teeth, washing hands, bathing, nails, hair, handkerchief), count the YES answers and form the habits whose answers are NO.",
+      "basedOn": [
+        "9.1 External body organs",
+        "9.2 Care and cleanliness of body parts/organs"
+      ],
+      "projectTitle": "My Clean Habits Tick Chart",
+      "childInstructions": [
+        "Make a chart with 7 days and these habits: brush teeth morning and night, wash hands before eating, bath, cut nails, comb hair, cover nose when sneezing.",
+        "Tick each habit every day for one week.",
+        "On Sunday count your ticks.",
+        "Choose one habit you missed and practise it every day next week."
+      ],
+      "materials": [
+        "Chart paper",
+        "Ruler",
+        "Pencil",
+        "Stickers (optional)"
+      ],
+      "durationMinutes": 15,
+      "parentRole": "Check the chart each night and praise progress.",
+      "adaptationNote": "The book's Yes/No checklist is turned into a 7-day tick chart. Questions about private parts are left to the parent's discretion."
+    },
+    {
+      "lessonNumber": 10,
+      "lessonTitle": "Transport and Communication",
+      "source": "derived",
+      "sourcePdfPage": 133,
+      "bookActivity": null,
+      "basedOn": [
+        "10.1 Transport System",
+        "10.2 Means of Communication"
+      ],
+      "projectTitle": "Land, Water & Air Transport Sort + Tin-Can Phone",
+      "childInstructions": [
+        "Cut out or draw 9 vehicles and sort them into land, water and air.",
+        "Paste them on a chart with three columns.",
+        "Make a tin-can or paper-cup telephone with a string and talk to a family member across the room.",
+        "Write the ways your family talks to faraway relatives (phone, letter, video call)."
+      ],
+      "materials": [
+        "Old magazines",
+        "Chart paper",
+        "2 paper cups and 3 metres of string"
+      ],
+      "durationMinutes": 60,
+      "parentRole": "Make holes in the cups and help tie the string.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 11,
+      "lessonTitle": "National Identity",
+      "source": "official",
+      "sourcePdfPage": 160,
+      "bookActivity": "1. File the complaint of the person who kills the national animal/bird. 2. Celebrate the national days 26th January, 15th August with the villagers.",
+      "basedOn": [
+        "11.1 Our National Flag",
+        "11.4 National Animal",
+        "11.5 National Bird",
+        "11.10 Our National Days or Festivals"
+      ],
+      "projectTitle": "National Symbols Album & Save-the-Tiger Poster",
+      "childInstructions": [
+        "Make a 6-page album: National Flag, Emblem, Animal (tiger), Bird (peacock), Flower (lotus) and Anthem.",
+        "Draw and colour each symbol and write its name.",
+        "Make one poster: \"Protect our tiger and peacock\".",
+        "On the next national day (26 January or 15 August), join the flag hoisting in your building or society."
+      ],
+      "materials": [
+        "Paper",
+        "Crayons",
+        "Stapler for the album"
+      ],
+      "durationMinutes": 60,
+      "parentRole": "Take the child to a national-day celebration.",
+      "adaptationNote": "Filing a complaint against people who kill the national animal or bird is an adult task; replaced with an awareness poster. National-day celebration kept."
+    },
+    {
+      "lessonNumber": 12,
+      "lessonTitle": "Our Social and Economic Environment",
+      "source": "official",
+      "sourcePdfPage": 172,
+      "bookActivity": "1. Under right to information, get information about funds released by the government for development of your village/ward, expenditure made and work completed. 2. Try to get non-school children enrolled in school.",
+      "basedOn": [
+        "12.1 Globalization",
+        "12.2 Right to Education"
+      ],
+      "projectTitle": "Every Child Learns: Share-a-Book Corner",
+      "childInstructions": [
+        "Talk with a grown-up: why should every child get to learn?",
+        "Pick 3 old storybooks or colouring books you have finished.",
+        "Make a bookmark for each one that says \"Happy reading!\".",
+        "Give the books to a child who needs them, with a grown-up (a neighbour's child, a local NGO or a library box)."
+      ],
+      "materials": [
+        "Old books",
+        "Card for bookmarks",
+        "Crayons"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Choose where to donate and go along.",
+      "adaptationNote": "RTI requests and school-enrolment drives are adult tasks; replaced with a book-sharing activity based on 12.2 Right to Education."
+    }
+  ]
+}

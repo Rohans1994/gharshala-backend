@@ -1,0 +1,216 @@
+{
+  "subjectCode": "A103",
+  "subjectName": "Mathematics (A103)",
+  "stageCode": "LEVEL_A",
+  "status": "draft",
+  "sourcePdfUrl": "https://nios.ac.in/media/documents/OBE_SLM/Math_Level_A_english_medium.pdf",
+  "sourceEdition": "adult",
+  "notes": "One project per real book lesson, for children of about 7–8 years (Level A). source=official: the book's own activity, reworded for a child (adult-only parts replaced, see adaptationNote). source=derived: the lesson has no activity; the project is built from the lesson's own sections, cited in basedOn.",
+  "projects": [
+    {
+      "lessonNumber": 1,
+      "lessonTitle": "Reading, Understanding, Forming and Writing Numbers",
+      "source": "derived",
+      "sourcePdfPage": 7,
+      "bookActivity": null,
+      "basedOn": [
+        "1.7 Let us know the place value of digits in numbers",
+        "1.10 Let us know the expended form of numbers",
+        "1.11 Let us now know the smaller, bigger, equal numbers and the symbols",
+        "1.13 Let us now understand to read and write numbers in descending -"
+      ],
+      "projectTitle": "Bundle Bank: Hundreds, Tens and Ones",
+      "childInstructions": [
+        "Make bundles of 10 ice-cream sticks (or straws) with a rubber band. Ten bundles of 10 tied together make one big bundle of 100.",
+        "A grown-up calls out a number like 246. Build it with 2 big bundles, 4 small bundles and 6 loose sticks.",
+        "Write the number in digits and in words, and in expanded form: 246 = 200 + 40 + 6.",
+        "Build two numbers side by side and put a paper card with >, < or = between them.",
+        "Write 5 of your numbers on cards and line them up from biggest to smallest, then from smallest to biggest."
+      ],
+      "materials": [
+        "About 100–150 ice-cream sticks or straws",
+        "Rubber bands",
+        "Paper cards",
+        "Pencil"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Call out numbers and check the words and expanded forms.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 2,
+      "lessonTitle": "Addition and subtraction of numbers",
+      "source": "derived",
+      "sourcePdfPage": 37,
+      "bookActivity": null,
+      "basedOn": [
+        "2.1 Let us know the importance and usage of addition and subtraction in",
+        "2.6 Let us now learn how to add two three digit numbers with carryover",
+        "2.7 Let us learn to solve word problems based on addition",
+        "2.12 Let us now understand subtraction of three digit numbers with borrowing"
+      ],
+      "projectTitle": "Pretend Kirana Shop",
+      "childInstructions": [
+        "Set up a pretend kirana shop with 6 things from the kitchen (a packet of biscuits, a soap, a bag of rice).",
+        "Make a price tag for each thing, for example ₹45 or ₹128.",
+        "A grown-up is the customer and buys two things. Add the prices on paper to find the total bill.",
+        "The customer pays with paper notes of ₹500. Subtract to find how much change to give back.",
+        "Swap roles: you buy, the grown-up keeps the shop, and you check their sums."
+      ],
+      "materials": [
+        "Packets and boxes from the kitchen",
+        "Paper for price tags and pretend notes",
+        "Pencil",
+        "Notebook for bills"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Play the customer and choose prices that need carrying and borrowing.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 3,
+      "lessonTitle": "Multiplication",
+      "source": "derived",
+      "sourcePdfPage": 59,
+      "bookActivity": null,
+      "basedOn": [
+        "3.2 Let us learn to multiply",
+        "3.4 Let us learn to consturct and write tables from 2 to 10",
+        "3.9 Solving daily life problems"
+      ],
+      "projectTitle": "Rangoli Dot Tables",
+      "childInstructions": [
+        "Draw rows of dots on paper like a rangoli grid: 3 rows of 4 dots.",
+        "Count by adding: 4 + 4 + 4 = 12. Then write it as 3 × 4 = 12.",
+        "Make new grids for one table (for example the table of 5) from 5 × 1 to 5 × 10 and write each answer.",
+        "Find one real thing at home to multiply, like 4 plates with 3 rotis each, or 6 bangles on each of 2 arms.",
+        "Decorate your best dot grid with colours to make a rangoli and stick your table chart on the wall."
+      ],
+      "materials": [
+        "Paper",
+        "Pencil",
+        "Crayons or colour pencils"
+      ],
+      "durationMinutes": 40,
+      "parentRole": "Help pick a table to practise and ask one real-life multiplication question.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 4,
+      "lessonTitle": "Division",
+      "source": "derived",
+      "sourcePdfPage": 71,
+      "bookActivity": null,
+      "basedOn": [
+        "4.1 Let's understand the importance and usage of division in daily life",
+        "4.2 Let's know to write and method of solution of division",
+        "4.5 Let's know the usage of division in daily life"
+      ],
+      "projectTitle": "Fair Share Party",
+      "childInstructions": [
+        "Take 24 small things like peanuts, beads or buttons, and 4 bowls.",
+        "Share them one by one into the bowls until none are left. Count how many are in each bowl.",
+        "Write it as 24 ÷ 4 = 6. Check by taking away 4 at a time: how many times can you take away 4?",
+        "Try again with 3 bowls, then 6 bowls. Is anything left over? That is the remainder.",
+        "Share a real snack fairly among the family at teatime."
+      ],
+      "materials": [
+        "24–30 small items (peanuts, beads, buttons)",
+        "3–6 small bowls",
+        "Paper",
+        "Pencil"
+      ],
+      "durationMinutes": 30,
+      "parentRole": "Give the numbers to share and help write the division sums.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 5,
+      "lessonTitle": "Fraction",
+      "source": "derived",
+      "sourcePdfPage": 83,
+      "bookActivity": null,
+      "basedOn": [
+        "5.1 Let's know the importance and use of fraction in daily life",
+        "5.2 Let's know about numerater and denominater",
+        "5.3 Let's know one-fourth"
+      ],
+      "projectTitle": "Paper Roti Fractions",
+      "childInstructions": [
+        "Cut three paper circles (rotis) by tracing a steel plate.",
+        "Fold the first roti into 2 equal parts, the second into 3 equal parts and the third into 4 equal parts.",
+        "Colour one part of each roti and write its fraction: 1/2, 1/3 and 1/4.",
+        "Point to the top number (numerator: parts coloured) and the bottom number (denominator: total equal parts).",
+        "At lunch, find something cut in halves or quarters, like a roti or an apple, and say its fraction."
+      ],
+      "materials": [
+        "Paper",
+        "A plate to trace",
+        "Child-safe scissors",
+        "Crayons"
+      ],
+      "durationMinutes": 30,
+      "parentRole": "Help fold the parts equally and point out fractions during a meal.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 6,
+      "lessonTitle": "Measurement",
+      "source": "derived",
+      "sourcePdfPage": 91,
+      "bookActivity": null,
+      "basedOn": [
+        "6.2 Let's know measure of length",
+        "6.10 Let's know the measure of weight",
+        "6.13 Let's know to measure liquids"
+      ],
+      "projectTitle": "Home Measuring Lab",
+      "childInstructions": [
+        "Length: use a ruler or measuring tape to measure your notebook, a spoon and your bed. Write each in centimetres or metres.",
+        "Weight: look at the packets in the kitchen and find one of 500 grams and one of 1 kilogram. Hold them and feel which is heavier.",
+        "Liquid: find a 1 litre water bottle. Fill a 250 ml cup from it and count how many cups make 1 litre.",
+        "Make a chart with three columns: length, weight and liquid, and draw each thing you measured."
+      ],
+      "materials": [
+        "Ruler or measuring tape",
+        "Kitchen packets with weight printed",
+        "1 litre water bottle",
+        "Measuring cup or a 250 ml glass",
+        "Chart paper"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Help read the numbers on the tape and packets.",
+      "adaptationNote": "Unit conversions (for example kilograms to quintals, metres to kilometres) are left for later; the project focuses on measuring real things in cm, m, g, kg, ml and l."
+    },
+    {
+      "lessonNumber": 7,
+      "lessonTitle": "Geometrical Figures",
+      "source": "derived",
+      "sourcePdfPage": 111,
+      "bookActivity": null,
+      "basedOn": [
+        "7.3 Let's know the types of figures",
+        "7.4 Lets know rectangle, square, triangle in a plane",
+        "7.5 Let's know solids i.e. cuboid, cube, cylinder, can, sphere some solids",
+        "7.7 Let's know to draw various figures made by line segments"
+      ],
+      "projectTitle": "Shape Hunt and Matchbox Town",
+      "childInstructions": [
+        "Hunt for shapes at home: a box (cuboid), a dice (cube), a glass (cylinder), a ball (sphere) and a funnel or party hat (cone).",
+        "Use a ruler and pencil to draw a triangle, a square and a rectangle. Draw one open figure and one closed figure too.",
+        "Build a small town with empty matchboxes and other boxes: houses, a bus and a temple or tower.",
+        "Label each part of your town with its shape name."
+      ],
+      "materials": [
+        "Empty matchboxes and small boxes",
+        "Ruler",
+        "Pencil",
+        "Paper",
+        "Glue or tape"
+      ],
+      "durationMinutes": 60,
+      "parentRole": "Help find the solid shapes and name them together.",
+      "adaptationNote": "Book suggests making a model or design with matchboxes (7.5); this is used as the main idea. Only empty matchboxes are used."
+    }
+  ]
+}

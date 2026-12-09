@@ -1,0 +1,217 @@
+{
+  "subjectCode": "B103",
+  "subjectName": "Mathematics (B103)",
+  "stageCode": "LEVEL_B",
+  "status": "draft",
+  "sourcePdfUrl": "https://nios.ac.in/media/documents/OBE_SLM/Math_Level_B_english_medium.pdf",
+  "sourceEdition": "adult",
+  "notes": "One project per real book lesson, for children of about 9–10 years (Level B). source=official: the book's own activity, reworded for a child (adult-only parts replaced, see adaptationNote). source=derived: the lesson has no activity; the project is built from the lesson's own sections, cited in basedOn.",
+  "projects": [
+    {
+      "lessonNumber": 1,
+      "lessonTitle": "NUMBERS",
+      "source": "derived",
+      "sourcePdfPage": 7,
+      "bookActivity": null,
+      "basedOn": [
+        "1.1 Let us understand to write and to read numbers from 1000 to 9999",
+        "1.3 Let us understand the place of digits in numbers",
+        "1.4 Let us understand the expanded form of numbers",
+        "1.7 Let us understand forming smallest and greatest number from the given"
+      ],
+      "projectTitle": "Big Number Card Game",
+      "childInstructions": [
+        "Write the digits 0 to 9 on 10 small paper cards.",
+        "Shuffle the cards and pick any 4 of them.",
+        "Make the greatest and the smallest 4-digit number you can with those 4 cards.",
+        "Write both numbers in words and in expanded form, for example 5382 = 5000 + 300 + 80 + 2.",
+        "Play 5 rounds with a grown-up; whoever makes the bigger greatest number wins the round."
+      ],
+      "materials": [
+        "10 small paper cards",
+        "Pencil",
+        "Notebook"
+      ],
+      "durationMinutes": 30,
+      "parentRole": "Play the rounds with your child and check the number names and expanded forms.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 2,
+      "lessonTitle": "ADDITION, SUBTRACTION MULTIPLICATION AND DIVISION",
+      "source": "derived",
+      "sourcePdfPage": 29,
+      "bookActivity": null,
+      "basedOn": [
+        "2.1 Let us learn to add two or more numbers",
+        "2.2 Let us learn subtraction",
+        "2.3 Let us learn the importance of multiplication",
+        "2.7 Let us learn Division"
+      ],
+      "projectTitle": "Pretend Kirana Shop Maths",
+      "childInstructions": [
+        "Set up a pretend kirana shop with 6 items from the kitchen and stick a price tag on each (for example rice packet ₹65, biscuits ₹30).",
+        "A grown-up is the customer and buys 3 or 4 items; add up the bill.",
+        "The customer pays with pretend notes; subtract to find the change.",
+        "Work out the cost of 12 packets of the same item by multiplying.",
+        "Share 96 pretend rupees equally among 4 family members by dividing, and check your answer by multiplying back."
+      ],
+      "materials": [
+        "6 kitchen items",
+        "Paper price tags",
+        "Paper money made at home",
+        "Notebook and pencil"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Act as the customer and check each bill, change and division.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 3,
+      "lessonTitle": "FRACTIONS",
+      "source": "derived",
+      "sourcePdfPage": 58,
+      "bookActivity": null,
+      "basedOn": [
+        "3.1 Let us learn about fractions and understand reading and writing",
+        "3.2 Let us know the Equivalent Fraction for a given Fraction.",
+        "3.6 Let us Learn to Compare Fractions",
+        "3.9 Let us learn to add and subtract fractions"
+      ],
+      "projectTitle": "Roti and Paper Fraction Plates",
+      "childInstructions": [
+        "Cut out 4 paper circles of the same size to be pretend rotis.",
+        "Fold one into 2 equal parts, one into 4, one into 8 and keep one whole; colour one part of each and write its fraction (1/2, 1/4, 1/8).",
+        "Lay the pieces on top of each other to show that 1/2 = 2/4 = 4/8.",
+        "Compare: which is bigger, 1/4 or 1/8? Write it with the > sign.",
+        "At dinner, tell the family what fraction of a real roti you ate and add up fractions for two people, like 1/4 + 2/4 = 3/4."
+      ],
+      "materials": [
+        "Paper or old newspaper",
+        "A bowl to trace circles",
+        "Child-safe scissors",
+        "Crayons"
+      ],
+      "durationMinutes": 40,
+      "parentRole": "Help trace and fold the circles neatly into equal parts.",
+      "adaptationNote": "Uses child-safe scissors only; a grown-up can cut the circles if needed."
+    },
+    {
+      "lessonNumber": 4,
+      "lessonTitle": "DECIMALS",
+      "source": "derived",
+      "sourcePdfPage": 94,
+      "bookActivity": null,
+      "basedOn": [
+        "5.1 Let us understand the different units to measure length and the relation",
+        "5.2 Let us learn about the units of mesure of weight",
+        "5.3 Let us know about volume/Capacity",
+        "5.6 Let us know about Indian currency"
+      ],
+      "projectTitle": "Kitchen Decimals Detective",
+      "childInstructions": [
+        "Find 5 packets or bottles at home and write down what is printed on them, like 0.5 kg, 1.5 L or ₹42.50.",
+        "Write each one in two ways, for example 0.5 kg = 500 g and 1.5 L = 1500 mL.",
+        "Measure 3 things with a ruler or measuring tape and write the length in metres as a decimal, like 1.25 m.",
+        "Arrange all your weights from smallest to largest.",
+        "Add the prices of 3 packets to make a pretend bill in rupees and paise."
+      ],
+      "materials": [
+        "Packets and bottles from the kitchen",
+        "Ruler or measuring tape",
+        "Notebook and pencil"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Help read the small print on packets and check the conversions.",
+      "adaptationNote": "The lesson's extracted sections are the measurement part (5.x) of this book block; the project uses decimals (4.x in the book) with these units."
+    },
+    {
+      "lessonNumber": 5,
+      "lessonTitle": "PERIMETER, AREAAND VOLUME",
+      "source": "derived",
+      "sourcePdfPage": 154,
+      "bookActivity": null,
+      "basedOn": [
+        "6.1 Let us learn the meaning of perimeter, it's utility, to find the perimeter of",
+        "6.2 Let us learn the meaning, utility and to calculate the area of plane figures",
+        "6.3 Let us learn the meaning of volume, it's"
+      ],
+      "projectTitle": "Measure My Room and My Box",
+      "childInstructions": [
+        "Measure the length and breadth of a table top, a book and a door mat with a ruler or tape.",
+        "Find the perimeter of each by adding all 4 sides.",
+        "Find the area of each by multiplying length × breadth; write it in square cm.",
+        "Take an empty box (like a shoe box), measure its length, breadth and height and find its volume.",
+        "Guess which box in the house has the biggest volume, then measure to check."
+      ],
+      "materials": [
+        "Ruler or measuring tape",
+        "An empty cardboard box",
+        "Notebook and pencil"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Hold the tape for long sides and check the multiplication.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 6,
+      "lessonTitle": "GEOMETRY",
+      "source": "derived",
+      "sourcePdfPage": 170,
+      "bookActivity": null,
+      "basedOn": [
+        "7.2 Let us understand the meaing of symmetry, symmetrical objects and",
+        "7.4 Let us learn about angle",
+        "7.5 Let us know about circle",
+        "7.6 Let us learn about parallel and perpendicular line"
+      ],
+      "projectTitle": "Shapes Hunt at Home",
+      "childInstructions": [
+        "Walk around the house and find 3 symmetrical things (a window, a leaf, a rangoli); fold a paper cut-out to check the line of symmetry.",
+        "Find 3 angles: a right angle (book corner), one smaller and one bigger than it; use the corner of a paper as your right-angle tester.",
+        "Trace around a bangle or a steel glass to draw circles, and mark the centre, radius and diameter.",
+        "Find parallel lines (railway track picture, ruled notebook lines) and perpendicular lines (door frame corners).",
+        "Make a poster with a drawing of each thing you found."
+      ],
+      "materials": [
+        "Paper",
+        "Bangle or steel glass for tracing",
+        "Ruler",
+        "Pencil and crayons"
+      ],
+      "durationMinutes": 50,
+      "parentRole": "Join the hunt and check the right angles with the paper corner.",
+      "adaptationNote": "Circles are traced with a bangle or glass instead of a pointed compass."
+    },
+    {
+      "lessonNumber": 7,
+      "lessonTitle": "DATA HANDLING",
+      "source": "derived",
+      "sourcePdfPage": 192,
+      "bookActivity": null,
+      "basedOn": [
+        "8.1 Understanding data and their importance",
+        "8.2 Let us learn the methods of data collection",
+        "8.3 Let us learn to arrange the data in a systematic way",
+        "8.4 Let us understand the data with the help of graphs"
+      ],
+      "projectTitle": "Family Favourite Fruit Bar Graph",
+      "childInstructions": [
+        "Ask 10 family members, neighbours or relatives on the phone: \"Which is your favourite fruit?\"",
+        "Make tally marks next to each fruit as you collect the answers.",
+        "Write the totals in a neat table with two columns: Fruit and Number of people.",
+        "Draw a bar graph on squared paper, one bar for each fruit.",
+        "Write 2 things your graph tells you, like which fruit is liked most and least."
+      ],
+      "materials": [
+        "Notebook",
+        "Squared or ruled paper",
+        "Ruler",
+        "Colour pencils"
+      ],
+      "durationMinutes": 50,
+      "parentRole": "Help reach relatives on the phone and check that the bars match the table.",
+      "adaptationNote": null
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "subjectCode": "B104",
+  "subjectName": "Basic Computer Skills (B104)",
+  "stageCode": "LEVEL_B",
+  "status": "draft",
+  "sourcePdfUrl": "https://nios.ac.in/media/documents/OBE_SLM/basic_computer_level_b.pdf",
+  "sourceEdition": "adult",
+  "notes": "One project per real book lesson, for children of about 9–10 years (Level B). source=official: the book's own activity, reworded for a child (adult-only parts replaced, see adaptationNote). source=derived: the lesson has no activity; the project is built from the lesson's own sections, cited in basedOn.",
+  "projects": [
+    {
+      "lessonNumber": 1,
+      "lessonTitle": "Introduction to Computers",
+      "source": "derived",
+      "sourcePdfPage": 6,
+      "bookActivity": null,
+      "basedOn": [
+        "1.1 What is a computer and how it is beneficial to us?",
+        "1.2 Starting and closing a computer and precautions for use",
+        "1.4 Creating, Saving and Opening File in Word"
+      ],
+      "projectTitle": "My First Saved File",
+      "childInstructions": [
+        "With a grown-up, switch on the computer and watch it start (booting) until the desktop appears.",
+        "Name the parts you see: monitor, keyboard, mouse and CPU.",
+        "Open Word, type 3 sentences about yourself and save the file as \"MyFirstFile\".",
+        "Close Word, then find and open your file again.",
+        "Shut down the computer properly from the Start menu and make a poster of 3 computer care rules (no liquids near it, keep it dust-free, always shut down properly)."
+      ],
+      "materials": [
+        "Home computer or laptop with a word processor",
+        "Paper and crayons for the poster"
+      ],
+      "durationMinutes": 40,
+      "parentRole": "Handle the wall plug and power switches, and sit with the child while they work.",
+      "adaptationNote": "Plug and UPS switching from the book is done by the parent."
+    },
+    {
+      "lessonNumber": 2,
+      "lessonTitle": "Word Processing: Advantage and Features",
+      "source": "derived",
+      "sourcePdfPage": 20,
+      "bookActivity": null,
+      "basedOn": [
+        "2.1 What is Word Processing ?",
+        "2.3 Precautions/ways to work in word processor",
+        "2.4 Adding picture in table and arranging it",
+        "2.5 Typing in Hindi"
+      ],
+      "projectTitle": "Family Timetable in Word",
+      "childInstructions": [
+        "Open Word and type the title \"Our Weekend Timetable\".",
+        "Insert a table with 3 columns: Time, What we do, Who.",
+        "Fill in 5 rows for Saturday, like 8 am – Breakfast – Everyone.",
+        "Add one picture or clip-art from the computer into the table and resize it.",
+        "Type one line in Hindi (or your home language) if the computer has it, then save your file."
+      ],
+      "materials": [
+        "Home computer or laptop with a word processor"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Help with inserting the table and switching the typing language.",
+      "adaptationNote": "Mail merge (2.6) is skipped as it is an office task."
+    },
+    {
+      "lessonNumber": 3,
+      "lessonTitle": "Spreadsheet",
+      "source": "derived",
+      "sourcePdfPage": 39,
+      "bookActivity": null,
+      "basedOn": [
+        "3.2 Opening Ms-Excel Window",
+        "3.4 Editing",
+        "3.5 Writing a Formula",
+        "3.6 Cell Formatting"
+      ],
+      "projectTitle": "Weekly Milk and Vegetable Chart",
+      "childInstructions": [
+        "Open a spreadsheet (Excel or Google Sheets on a grown-up's account).",
+        "In column A type the 7 days of the week; in column B type how many packets of milk the family used each day.",
+        "Click the cell under the last day and write a formula like =SUM(B1:B7) to find the week's total.",
+        "Change one number and watch the total change by itself.",
+        "Make the headings bold, add borders and a background colour, then save the file."
+      ],
+      "materials": [
+        "Home computer or laptop with a spreadsheet program",
+        "A notebook to record the week's milk packets"
+      ],
+      "durationMinutes": 45,
+      "parentRole": "Help collect the daily numbers and check the formula.",
+      "adaptationNote": "Household tally of milk packets replaces the book's shop and profit examples."
+    },
+    {
+      "lessonNumber": 4,
+      "lessonTitle": "Presentation",
+      "source": "derived",
+      "sourcePdfPage": 63,
+      "bookActivity": null,
+      "basedOn": [
+        "4.3 Making Slides",
+        "4.5 Inserting Slide",
+        "4.6 Inserting Text, Graphics and Charts",
+        "4.8 Presentation of Slides-Slide Show"
+      ],
+      "projectTitle": "All About My Pet or Favourite Animal Slide Show",
+      "childInstructions": [
+        "Open PowerPoint (or Google Slides) and make a title slide with the animal's name and your name.",
+        "Insert 3 more slides: What it eats, Where it lives, 3 fun facts.",
+        "Add one picture or drawing on each slide from the computer's clip-art.",
+        "Change the font size and colour of the titles.",
+        "Run the slide show and present it to your family."
+      ],
+      "materials": [
+        "Home computer or laptop with presentation software"
+      ],
+      "durationMinutes": 60,
+      "parentRole": "Be the audience and help find pictures safely.",
+      "adaptationNote": null
+    },
+    {
+      "lessonNumber": 5,
+      "lessonTitle": "Internet and its Advantages",
+      "source": "derived",
+      "sourcePdfPage": 79,
+      "bookActivity": null,
+      "basedOn": [
+        "5.1 What is Internet?",
+        "5.3 Advantages of Internet",
+        "5.9 Search Engine",
+        "5.10 Reading news paper and others"
+      ],
+      "projectTitle": "Search Engine Question Hunt",
+      "childInstructions": [
+        "Sitting with a grown-up, write down 3 questions you wonder about (for example: How tall is a giraffe?).",
+        "Open a search engine and type a few key words for your first question.",
+        "Read the answer together and write it in your notebook with the website name.",
+        "Repeat for the other two questions.",
+        "Open a children's news page with your grown-up and tell the family one news story you read."
+      ],
+      "materials": [
+        "Computer or tablet with internet",
+        "Notebook and pencil"
+      ],
+      "durationMinutes": 40,
+      "parentRole": "Sit beside the child the whole time and choose safe websites.",
+      "adaptationNote": "Internet use only with a parent; no sign-ups, chats or sharing personal details."
+    },
+    {
+      "lessonNumber": 6,
+      "lessonTitle": "Computer Security",
+      "source": "derived",
+      "sourcePdfPage": 95,
+      "bookActivity": null,
+      "basedOn": [
+        "6.2 What is Security?",
+        "6.3 Password",
+        "6.4 Computer Virus",
+        "6.6 Other method to keep Computer and Data Safe"
+      ],
+      "projectTitle": "Strong Password Detective Game",
+      "childInstructions": [
+        "A grown-up writes 6 made-up passwords on paper (like ramesh123, Tiger#Mango72, 111111).",
+        "Sort them into weak and strong; a strong one is long and mixes letters, numbers and symbols.",
+        "Invent your own practice password idea from a funny sentence (do not use your real name or birthday).",
+        "Make a \"Stay Safe\" poster with 4 rules: never share passwords, don't open mails from strangers, keep antivirus on, ask a grown-up before downloading.",
+        "Stick the poster near the family computer."
+      ],
+      "materials": [
+        "Paper",
+        "Crayons or sketch pens"
+      ],
+      "durationMinutes": 30,
+      "parentRole": "Make the practice password list and talk about why we never share passwords.",
+      "adaptationNote": "Practice passwords are made up and never used for a real account."
+    },
+    {
+      "lessonNumber": 7,
+      "lessonTitle": "E-mail",
+      "source": "derived",
+      "sourcePdfPage": 106,
+      "bookActivity": null,
+      "basedOn": [
+        "7.1 E-mail",
+        "7.2 E-mail Address",
+        "7.6 Sending e-mail Message",
+        "7.8 File Attachment"
+      ],
+      "projectTitle": "E-mail a Drawing to Grandparents",
+      "childInstructions": [
+        "Draw a picture of something fun you did this week.",
+        "With a grown-up, take a photo or scan of the drawing.",
+        "Open the grown-up's e-mail, type Dadi's or Nana's e-mail address, a subject and a short message.",
+        "Attach the photo of your drawing and press Send while the grown-up watches.",
+        "When the reply comes, read it together and write a short reply."
+      ],
+      "materials": [
+        "Paper and crayons",
+        "Phone or scanner for the photo",
+        "Parent's e-mail account"
+      ],
+      "durationMinutes": 40,
+      "parentRole": "Use your own e-mail account, check the address and watch the child send the mail.",
+      "adaptationNote": "Child uses the parent's account only; no own e-mail account is created."
+    }
+  ]
+}

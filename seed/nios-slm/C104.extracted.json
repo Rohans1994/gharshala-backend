@@ -1,0 +1,300 @@
+{
+  "subjectCode": "C104",
+  "sourcePdfUrl": "https://nios.ac.in/media/documents/OBE_SLM/Basic_computer_skills_Level%20C.pdf",
+  "extractedAt": "2026-12-04T04:47:12.422Z",
+  "pdfPageCount": 119,
+  "coverText": "Open Basic Education (Adult) Basic Computer Skills Level - C (Equivalent to Class 8) National Institute of Open Schooling A 24-25, Institutional Area, Sector-62, Noida-201309 (U.P.) Website: www.nios.ac.in Toll free no. 18001809393 (C 104)",
+  "edition": "adult",
+  "textSource": "pdf-text",
+  "needsOcr": false,
+  "tocPdfPage": 7,
+  "nonLessonEntries": [
+    {
+      "label": "Curriculum",
+      "printedPage": 96
+    },
+    {
+      "label": "Sample Question Paper and Marking Scheme",
+      "printedPage": 105
+    }
+  ],
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Recapitulation",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 1,
+      "pdfStartPage": 9,
+      "pdfEndPage": 23,
+      "objectives": [
+        "acquire information related to various fields of Computers;",
+        "talk about Operating System and its various components;",
+        "learn to make Rows and Columns in a Spread Sheet;",
+        "save the slides made in the Presentation;",
+        "tell about usage and facilities of Internet;",
+        "learn the use of e-mail."
+      ],
+      "sections": [
+        "1.1 Introduction to Computers",
+        "1.2 Operating System",
+        "1.3 What is a Word Processor and what are its functions?",
+        "1.4 E-mail",
+        "1.5 Spreadsheet",
+        "1.6 Power Point",
+        "1.7 Computer Security",
+        "1.8 Internet"
+      ],
+      "officialActivities": [
+        {
+          "kind": "Let's do",
+          "text": "it Use mail merge method in word processor that you learnt at level B and send birthday invitation cards to five people.",
+          "pdfPage": 18,
+          "printedPage": 10
+        }
+      ],
+      "exerciseQuestionCount": 3
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Word Processing",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 16,
+      "pdfStartPage": 24,
+      "pdfEndPage": 37,
+      "objectives": [
+        "tell about the process of word processing used in a computer;",
+        "use the tab and indentation in a document;",
+        "learn to make the columns in a document;",
+        "do the page set-up;",
+        "see the print preview of a document;",
+        "learn the method of printing a document, and",
+        "use 'Word Art' in a document."
+      ],
+      "sections": [
+        "2.1 Tab and Indentation",
+        "2.2 Indent",
+        "2.3 Page Set up",
+        "2.4 Print Preview",
+        "2.5 Printing",
+        "2.6 Word Art"
+      ],
+      "officialActivities": [
+        {
+          "kind": "Let's do",
+          "text": "it Complete the following task using tab. Biodata Name : Amit Kumar Father's name : Rajan Singh Date of Birth : 15 October 1985 Age : 25 years Qualification : Graduate Hobby : Reading books Experience : Two years (Computer Operator) Marital Status : Unmarried Date: 12.02.2016 Place: Delhi Signature: Amit Kumar",
+          "pdfPage": 35,
+          "printedPage": 27
+        }
+      ],
+      "exerciseQuestionCount": 3
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Spread Sheet",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 30,
+      "pdfStartPage": 38,
+      "pdfEndPage": 49,
+      "objectives": [
+        "tell about the objective of charts;",
+        "describe the types of charts;",
+        "make different types of charts;",
+        "differentiate between formula and function, and",
+        "use a few functions."
+      ],
+      "sections": [
+        "3.1 What are Charts?",
+        "3.2 Parts of Chart",
+        "3.3 Main types of Charts",
+        "3.4 Inserting a Chart",
+        "3.5 Formula and Function"
+      ],
+      "officialActivities": [
+        {
+          "kind": "Let's do",
+          "text": "it 1. Type the given worksheet on computer and complete it with 'Function' Half-Yearly Sheet List of material January February March April May June 1. Wheat 500 300 400 500 600 600 2. Rice 200 100 200 300 400 400 3. Arhar Dal 100 50 60 70 80 100 4. Moong Dal 50 60 80 70 60 80 Total sum ? ? ? ? ? ? Maximum used ? ? ? ? ? ? Minimum used ? ? ? ? ? ? 2. For the worksheet given above, make the following charts - (a) Bar chart (b) Line Chart (c) Pie Chart",
+          "pdfPage": 44,
+          "printedPage": 36
+        }
+      ],
+      "exerciseQuestionCount": 3
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Power Point Presentation",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 42,
+      "pdfStartPage": 50,
+      "pdfEndPage": 60,
+      "objectives": [
+        "revise things learnt at level B; 43",
+        "make your presentation effective;",
+        "include recorded voice (audio clip) in your presentation;",
+        "include video clip or movie in your presentation;",
+        "learn to make presentation automatic;",
+        "make the slide show attractive;",
+        "learn the method of making slides."
+      ],
+      "sections": [
+        "4.1 Let's first revise the information you got at level B",
+        "4.2 We can include sound also in our presentation",
+        "4.3 Slide Transition",
+        "4.4 How can we make presentation automatic?",
+        "4.5 Time Gap in Different Slides",
+        "4.6 Customized Animation"
+      ],
+      "officialActivities": [
+        {
+          "kind": "Let's do",
+          "text": "it Make a presentation and try to use different features in it.",
+          "pdfPage": 58,
+          "printedPage": 50
+        }
+      ],
+      "exerciseQuestionCount": 3
+    },
+    {
+      "lessonNumber": 5,
+      "title": "Computer Network",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 53,
+      "pdfStartPage": 61,
+      "pdfEndPage": 70,
+      "objectives": [
+        "describe 'Network';",
+        "tell about working and utility of computer network;",
+        "describe types of computer networks;",
+        "tell the description of network tool;",
+        "specify the advantages of network;",
+        "describe in detail the method of setting up of a computer network."
+      ],
+      "sections": [
+        "5.1 What is a Computer Network?",
+        "5.2 Types of Computer Networks",
+        "5.3 Different tools of Network (Appliances)"
+      ],
+      "officialActivities": [
+        {
+          "kind": "Let's do",
+          "text": "it Go to a cyber café and learn about Local area Network (LAN)",
+          "pdfPage": 67,
+          "printedPage": 59
+        }
+      ],
+      "exerciseQuestionCount": 3
+    },
+    {
+      "lessonNumber": 6,
+      "title": "Internet",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 63,
+      "pdfStartPage": 71,
+      "pdfEndPage": 80,
+      "objectives": [
+        "Tell the meaning of internet",
+        "Know about the classification of websites",
+        "Know the utilities of internet on following subjects:"
+      ],
+      "sections": [
+        "6.1 What is Internet?",
+        "6.2 Classification of Websites",
+        "6.3 Utility of Internet"
+      ],
+      "officialActivities": [
+        {
+          "kind": "Let’s do",
+          "text": "it Open facebook or yahoo messenger using internet either in your computer or nearby cyber cafe.",
+          "pdfPage": 78,
+          "printedPage": 70
+        }
+      ],
+      "exerciseQuestionCount": 2
+    },
+    {
+      "lessonNumber": 7,
+      "title": "Multimedia",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 73,
+      "pdfStartPage": 81,
+      "pdfEndPage": 89,
+      "objectives": [
+        "tell about multimedia;",
+        "explain various tools of multimedia;",
+        "describe the necessary objects and hardware required for using multimedia in computer;",
+        "give knowledge about the usage of multimedia."
+      ],
+      "sections": [
+        "7.1 Elements of Multimedia",
+        "7.2 Required Tools for Multimedia",
+        "7.3 Areas where Multimedia is used"
+      ],
+      "officialActivities": [
+        {
+          "kind": "Let’s do",
+          "text": "it Make a presentation using text, audio, video and graphics.",
+          "pdfPage": 87,
+          "printedPage": 79
+        }
+      ],
+      "exerciseQuestionCount": 3
+    },
+    {
+      "lessonNumber": 8,
+      "title": "Internet Banking",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 82,
+      "pdfStartPage": 90,
+      "pdfEndPage": 98,
+      "objectives": [
+        "explain e-banking;",
+        "name the types of e-banking;",
+        "describe the list of facilities of e-banking;",
+        "know the precautions of e-banking;",
+        "explain the contribution of e-banking in development and business; 83"
+      ],
+      "sections": [
+        "8.1 What is e-banking?",
+        "8.2 Types of e-banking",
+        "8.3 Precautions in e-banking",
+        "8.4 Facilities of e- banking",
+        "8.5 Contribution of e-banking in development and business"
+      ],
+      "officialActivities": [
+        {
+          "kind": "Let’s do",
+          "text": "it 'Apply for internet banking in the nearest bank or where you have account. Learn more about internet banking from the customer service officer present there.",
+          "pdfPage": 96,
+          "printedPage": 88
+        }
+      ],
+      "exerciseQuestionCount": 8
+    },
+    {
+      "lessonNumber": 9,
+      "title": "Job opportunities in various areas of computer 91 •",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": null,
+      "pdfStartPage": 99,
+      "pdfEndPage": 103,
+      "objectives": [
+        "know the areas of job opportunities in computer sector;",
+        "tell which areas give jobs after learning computer;",
+        "learn the way to get a job using computer."
+      ],
+      "sections": [
+        "9.1 Job opportunities in various areas of computer",
+        "9.2 Searching jobs using computer knowledge"
+      ],
+      "officialActivities": [
+        {
+          "kind": "Let’s do",
+          "text": "it Go to a nearby cyber café and apply for a job and know about vacant jobs.",
+          "pdfPage": 101,
+          "printedPage": 93
+        }
+      ],
+      "exerciseQuestionCount": 2
+    }
+  ],
+  "warnings": []
+}

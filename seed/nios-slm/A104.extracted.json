@@ -1,0 +1,217 @@
+{
+  "subjectCode": "A104",
+  "sourcePdfUrl": "https://nios.ac.in/media/documents/OBE_SLM/Basic_Computer-skills_Level_A_english_medium.pdf",
+  "extractedAt": "2026-12-04T04:47:09.414Z",
+  "pdfPageCount": 124,
+  "coverText": "Open Basic Education (Adult) Basic Computer Skills Level - A (Equivalent to Class 3) National Institute of Open Schooling A 24-25, Institutional Area, Sector-62, Noida-201309 (U.P.) Website: www.nios.ac.in Toll free no. 18001809393 (A 104)",
+  "edition": "adult",
+  "textSource": "pdf-text",
+  "needsOcr": false,
+  "tocPdfPage": 7,
+  "nonLessonEntries": [
+    {
+      "label": "Assessment Sheet 1",
+      "printedPage": 28
+    },
+    {
+      "label": "Assessment Sheet 2",
+      "printedPage": 61
+    },
+    {
+      "label": "Assessment Sheet 3",
+      "printedPage": 106
+    },
+    {
+      "label": "Sample Question Paper",
+      "printedPage": 109
+    }
+  ],
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Introduction to Computers",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 1,
+      "pdfStartPage": 9,
+      "pdfEndPage": 24,
+      "objectives": [
+        "What is computer?",
+        "Characteristics of computer",
+        "Where do we use computers?",
+        "Development of computers",
+        "Types of computers",
+        "How to start and shut down a computer",
+        "Precautions to be taken while using a computer"
+      ],
+      "sections": [
+        "1.1 What is a Computer",
+        "1.2 Characteristics of a Computer",
+        "1.3 Where do we use computers?",
+        "1.4 Development of Computers",
+        "1.5 Types of Computers",
+        "1.6 Main parts of a computer",
+        "1.7 Switching on and shutting down of computer",
+        "1.8 Precautions"
+      ],
+      "officialActivities": [
+        {
+          "kind": "Let's do and learn",
+          "text": "Go to a bank in your area and see how they are doing bank's work using computers.",
+          "pdfPage": 24,
+          "printedPage": 16
+        }
+      ],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Working of Computer",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 17,
+      "pdfStartPage": 25,
+      "pdfEndPage": 35,
+      "objectives": [
+        "What are computer 'Hardware' and 'Software'?",
+        "Different types of softwares used in computer",
+        "Different computer languages",
+        "Vocabulary used in computers"
+      ],
+      "sections": [
+        "2.1 Parts of Computer",
+        "2.2 Computer Hardware",
+        "2.3 Computer Software",
+        "2.4 Languages of Computer",
+        "2.5 Computer Vocabulary"
+      ],
+      "officialActivities": [
+        {
+          "kind": "Let's do and learn",
+          "text": "Explore all the parts of computer. Learn to start and shut down the computer and try to know about its hardware and software. Share this information with those people who do not know about computer.",
+          "pdfPage": 35,
+          "printedPage": 27
+        }
+      ],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Input, Output and Storage Devices",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 31,
+      "pdfStartPage": 39,
+      "pdfEndPage": 54,
+      "objectives": [
+        "Input devices and their types",
+        "Output devices and their types",
+        "Printers and their types",
+        "Speakers and plotters"
+      ],
+      "sections": [
+        "3.1 Input Devices (Instruments)",
+        "3.2 Output Devices",
+        "3.3 Storage Devices",
+        "3.4 Terms used to describe the capacity of storage devices"
+      ],
+      "officialActivities": [
+        {
+          "kind": "Let's do and learn",
+          "text": "Collect the pictures of the following and paste them in your notebook - Input devices, Output devices, Storage devices",
+          "pdfPage": 54,
+          "printedPage": 46
+        }
+      ],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Operating System",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 47,
+      "pdfStartPage": 55,
+      "pdfEndPage": 68,
+      "objectives": [
+        "What is an operating system?",
+        "How to work on operating system",
+        "Different parts of desktop",
+        "To create a file, folder and sub folder"
+      ],
+      "sections": [
+        "4.1 Operating System",
+        "4.2 To work on Operating System",
+        "4.3 To create a folder",
+        "4.4 Log On"
+      ],
+      "officialActivities": [],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 5,
+      "title": "Paint Brush and Computer Games",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 63,
+      "pdfStartPage": 71,
+      "pdfEndPage": 90,
+      "objectives": [
+        "What is paint brush?",
+        "To open paint brush in a computer",
+        "Different tools in the boxes of paint brush",
+        "To draw pictures and fill colours in paint brush",
+        "To open, save and close a file",
+        "To play games on computer"
+      ],
+      "sections": [
+        "5.1 Let's open paint brush",
+        "5.2 To work in paint",
+        "5.3 Let's draw a picture",
+        "5.4 Come Let's Learn File Menu",
+        "5.5 Computer Games"
+      ],
+      "officialActivities": [
+        {
+          "kind": "Let's do and learn",
+          "text": "1. Open a new file in the paint. 2. Make a beautiful picture. 3. Fill colours in the picture. 4. After completing the picture save it by a giving it a name. 5. Close the file. 6. Open the file and see your picture.",
+          "pdfPage": 90,
+          "printedPage": 82
+        }
+      ],
+      "exerciseQuestionCount": 0
+    },
+    {
+      "lessonNumber": 6,
+      "title": "Word Processing",
+      "titleVerifiedOnPage": true,
+      "printedStartPage": 83,
+      "pdfStartPage": 91,
+      "pdfEndPage": 113,
+      "objectives": [
+        "To open and close any type of Word processor",
+        "Detailed knowledge of Word screen",
+        "To type text",
+        "To edit the text",
+        "Formating of text",
+        "To save the text and create a file or a document",
+        "To close the file",
+        "To open the existing files"
+      ],
+      "sections": [
+        "6.1 What is Word Processing?",
+        "6.2 To open the Word",
+        "6.3 Making a document",
+        "6.4 To close a file",
+        "6.5 To make a new file",
+        "6.6 To open a file",
+        "6.7 To close word program"
+      ],
+      "officialActivities": [
+        {
+          "kind": "Let's do and learn",
+          "text": "1. Make the folder of your name on desktop. 2. Make a document about your description with the help of word processor which should have following text about you: Your name: Your age: Father's name: Mother's name: Address: Save this document in the folder of your name as a name (Bio-Data). Close the file. 3. Open the description file and do following activities on that file and save the file as a name (Bio-Data 1) (i) Make the name bold (ii) Make the age italic (iii) Change the colour of father's name as blue (iv) Underline mother's name (v) Decrease the font size of address 4. Move the address in between the age and father's name in Bio-Data1 and save it as a name Bio-Data 2.",
+          "pdfPage": 112,
+          "printedPage": 104
+        }
+      ],
+      "exerciseQuestionCount": 0
+    }
+  ],
+  "warnings": []
+}
