@@ -74,6 +74,15 @@ const envSchema = z.object({
   // --- Google Gemini ---
   GEMINI_API_KEY: optionalString,
   GEMINI_MODEL: z.string().default('gemini-4-hydrogen'),
+
+  // --- Bunny Stream (lesson explainer videos) ---
+  BUNNY_STREAM_LIBRARY_ID: optionalString,
+  // Library API key (Stream > library > API): used only by the upload script.
+  BUNNY_STREAM_API_KEY: optionalString,
+  // Token authentication key (Stream > library > Security): signs player links that expire.
+  BUNNY_STREAM_TOKEN_KEY: optionalString,
+  // How long a signed player link stays valid, in seconds (default 2 hours).
+  BUNNY_STREAM_EMBED_TTL_SECONDS: z.coerce.number().int().min(300).max(86_400).default(7200),
 });
 
 const parsed = envSchema.safeParse(process.env);
@@ -125,6 +134,15 @@ export const env = {
     },
   },
   aiProvider: raw.AI_PROVIDER,
+  bunnyStream: {
+    libraryId: raw.BUNNY_STREAM_LIBRARY_ID,
+    apiKey: raw.BUNNY_STREAM_API_KEY,
+    tokenKey: raw.BUNNY_STREAM_TOKEN_KEY,
+    embedTtlSeconds: raw.BUNNY_STREAM_EMBED_TTL_SECONDS,
+    get configured() {
+      return Boolean(raw.BUNNY_STREAM_LIBRARY_ID);
+    },
+  },
 } as const;
 
 export type Env = typeof env;

@@ -9,3 +9,4 @@ process.env.JWT_SECRET ??= 'test-jwt-secret-that-is-at-least-32-characters-long'
 process.env.BREVO_API_KEY = '';
 process.env.GEMINI_API_KEY = '';
 process.env.ANTHROPIC_API_KEY = '';
+process.env.BUNNY_STREAM_API_KEY = '';
