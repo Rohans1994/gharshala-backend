@@ -19,6 +19,7 @@
     "clean": "rm -rf dist",
     "upload:landing-video": "tsx --env-file-if-exists=.env scripts/uploadLandingVideo.ts",
     "upload:lesson-videos": "tsx --env-file-if-exists=.env scripts/uploadLessonVideos.ts",
+    "upload:lab-videos": "tsx --env-file-if-exists=.env scripts/uploadLabVideos.ts",
     "extract:nios-slm": "tsx scripts/extractNiosSlm.ts",
     "extract:nios-hindi": "tsx scripts/extractNiosHindiSlm.ts",
     "extract:nios-lesson-text": "tsx scripts/extractNiosLessonText.ts",

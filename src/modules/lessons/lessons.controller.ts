@@ -12,6 +12,8 @@ import type {
   ProgressQuery,
   UpdateTestBody,
   UpsertProgressBody,
+  MissedDayBody,
+  MissedDayParams,
 } from './lessons.schemas';
 import * as service from './lessons.service';
 
@@ -96,4 +98,22 @@ export async function deleteProgress(req: Request<KidParams>, res: Response) {
 export async function setActiveWeek(req: Request<KidParams, unknown, ActiveWeekBody>, res: Response) {
   const auth = requireAuth(req);
   sendData(res, await service.setKidActiveWeekNumber(auth.sub, req.params.kidId, req.body));
+}
+
+// --- Missed study days ---
+
+export async function listMissedDays(req: Request<KidParams>, res: Response) {
+  const auth = requireAuth(req);
+  sendData(res, await service.listKidMissedDays(auth.sub, req.params.kidId));
+}
+
+export async function saveMissedDay(req: Request<KidParams, unknown, MissedDayBody>, res: Response) {
+  const auth = requireAuth(req);
+  sendData(res, await service.saveKidMissedDay(auth.sub, req.params.kidId, req.body));
+}
+
+export async function deleteMissedDay(req: Request<Record<string, string>>, res: Response) {
+  const auth = requireAuth(req);
+  const params = req.params as unknown as MissedDayParams;
+  sendData(res, await service.deleteKidMissedDay(auth.sub, params.kidId, params.weekNumber, params.day));
 }

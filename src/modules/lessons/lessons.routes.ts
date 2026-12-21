@@ -21,6 +21,9 @@
  *
  * Timetable week
  *   PUT    /kids/:kidId/active-week                 parent  Persist active weekend-rotation week (timetable + kids)
+ *   GET    /kids/:kidId/missed-days                 parent  Missed study days and where their lessons went
+ *   PUT    /kids/:kidId/missed-days                 parent  Mark a weekday missed { weekNumber, day, choice: weekend | next_week }
+ *   DELETE /kids/:kidId/missed-days/:weekNumber/:day parent  Undo a missed day
  */
 import { Router } from 'express';
 import rateLimit from 'express-rate-limit';
@@ -29,6 +32,8 @@ import { validate } from '../../middleware/validate';
 import * as controller from './lessons.controller';
 import {
   activeWeekBody,
+  missedDayBody,
+  missedDayParams,
   attemptParams,
   createAttemptBody,
   createTestBody,
@@ -90,5 +95,8 @@ router.delete(
 
 // Active week
 router.put('/kids/:kidId/active-week', parent, validate({ params: kidParams, body: activeWeekBody }), controller.setActiveWeek);
+router.get('/kids/:kidId/missed-days', parent, validate({ params: kidParams }), controller.listMissedDays);
+router.put('/kids/:kidId/missed-days', parent, validate({ params: kidParams, body: missedDayBody }), controller.saveMissedDay);
+router.delete('/kids/:kidId/missed-days/:weekNumber/:day', parent, validate({ params: missedDayParams }), controller.deleteMissedDay);
 
 export default router;

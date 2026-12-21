@@ -93,6 +93,21 @@ export const activeWeekBody = z.object({
   weekNumber: z.coerce
     .number()
     .finite()
-    .transform((v) => Math.max(1, Math.min(52, Math.round(v || 1)))),
+    // Up to 80: missed days moved to the next study days can extend a 52-week plan.
+    .transform((v) => Math.max(1, Math.min(80, Math.round(v || 1)))),
 });
 export type ActiveWeekBody = z.infer<typeof activeWeekBody>;
+
+export const MISSED_DAY_CHOICES = ['weekend', 'next_week'] as const;
+const weekdaySchema = z.enum(['Mon', 'Tue', 'Wed', 'Thu', 'Fri'], { error: 'Choose a weekday (Mon–Fri).' });
+const planWeekSchema = z.coerce.number().int().min(1).max(80);
+
+export const missedDayBody = z.object({
+  weekNumber: planWeekSchema,
+  day: weekdaySchema,
+  choice: z.enum(MISSED_DAY_CHOICES, { error: 'Choose weekend or next_week.' }),
+});
+export type MissedDayBody = z.infer<typeof missedDayBody>;
+
+export const missedDayParams = z.object({ kidId: id, weekNumber: planWeekSchema, day: weekdaySchema });
+export type MissedDayParams = z.infer<typeof missedDayParams>;

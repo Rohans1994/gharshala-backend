@@ -570,3 +570,93 @@ export async function setKidActiveWeekNumber(
 
   return { kidId, weekNumber: body.weekNumber };
 }
+
+// ---------------------------------------------------------------------------
+// Missed study days (Timetable tab → "Missed a day?")
+// ---------------------------------------------------------------------------
+
+export interface MissedDayDto {
+  weekNumber: number;
+  day: 'Mon' | 'Tue' | 'Wed' | 'Thu' | 'Fri';
+  choice: 'weekend' | 'next_week';
+  createdAt: string;
+}
+
+const MISSED_DAYS_TABLE = 'kid_missed_days';
+const isMissingTable = (error: { code?: string }) =>
+  error.code === '42P01' || error.code === 'PGRST205' || error.code === 'PGRST204' || error.code === '42703';
+const missedDaysUnavailable = (error: unknown): never => {
+  logger.error({ err: error }, 'kid_missed_days is missing; apply migration 20261220000040_kid_missed_days.sql');
+  throw new ApiError(503, 'SERVICE_UNAVAILABLE', 'Missed days can be saved very soon. Please try again in a little while.');
+};
+const toMissedDayDto = (r: Record<string, unknown>): MissedDayDto => ({
+  weekNumber: Number(r.week_number),
+  day: r.day as MissedDayDto['day'],
+  choice: r.choice === 'weekend' ? 'weekend' : 'next_week',
+  createdAt: String(r.created_at),
+});
+
+/** The child's missed days, oldest plan week first. Empty before the migration is applied. */
+export async function listKidMissedDays(parentId: string, kidId: string): Promise<{ missedDays: MissedDayDto[] }> {
+  await assertKidOwnedByParent(kidId, parentId);
+  const { data, error } = await supabaseAdmin
+    .from(MISSED_DAYS_TABLE)
+    .select('week_number, day, choice, created_at')
+    .eq('kid_id', kidId)
+    .order('week_number')
+    .order('created_at');
+  if (error) {
+    if (isMissingTable(error)) {
+      logger.warn({ err: error }, 'kid_missed_days is missing; apply migration 20261220000040_kid_missed_days.sql');
+      return { missedDays: [] };
+    }
+    throw ApiError.fromSupabase(error, 'Could not load missed days.');
+  }
+  return { missedDays: (data ?? []).map((r) => toMissedDayDto(r as Record<string, unknown>)) };
+}
+
+/** Marks (or re-marks) a weekday of a plan week as missed, with where its lessons go. */
+export async function saveKidMissedDay(
+  parentId: string,
+  kidId: string,
+  body: { weekNumber: number; day: MissedDayDto['day']; choice: MissedDayDto['choice'] }
+): Promise<{ missedDays: MissedDayDto[] }> {
+  await assertKidOwnedByParent(kidId, parentId);
+  const { error } = await supabaseAdmin.from(MISSED_DAYS_TABLE).upsert(
+    {
+      kid_id: kidId,
+      parent_id: parentId,
+      week_number: body.weekNumber,
+      day: body.day,
+      choice: body.choice,
+      updated_at: new Date().toISOString(),
+    },
+    { onConflict: 'kid_id,week_number,day' }
+  );
+  if (error) {
+    if (isMissingTable(error)) missedDaysUnavailable(error);
+    throw ApiError.fromSupabase(error, 'Could not save the missed day.');
+  }
+  return listKidMissedDays(parentId, kidId);
+}
+
+/** Undo: removes a missed day, restoring the original plan for it. */
+export async function deleteKidMissedDay(
+  parentId: string,
+  kidId: string,
+  weekNumber: number,
+  day: MissedDayDto['day']
+): Promise<{ missedDays: MissedDayDto[] }> {
+  await assertKidOwnedByParent(kidId, parentId);
+  const { error } = await supabaseAdmin
+    .from(MISSED_DAYS_TABLE)
+    .delete()
+    .eq('kid_id', kidId)
+    .eq('week_number', weekNumber)
+    .eq('day', day);
+  if (error) {
+    if (isMissingTable(error)) missedDaysUnavailable(error);
+    throw ApiError.fromSupabase(error, 'Could not undo the missed day.');
+  }
+  return listKidMissedDays(parentId, kidId);
+}
