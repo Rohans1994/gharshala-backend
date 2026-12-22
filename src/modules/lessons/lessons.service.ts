@@ -18,6 +18,7 @@ import { ApiError } from '../../utils/ApiError';
 import { logger } from '../../lib/logger';
 import { evaluateWrittenAnswersWithAi, generateLessonTestWithAi } from './lessons.ai';
 import { findLessonContext, lessonContextForPrompt, lessonSubTopics } from './lessonContext';
+import { customChapterForTest } from '../customSubjects/customSubjects.service';
 import {
   buildChapterCompletionKey,
   buildDeterministicLessonTestPaper,
@@ -161,17 +162,27 @@ export async function createOrFetchLessonTest(parentId: string, body: CreateTest
     lessonTitle: body.lessonTitle,
     setNumber: nextSetNumber,
   };
-  // The lesson's text from the NIOS book, so questions match what the child studied.
+  // The lesson's text from the NIOS book (or, for a parent's own subject, the stored chapter plan),
+  // so questions match what the child studied.
   const context = findLessonContext(body.subjectCode, body.lessonNumber, body.lessonTitle);
+  const customChapter = !context && /^CUSTOM-/i.test(body.subjectCode)
+    ? await customChapterForTest(body.kidId, body.subjectCode, body.lessonNumber)
+    : null;
   const aiPaper = await generateLessonTestWithAi({
     ...paperParams,
     excludedQuestionStems,
-    lessonContent: context ? lessonContextForPrompt(context) : undefined,
-    lessonLanguage: context?.language,
+    lessonContent: context ? lessonContextForPrompt(context) : customChapter?.content,
+    // Marathi (A111 / B111 / C111, Balbharati-based): questions in Marathi.
+    lessonLanguage: context?.language ?? (/^[ABC]111$/i.test(body.subjectCode.trim()) ? 'mr' : undefined),
+    lessonContentSource: customChapter ? 'custom_chapter' : 'nios_book',
   });
   const paper =
-    aiPaper ?? buildDeterministicLessonTestPaper({ ...paperParams, lessonSubTopics: context ? lessonSubTopics(context) : undefined });
-  if (!context) logger.info({ subjectCode: body.subjectCode, lessonNumber: body.lessonNumber }, 'lesson test: no NIOS lesson content, generated from the lesson title');
+    aiPaper ??
+    buildDeterministicLessonTestPaper({
+      ...paperParams,
+      lessonSubTopics: context ? lessonSubTopics(context) : customChapter?.subTopics,
+    });
+  if (!context && !customChapter) logger.info({ subjectCode: body.subjectCode, lessonNumber: body.lessonNumber }, 'lesson test: no NIOS lesson content, generated from the lesson title');
 
   const nowIso = new Date().toISOString();
   const testKey = buildLessonTestKey(body.stageCode, body.subjectCode, body.lessonNumber, nextSetNumber, body.kidId);

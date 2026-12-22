@@ -5,6 +5,7 @@
  *   /api/v1/parents        parent auth, profile, consent, kids, assessments, timetables
  *   /api/v1/content        research facts, NIOS subject projects, NIOS centres, PIN code lookup
  *   /api/v1/lessons        lesson tests (AI generated), attempts, chapter progress
+ *   /api/v1/custom-subjects AI-drafted chapter plans for a parent's own subjects
  *   /api/v1/lesson-videos  lesson explainer videos (Bunny Stream signed player links)
  *   /api/v1/science-labs   Science Lab experiments, how-to videos (signed links), kids' results
  *   /api/v1/tutors         tutor directory, tutor portal, tutor bookings, KYC documents
@@ -19,6 +20,7 @@ import activitiesRoutes from '../modules/activities/activities.routes';
 import adminRoutes from '../modules/admin/admin.routes';
 import authRoutes from '../modules/auth/auth.routes';
 import contentRoutes from '../modules/content/content.routes';
+import customSubjectsRoutes from '../modules/customSubjects/customSubjects.routes';
 import demoBookingsRoutes from '../modules/demoBookings/demoBookings.routes';
 import lessonVideosRoutes from '../modules/lessonVideos/lessonVideos.routes';
 import lessonsRoutes from '../modules/lessons/lessons.routes';
@@ -34,6 +36,7 @@ router.use('/auth', authRoutes);
 router.use('/parents', parentsRoutes);
 router.use('/content', contentRoutes);
 router.use('/lessons', lessonsRoutes);
+router.use('/custom-subjects', customSubjectsRoutes);
 router.use('/lesson-videos', lessonVideosRoutes);
 router.use('/science-labs', scienceLabsRoutes);
 router.use('/tutors', tutorsRoutes);

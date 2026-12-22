@@ -1,0 +1,1229 @@
+{
+  "source": "Maharashtra State Bureau of Textbook Production and Curriculum Research (Balbharati), Pune — e-Book Library, syllabus year 2026 (https://books.ebalbharati.in/)",
+  "series": "Marathi as a second language for English-medium schools (शिकू मराठी आनंदाने / मराठी सुलभभारती)",
+  "rights": "All rights belong to the Bureau. Only lesson titles, their order and links to the official PDFs are used; no book text. Written permission has not been obtained yet.",
+  "levels": {
+    "A111": [
+      1,
+      2,
+      3
+    ],
+    "B111": [
+      4,
+      5
+    ],
+    "C111": [
+      6,
+      7,
+      8
+    ]
+  },
+  "books": [
+    {
+      "bookId": "103000866",
+      "classNumber": 1,
+      "title": "शिकू मराठी आनंदाने — इयत्ता पहिली",
+      "pdfUrl": "https://books.ebalbharati.in/pdfs/103000866.pdf",
+      "pageOffset": 10,
+      "lessons": [
+        {
+          "n": 1,
+          "title": "आला पाऊस आला (कविता)",
+          "printedPage": 1,
+          "pdfPage": 11
+        },
+        {
+          "n": 2,
+          "title": "शाळेचा पहिला दिवस (चित्रवर्णन)",
+          "printedPage": 2,
+          "pdfPage": 12
+        },
+        {
+          "n": 3,
+          "title": "मी आणि माझे कुटुंब",
+          "printedPage": 4,
+          "pdfPage": 14
+        },
+        {
+          "n": 4,
+          "title": "माझी जोडी",
+          "printedPage": 5,
+          "pdfPage": 15
+        },
+        {
+          "n": 5,
+          "title": "मला घरापर्यंत पोहोचव.",
+          "printedPage": 6,
+          "pdfPage": 16
+        },
+        {
+          "n": 6,
+          "title": "ठिपके जोड व गिरव.",
+          "printedPage": 7,
+          "pdfPage": 17
+        },
+        {
+          "n": 7,
+          "title": "अक्षरगट क्र. १ — क म ल अ आ",
+          "printedPage": 9,
+          "pdfPage": 19
+        },
+        {
+          "n": 8,
+          "title": "फरक ओळख.",
+          "printedPage": 14,
+          "pdfPage": 24
+        },
+        {
+          "n": 9,
+          "title": "असे कसे? (कविता)",
+          "printedPage": 15,
+          "pdfPage": 25
+        },
+        {
+          "n": 10,
+          "title": "ओळख फळांची",
+          "printedPage": 16,
+          "pdfPage": 26
+        },
+        {
+          "n": 11,
+          "title": "अक्षरगट क्र. २ — घ र ब इ ई",
+          "printedPage": 17,
+          "pdfPage": 27
+        },
+        {
+          "n": 12,
+          "title": "बैलपोळा (चित्रवर्णन)",
+          "printedPage": 20,
+          "pdfPage": 30
+        },
+        {
+          "n": 13,
+          "title": "झाडे लावू या (कविता)",
+          "printedPage": 22,
+          "pdfPage": 32
+        },
+        {
+          "n": 14,
+          "title": "ऐक व कृती कर.",
+          "printedPage": 23,
+          "pdfPage": 33
+        },
+        {
+          "n": 15,
+          "title": "माझे मित्र (पाठ)",
+          "printedPage": 24,
+          "pdfPage": 34
+        },
+        {
+          "n": 16,
+          "title": "अक्षरगट क्र. ३ — न स प त उ ऊ",
+          "printedPage": 25,
+          "pdfPage": 35
+        },
+        {
+          "n": 17,
+          "title": "पक्ष्यांचे जग",
+          "printedPage": 29,
+          "pdfPage": 39
+        },
+        {
+          "n": 18,
+          "title": "अक्षरगट क्र. ४ — च ळ ह झ ए",
+          "printedPage": 30,
+          "pdfPage": 40
+        },
+        {
+          "n": 19,
+          "title": "बघ व सांग.",
+          "printedPage": 33,
+          "pdfPage": 43
+        },
+        {
+          "n": 20,
+          "title": "मोरा रे मोरा (कविता)",
+          "printedPage": 34,
+          "pdfPage": 44
+        },
+        {
+          "n": 21,
+          "title": "आम्ही कोठे राहतो?",
+          "printedPage": 35,
+          "pdfPage": 45
+        },
+        {
+          "n": 22,
+          "title": "अक्षरगट क्र. ५ — द ड व ग ऐ",
+          "printedPage": 36,
+          "pdfPage": 46
+        },
+        {
+          "n": 23,
+          "title": "सिंह आणि उंदीर (चित्रकथा)",
+          "printedPage": 39,
+          "pdfPage": 49
+        },
+        {
+          "n": 24,
+          "title": "खेळ (चित्रवर्णन)",
+          "printedPage": 40,
+          "pdfPage": 50
+        },
+        {
+          "n": 25,
+          "title": "माझे खेळ",
+          "printedPage": 42,
+          "pdfPage": 52
+        },
+        {
+          "n": 26,
+          "title": "अक्षरगट क्र. ६ — ध य फ ज श ओ",
+          "printedPage": 43,
+          "pdfPage": 53
+        },
+        {
+          "n": 27,
+          "title": "प्राण्यांचे जग",
+          "printedPage": 47,
+          "pdfPage": 57
+        },
+        {
+          "n": 28,
+          "title": "ससा (कविता)",
+          "printedPage": 48,
+          "pdfPage": 58
+        },
+        {
+          "n": 29,
+          "title": "अक्षरगट क्र. ७ — ण ख थ भ औ",
+          "printedPage": 49,
+          "pdfPage": 59
+        },
+        {
+          "n": 30,
+          "title": "चिनूची मदत (पाठ)",
+          "printedPage": 52,
+          "pdfPage": 62
+        },
+        {
+          "n": 31,
+          "title": "पाहुणा ओळख.",
+          "printedPage": 54,
+          "pdfPage": 64
+        },
+        {
+          "n": 32,
+          "title": "बाळाचे दोस्त (कविता)",
+          "printedPage": 55,
+          "pdfPage": 65
+        },
+        {
+          "n": 33,
+          "title": "मी आणि माझा जोडीदार",
+          "printedPage": 56,
+          "pdfPage": 66
+        },
+        {
+          "n": 34,
+          "title": "चिमणीची पिल्ले (पाठ)",
+          "printedPage": 57,
+          "pdfPage": 67
+        },
+        {
+          "n": 35,
+          "title": "माझा वर्ग",
+          "printedPage": 58,
+          "pdfPage": 68
+        },
+        {
+          "n": 36,
+          "title": "प्रजासत्ताक दिन (चित्रवर्णन)",
+          "printedPage": 59,
+          "pdfPage": 69
+        },
+        {
+          "n": 37,
+          "title": "अक्षरगट क्र. ८ — ट ढ ठ छ ष",
+          "printedPage": 60,
+          "pdfPage": 70
+        },
+        {
+          "n": 38,
+          "title": "माझं चित्र (कविता)",
+          "printedPage": 64,
+          "pdfPage": 74
+        },
+        {
+          "n": 39,
+          "title": "माझे घर",
+          "printedPage": 65,
+          "pdfPage": 75
+        },
+        {
+          "n": 40,
+          "title": "अक्षरगट क्र. ९ — क्ष ज्ञ ॲ ऑ अं अः ऋ",
+          "printedPage": 66,
+          "pdfPage": 76
+        },
+        {
+          "n": 41,
+          "title": "मुळाक्षरे",
+          "printedPage": 69,
+          "pdfPage": 79
+        },
+        {
+          "n": 42,
+          "title": "चौदाखडी",
+          "printedPage": 70,
+          "pdfPage": 80
+        },
+        {
+          "n": 43,
+          "title": "पानं (कविता)",
+          "printedPage": 72,
+          "pdfPage": 82
+        },
+        {
+          "n": 44,
+          "title": "भाज्या व फळे",
+          "printedPage": 73,
+          "pdfPage": 83
+        },
+        {
+          "n": 45,
+          "title": "ओळख भाज्यांची",
+          "printedPage": 75,
+          "pdfPage": 85
+        },
+        {
+          "n": 46,
+          "title": "माझी ओळख",
+          "printedPage": 76,
+          "pdfPage": 86
+        }
+      ]
+    },
+    {
+      "bookId": "203000866",
+      "classNumber": 2,
+      "title": "शिकू मराठी आनंदाने — इयत्ता दुसरी",
+      "pdfUrl": "https://books.ebalbharati.in/pdfs/203000866.pdf",
+      "pageOffset": 10,
+      "lessons": [
+        {
+          "n": 1,
+          "title": "झेलू या सरी (कविता)",
+          "printedPage": 1,
+          "pdfPage": 11
+        },
+        {
+          "n": 2,
+          "title": "कबुतर आणि मुंगी (चित्रकथा)",
+          "printedPage": 6,
+          "pdfPage": 16
+        },
+        {
+          "n": 3,
+          "title": "फुलपाखरू (कविता)",
+          "printedPage": 10,
+          "pdfPage": 20
+        },
+        {
+          "n": 4,
+          "title": "मीराचा वाढदिवस",
+          "printedPage": 12,
+          "pdfPage": 22
+        },
+        {
+          "n": 5,
+          "title": "ससा आणि कासव (चित्रकथा)",
+          "printedPage": 16,
+          "pdfPage": 26
+        },
+        {
+          "n": 6,
+          "title": "आपले घर",
+          "printedPage": 17,
+          "pdfPage": 27
+        },
+        {
+          "n": 7,
+          "title": "बेडूक बेडूक (कविता)",
+          "printedPage": 20,
+          "pdfPage": 30
+        },
+        {
+          "n": 8,
+          "title": "आजीबरोबरचा प्रवास",
+          "printedPage": 22,
+          "pdfPage": 32
+        },
+        {
+          "n": 9,
+          "title": "सिंह आणि कोल्हा (चित्रकथा)",
+          "printedPage": 24,
+          "pdfPage": 34
+        },
+        {
+          "n": 10,
+          "title": "वाचनालय",
+          "printedPage": 28,
+          "pdfPage": 38
+        },
+        {
+          "n": 11,
+          "title": "बीज (कविता)",
+          "printedPage": 30,
+          "pdfPage": 40
+        },
+        {
+          "n": 12,
+          "title": "पाणी बचत",
+          "printedPage": 34,
+          "pdfPage": 44
+        },
+        {
+          "n": 13,
+          "title": "आनंद (कविता)",
+          "printedPage": 41,
+          "pdfPage": 51
+        },
+        {
+          "n": 14,
+          "title": "आमची सहल",
+          "printedPage": 44,
+          "pdfPage": 54
+        },
+        {
+          "n": 15,
+          "title": "भिंग भिंग भिंगरी (कविता)",
+          "printedPage": 49,
+          "pdfPage": 59
+        },
+        {
+          "n": 16,
+          "title": "माझा आठवणीतील दिवस",
+          "printedPage": 51,
+          "pdfPage": 61
+        },
+        {
+          "n": 17,
+          "title": "कोल्ह्याला द्राक्षे… (चित्रकथा)",
+          "printedPage": 54,
+          "pdfPage": 64
+        },
+        {
+          "n": 18,
+          "title": "वारांची गंमत (गाणे)",
+          "printedPage": 55,
+          "pdfPage": 65
+        },
+        {
+          "n": 19,
+          "title": "कोकिळा (कविता)",
+          "printedPage": 59,
+          "pdfPage": 69
+        },
+        {
+          "n": 20,
+          "title": "ऋतू",
+          "printedPage": 66,
+          "pdfPage": 76
+        },
+        {
+          "n": 21,
+          "title": "मोत्याची शेपटी",
+          "printedPage": 68,
+          "pdfPage": 78
+        },
+        {
+          "n": 22,
+          "title": "वेडं कोकरू (कविता)",
+          "printedPage": 72,
+          "pdfPage": 82
+        },
+        {
+          "n": 23,
+          "title": "मदत संगणकाची",
+          "printedPage": 74,
+          "pdfPage": 84
+        }
+      ]
+    },
+    {
+      "bookId": "303000866",
+      "classNumber": 3,
+      "title": "शिकू मराठी आनंदाने — इयत्ता तिसरी",
+      "pdfUrl": "https://books.ebalbharati.in/pdfs/303000866.pdf",
+      "pageOffset": 10,
+      "lessons": [
+        {
+          "n": 1,
+          "title": "शब्द माझे (गाणे)",
+          "printedPage": 1,
+          "pdfPage": 11
+        },
+        {
+          "n": 2,
+          "title": "सांबराची शिंगे (चित्रकथा)",
+          "printedPage": 4,
+          "pdfPage": 14
+        },
+        {
+          "n": 3,
+          "title": "रंगांची मजा",
+          "printedPage": 6,
+          "pdfPage": 16
+        },
+        {
+          "n": 4,
+          "title": "पाणी (कविता)",
+          "printedPage": 11,
+          "pdfPage": 21
+        },
+        {
+          "n": 5,
+          "title": "आरुषचा प्रामाणिकपणा",
+          "printedPage": 14,
+          "pdfPage": 24
+        },
+        {
+          "n": 6,
+          "title": "शेतकरीदादा (कविता)",
+          "printedPage": 17,
+          "pdfPage": 27
+        },
+        {
+          "n": 7,
+          "title": "समीरची कल्पकता",
+          "printedPage": 24,
+          "pdfPage": 34
+        },
+        {
+          "n": 8,
+          "title": "हिरवे हिरवे झाड (कविता)",
+          "printedPage": 28,
+          "pdfPage": 38
+        },
+        {
+          "n": 9,
+          "title": "मोबाईल आणि पुस्तक",
+          "printedPage": 31,
+          "pdfPage": 41
+        },
+        {
+          "n": 10,
+          "title": "गुणी मुले (चित्रकथा)",
+          "printedPage": 35,
+          "pdfPage": 45
+        },
+        {
+          "n": 11,
+          "title": "वाढदिवसाची भेट",
+          "printedPage": 38,
+          "pdfPage": 48
+        },
+        {
+          "n": 12,
+          "title": "छोटेसे बहीण-भाऊ (कविता)",
+          "printedPage": 41,
+          "pdfPage": 51
+        },
+        {
+          "n": 13,
+          "title": "आम्ही गोष्ट सांगतो. (चित्रकथा)",
+          "printedPage": 45,
+          "pdfPage": 55
+        },
+        {
+          "n": 14,
+          "title": "लपंडाव",
+          "printedPage": 47,
+          "pdfPage": 57
+        },
+        {
+          "n": 15,
+          "title": "गोगलगाय (कविता)",
+          "printedPage": 52,
+          "pdfPage": 62
+        },
+        {
+          "n": 16,
+          "title": "औषधी वनस्पती",
+          "printedPage": 55,
+          "pdfPage": 65
+        },
+        {
+          "n": 17,
+          "title": "नदी माय (कविता)",
+          "printedPage": 58,
+          "pdfPage": 68
+        },
+        {
+          "n": 18,
+          "title": "धाडसी दिशा",
+          "printedPage": 64,
+          "pdfPage": 74
+        },
+        {
+          "n": 19,
+          "title": "परी (कविता)",
+          "printedPage": 67,
+          "pdfPage": 77
+        },
+        {
+          "n": 20,
+          "title": "चला ग्रंथालयात जाऊ या.",
+          "printedPage": 69,
+          "pdfPage": 79
+        },
+        {
+          "n": 21,
+          "title": "कैवल्य शहाणा झाला.",
+          "printedPage": 74,
+          "pdfPage": 84
+        },
+        {
+          "n": 22,
+          "title": "थोरांची ओळख : संत गाडगेबाबा",
+          "printedPage": 77,
+          "pdfPage": 87
+        }
+      ]
+    },
+    {
+      "bookId": "403000866",
+      "classNumber": 4,
+      "title": "शिकू मराठी आनंदाने — इयत्ता चौथी",
+      "pdfUrl": "https://books.ebalbharati.in/pdfs/403000866.pdf",
+      "pageOffset": 10,
+      "lessons": [
+        {
+          "n": 1,
+          "title": "प्रकाशातले तारे तुम्ही",
+          "printedPage": 1,
+          "pdfPage": 11
+        },
+        {
+          "n": 2,
+          "title": "लोभी कुत्रा (चित्रकथा)",
+          "printedPage": 4,
+          "pdfPage": 14
+        },
+        {
+          "n": 3,
+          "title": "पावसा, पावसा ये! ये! (कविता)",
+          "printedPage": 5,
+          "pdfPage": 15
+        },
+        {
+          "n": 4,
+          "title": "पक्की मैत्री",
+          "printedPage": 8,
+          "pdfPage": 18
+        },
+        {
+          "n": 5,
+          "title": "माझा रुमाल",
+          "printedPage": 13,
+          "pdfPage": 23
+        },
+        {
+          "n": 6,
+          "title": "मुंगीताई (कविता)",
+          "printedPage": 15,
+          "pdfPage": 25
+        },
+        {
+          "n": 7,
+          "title": "जाऊ फुलांच्या जगात (कविता)",
+          "printedPage": 19,
+          "pdfPage": 29
+        },
+        {
+          "n": 8,
+          "title": "मेट्रो प्रवास",
+          "printedPage": 22,
+          "pdfPage": 32
+        },
+        {
+          "n": 9,
+          "title": "मायेची पाखर",
+          "printedPage": 24,
+          "pdfPage": 34
+        },
+        {
+          "n": 10,
+          "title": "झुई झुई झोका (कविता)",
+          "printedPage": 27,
+          "pdfPage": 37
+        },
+        {
+          "n": 11,
+          "title": "ऐकावे कोणाचे?",
+          "printedPage": 32,
+          "pdfPage": 42
+        },
+        {
+          "n": 12,
+          "title": "आमचा शब्दकोश",
+          "printedPage": 36,
+          "pdfPage": 46
+        },
+        {
+          "n": 13,
+          "title": "मी पणती (कविता)",
+          "printedPage": 41,
+          "pdfPage": 51
+        },
+        {
+          "n": 14,
+          "title": "चतुर बिरबल",
+          "printedPage": 44,
+          "pdfPage": 54
+        },
+        {
+          "n": 15,
+          "title": "सुंदर जग (कविता)",
+          "printedPage": 51,
+          "pdfPage": 61
+        },
+        {
+          "n": 16,
+          "title": "ताडोबाची सहल",
+          "printedPage": 53,
+          "pdfPage": 63
+        },
+        {
+          "n": 17,
+          "title": "गार्गीची सुट्टी",
+          "printedPage": 56,
+          "pdfPage": 66
+        },
+        {
+          "n": 18,
+          "title": "हुरडा मेजवानी (कविता)",
+          "printedPage": 62,
+          "pdfPage": 72
+        },
+        {
+          "n": 19,
+          "title": "आमचे ग्रंथालय",
+          "printedPage": 66,
+          "pdfPage": 76
+        },
+        {
+          "n": 20,
+          "title": "दिनविशेष",
+          "printedPage": 69,
+          "pdfPage": 79
+        },
+        {
+          "n": 21,
+          "title": "जिंकू आम्ही लढाई (कविता)",
+          "printedPage": 71,
+          "pdfPage": 81
+        },
+        {
+          "n": 22,
+          "title": "धाडसी चिमणी",
+          "printedPage": 76,
+          "pdfPage": 86
+        },
+        {
+          "n": 23,
+          "title": "कचरा टाळा.",
+          "printedPage": 79,
+          "pdfPage": 89
+        }
+      ]
+    },
+    {
+      "bookId": "501020020",
+      "classNumber": 5,
+      "title": "मराठी सुलभभारती — इयत्ता पाचवी",
+      "pdfUrl": "https://books.ebalbharati.in/pdfs/501020020.pdf",
+      "pageOffset": 9,
+      "lessons": [
+        {
+          "n": 1,
+          "title": "नाच रे मोरा (गाणे)",
+          "printedPage": 1,
+          "pdfPage": 10
+        },
+        {
+          "n": 2,
+          "title": "हत्तीचे चातुर्य (चित्रकथा)",
+          "printedPage": 2,
+          "pdfPage": 11
+        },
+        {
+          "n": 3,
+          "title": "खेळूया शब्दांशी",
+          "printedPage": 4,
+          "pdfPage": 13
+        },
+        {
+          "n": 4,
+          "title": "ही पिसे कोणाची?",
+          "printedPage": 5,
+          "pdfPage": 14
+        },
+        {
+          "n": 5,
+          "title": "डराव डराव! (कविता)",
+          "printedPage": 7,
+          "pdfPage": 16
+        },
+        {
+          "n": 6,
+          "title": "ऐकूया. खेळूया.",
+          "printedPage": 9,
+          "pdfPage": 18
+        },
+        {
+          "n": 7,
+          "title": "खेळत खेळत वाचूया!",
+          "printedPage": 10,
+          "pdfPage": 19
+        },
+        {
+          "n": 8,
+          "title": "कोणापासून काय घ्यावे? (कविता)",
+          "printedPage": 11,
+          "pdfPage": 20
+        },
+        {
+          "n": 9,
+          "title": "सिंह आणि बेडूक (चित्रकथा)",
+          "printedPage": 12,
+          "pdfPage": 21
+        },
+        {
+          "n": 10,
+          "title": "बैलपोळा (कविता)",
+          "printedPage": 14,
+          "pdfPage": 23
+        },
+        {
+          "n": 11,
+          "title": "इंधनबचत",
+          "printedPage": 16,
+          "pdfPage": 25
+        },
+        {
+          "n": 12,
+          "title": "बोलावे कसे?",
+          "printedPage": 18,
+          "pdfPage": 27
+        },
+        {
+          "n": 13,
+          "title": "अनुभव — १",
+          "printedPage": 21,
+          "pdfPage": 30
+        },
+        {
+          "n": 14,
+          "title": "चित्रसंदेश",
+          "printedPage": 24,
+          "pdfPage": 33
+        },
+        {
+          "n": 15,
+          "title": "नदीचे गाणे (कविता)",
+          "printedPage": 25,
+          "pdfPage": 34
+        },
+        {
+          "n": 16,
+          "title": "मी नदी बोलते…",
+          "printedPage": 27,
+          "pdfPage": 36
+        },
+        {
+          "n": 17,
+          "title": "आमची सहल",
+          "printedPage": 30,
+          "pdfPage": 39
+        },
+        {
+          "n": 18,
+          "title": "पैशांचे व्यवहार",
+          "printedPage": 32,
+          "pdfPage": 41
+        },
+        {
+          "n": 19,
+          "title": "अनुभव — २",
+          "printedPage": 34,
+          "pdfPage": 43
+        },
+        {
+          "n": 20,
+          "title": "गमतीदार पत्र",
+          "printedPage": 36,
+          "pdfPage": 45
+        },
+        {
+          "n": 21,
+          "title": "छोटेसे बहीणभाऊ (कविता)",
+          "printedPage": 38,
+          "pdfPage": 47
+        },
+        {
+          "n": 22,
+          "title": "वाचूया. लिहूया.",
+          "printedPage": 39,
+          "pdfPage": 48
+        },
+        {
+          "n": 23,
+          "title": "प्रामाणिक इस्त्रीवाला",
+          "printedPage": 41,
+          "pdfPage": 50
+        },
+        {
+          "n": 24,
+          "title": "ऐका. पाहा. करा.",
+          "printedPage": 44,
+          "pdfPage": 53
+        },
+        {
+          "n": 25,
+          "title": "मालतीची चतुराई",
+          "printedPage": 46,
+          "pdfPage": 55
+        },
+        {
+          "n": 26,
+          "title": "पतंग (कविता)",
+          "printedPage": 49,
+          "pdfPage": 58
+        },
+        {
+          "n": 27,
+          "title": "महर्षी विठ्ठल रामजी शिंदे",
+          "printedPage": 51,
+          "pdfPage": 60
+        },
+        {
+          "n": 28,
+          "title": "फुलपाखरू आणि मधमाशी",
+          "printedPage": 53,
+          "pdfPage": 62
+        }
+      ]
+    },
+    {
+      "bookId": "603000866",
+      "classNumber": 6,
+      "title": "शिकू मराठी आनंदाने — इयत्ता सहावी",
+      "pdfUrl": "https://books.ebalbharati.in/pdfs/603000866.pdf",
+      "pageOffset": 10,
+      "lessons": [
+        {
+          "n": 1,
+          "title": "या भारतात बंधुभाव (प्रार्थना)",
+          "printedPage": 1,
+          "pdfPage": 11
+        },
+        {
+          "n": 2,
+          "title": "चिमणीचं घरटं",
+          "printedPage": 2,
+          "pdfPage": 12
+        },
+        {
+          "n": 3,
+          "title": "जिकडे तिकडे पाणीच पाणी (कविता)",
+          "printedPage": 7,
+          "pdfPage": 17
+        },
+        {
+          "n": 4,
+          "title": "आम्ही महाराष्ट्रकन्या (कविता)",
+          "printedPage": 12,
+          "pdfPage": 22
+        },
+        {
+          "n": 5,
+          "title": "आईस पत्र…",
+          "printedPage": 16,
+          "pdfPage": 26
+        },
+        {
+          "n": 6,
+          "title": "अमुचा बाग कित्ती छान (कविता)",
+          "printedPage": 21,
+          "pdfPage": 31
+        },
+        {
+          "n": 7,
+          "title": "आजोबांचा तीन पुडांचा डबा",
+          "printedPage": 25,
+          "pdfPage": 35
+        },
+        {
+          "n": 8,
+          "title": "नव्या युगाची गाणी (कविता)",
+          "printedPage": 32,
+          "pdfPage": 42
+        },
+        {
+          "n": 9,
+          "title": "निसर्गरम्य माथेरान",
+          "printedPage": 35,
+          "pdfPage": 45
+        },
+        {
+          "n": 10,
+          "title": "मी मोठा की लहान?",
+          "printedPage": 42,
+          "pdfPage": 52
+        },
+        {
+          "n": 11,
+          "title": "गवतफुला रे! गवतफुला! (कविता)",
+          "printedPage": 46,
+          "pdfPage": 56
+        },
+        {
+          "n": 12,
+          "title": "जाहिरात",
+          "printedPage": 50,
+          "pdfPage": 60
+        },
+        {
+          "n": 13,
+          "title": "गणितातील एक कूटप्रश्न",
+          "printedPage": 55,
+          "pdfPage": 65
+        },
+        {
+          "n": 14,
+          "title": "सुगी (कविता)",
+          "printedPage": 60,
+          "pdfPage": 70
+        },
+        {
+          "n": 15,
+          "title": "थोरांची ओळख",
+          "printedPage": 64,
+          "pdfPage": 74
+        },
+        {
+          "n": 16,
+          "title": "मायबोली (कविता)",
+          "printedPage": 66,
+          "pdfPage": 76
+        },
+        {
+          "n": 17,
+          "title": "आपली संस्कृती, आपल्या परंपरा",
+          "printedPage": 71,
+          "pdfPage": 81
+        },
+        {
+          "n": 18,
+          "title": "नवा ऋतू (कविता)",
+          "printedPage": 77,
+          "pdfPage": 87
+        },
+        {
+          "n": 19,
+          "title": "भिकूतात्यांची भंबेरी",
+          "printedPage": 81,
+          "pdfPage": 91
+        },
+        {
+          "n": 20,
+          "title": "विचारधन",
+          "printedPage": 88,
+          "pdfPage": 98
+        }
+      ]
+    },
+    {
+      "bookId": "701020020",
+      "classNumber": 7,
+      "title": "मराठी सुलभभारती — इयत्ता सातवी",
+      "pdfUrl": "https://books.ebalbharati.in/pdfs/701020020.pdf",
+      "pageOffset": 11,
+      "lessons": [
+        {
+          "n": 1,
+          "title": "प्रार्थना",
+          "printedPage": 1,
+          "pdfPage": 12
+        },
+        {
+          "n": 2,
+          "title": "श्यामचे बंधुप्रेम",
+          "printedPage": 2,
+          "pdfPage": 13
+        },
+        {
+          "n": 3,
+          "title": "माझ्या अंगणात (कविता)",
+          "printedPage": 7,
+          "pdfPage": 18
+        },
+        {
+          "n": 4,
+          "title": "गोपाळचे शौर्य",
+          "printedPage": 10,
+          "pdfPage": 21
+        },
+        {
+          "n": 5,
+          "title": "दादास पत्र",
+          "printedPage": 15,
+          "pdfPage": 26
+        },
+        {
+          "n": 6,
+          "title": "टप् टप् पडती (कविता)",
+          "printedPage": 18,
+          "pdfPage": 29
+        },
+        {
+          "n": 7,
+          "title": "आजारी पडण्याचा प्रयोग",
+          "printedPage": 21,
+          "pdfPage": 32
+        },
+        {
+          "n": 8,
+          "title": "शब्दांचे घर (कविता)",
+          "printedPage": 28,
+          "pdfPage": 39
+        },
+        {
+          "n": 9,
+          "title": "वाचनाचे वेड",
+          "printedPage": 31,
+          "pdfPage": 42
+        },
+        {
+          "n": 10,
+          "title": "पंडिता रमाबाई",
+          "printedPage": 36,
+          "pdfPage": 47
+        },
+        {
+          "n": 11,
+          "title": "लेक (कविता)",
+          "printedPage": 40,
+          "pdfPage": 51
+        },
+        {
+          "n": 12,
+          "title": "रोजनिशी",
+          "printedPage": 44,
+          "pdfPage": 55
+        },
+        {
+          "n": 13,
+          "title": "अदलाबदल",
+          "printedPage": 47,
+          "pdfPage": 58
+        },
+        {
+          "n": 14,
+          "title": "संतवाणी",
+          "printedPage": 52,
+          "pdfPage": 63
+        }
+      ]
+    },
+    {
+      "bookId": "801020020",
+      "classNumber": 8,
+      "title": "मराठी सुलभभारती — इयत्ता आठवी (द्वितीय भाषा)",
+      "pdfUrl": "https://books.ebalbharati.in/pdfs/801020020.pdf",
+      "pageOffset": 11,
+      "lessons": [
+        {
+          "n": 1,
+          "title": "आम्ही चालवू हा पुढे वारसा (गीत)",
+          "printedPage": 1,
+          "pdfPage": 12
+        },
+        {
+          "n": 2,
+          "title": "मी चित्रकार कसा झालो!",
+          "printedPage": 2,
+          "pdfPage": 13
+        },
+        {
+          "n": 3,
+          "title": "प्रभात (कविता)",
+          "printedPage": 6,
+          "pdfPage": 17
+        },
+        {
+          "n": 4,
+          "title": "आपण सारे एक",
+          "printedPage": 9,
+          "pdfPage": 20
+        },
+        {
+          "n": 5,
+          "title": "घाटात घाट वरंधाघाट",
+          "printedPage": 13,
+          "pdfPage": 24
+        },
+        {
+          "n": 6,
+          "title": "आभाळाची अम्ही लेकरे (कविता)",
+          "printedPage": 18,
+          "pdfPage": 29
+        },
+        {
+          "n": 7,
+          "title": "नातवंडांस पत्र",
+          "printedPage": 20,
+          "pdfPage": 31
+        },
+        {
+          "n": 8,
+          "title": "गिर्यारोहणाचा अनुभव",
+          "printedPage": 26,
+          "pdfPage": 37
+        },
+        {
+          "n": 9,
+          "title": "झुळूक (कविता)",
+          "printedPage": 32,
+          "pdfPage": 43
+        },
+        {
+          "n": 10,
+          "title": "आम्ही हवे आहोत का?",
+          "printedPage": 35,
+          "pdfPage": 46
+        },
+        {
+          "n": 11,
+          "title": "जीवन गाणे (कविता)",
+          "printedPage": 41,
+          "pdfPage": 52
+        },
+        {
+          "n": 12,
+          "title": "शब्दकोश (स्थूलवाचन)",
+          "printedPage": 43,
+          "pdfPage": 54
+        },
+        {
+          "n": 13,
+          "title": "संतवाणी",
+          "printedPage": 47,
+          "pdfPage": 58
+        }
+      ]
+    }
+  ]
+}

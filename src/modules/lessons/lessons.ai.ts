@@ -70,7 +70,7 @@ export function isAiConfigured(): boolean {
   return aiProviderOrder().length > 0;
 }
 
-interface StructuredRequest {
+export interface StructuredRequest {
   /** For logs, e.g. "lesson test". */
   label: string;
   system: string;
@@ -144,7 +144,7 @@ async function callGemini(req: StructuredRequest, timeoutMs: number): Promise<Lo
 }
 
 /** Asks the providers in order for a complete structured answer; null when none produced one. */
-async function requestStructured(req: StructuredRequest): Promise<{ parsed: Loose; provider: AiProvider } | null> {
+export async function requestStructured(req: StructuredRequest): Promise<{ parsed: Loose; provider: AiProvider } | null> {
   const deadline = Date.now() + AI_BUDGET_MS;
   for (const provider of aiProviderOrder()) {
     for (let attempt = 1; attempt <= ATTEMPTS_PER_PROVIDER; attempt++) {
@@ -266,7 +266,9 @@ export function buildLessonTestPrompt(params: {
   setNumber: number;
   excludedQuestionStems: string[];
   lessonContent?: string;
-  lessonLanguage?: 'hi' | 'en';
+  lessonLanguage?: 'hi' | 'mr' | 'en';
+  /** Where `lessonContent` comes from: the NIOS book (default) or the child's custom-subject chapter plan. */
+  lessonContentSource?: 'nios_book' | 'custom_chapter';
 }): string {
   const { stageCode, subjectCode, subjectName, lessonNumber, lessonTitle, setNumber, excludedQuestionStems } = params;
   const hindi = params.lessonLanguage === 'hi';
@@ -288,7 +290,11 @@ Requirements:
     params.lessonContent
       ? `
 
-LESSON CONTENT (from the official NIOS book — this is exactly what the child studied):
+${
+          params.lessonContentSource === 'custom_chapter'
+            ? 'LESSON CONTENT (the chapter plan the child followed for this subject — this is exactly what the child studied):'
+            : 'LESSON CONTENT (from the official NIOS book — this is exactly what the child studied):'
+        }
 ${params.lessonContent}
 
 Rules for using the lesson content:
@@ -303,6 +309,10 @@ Rules for using the lesson content:
       ? `
 
 Language: this is a Hindi language lesson. Write every question, option, explanation, hint, model answer and keyword in simple Hindi (Devanagari script), at the child's level.`
+      : params.lessonLanguage === 'mr'
+      ? `
+
+Language: this is a Marathi lesson for a child in an English-medium family learning Marathi as a second language (Maharashtra Balbharati second-language books; you only know the lesson titles). Ask about the Marathi in the lesson titles and the topic they name: letters and sounds, words, simple sentences, the poem or story topic, everyday Marathi. Write questions, options, model answers and keywords in simple Marathi (Devanagari script) at the child's level; the hint may add a short English explanation in brackets. Do not invent quotations from the book.`
       : `
 
 Language: write in simple, clear English at the child's level.`
@@ -366,7 +376,8 @@ export async function generateLessonTestWithAi(params: {
   /** Content of the lesson from the NIOS book (see lessonContext.ts); questions must come from it. */
   lessonContent?: string;
   /** Language of the lesson: 'hi' for the Hindi language books (questions are written in Hindi). */
-  lessonLanguage?: 'hi' | 'en';
+  lessonLanguage?: 'hi' | 'mr' | 'en';
+  lessonContentSource?: 'nios_book' | 'custom_chapter';
 }): Promise<{ mcqQuestions: LessonMcqQuestion[]; writtenQuestions: LessonWrittenQuestion[]; provider: AiProvider } | null> {
   if (!isAiConfigured()) return null;
   const answer = await requestStructured({

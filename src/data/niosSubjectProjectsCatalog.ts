@@ -12,6 +12,7 @@
  */
 
 import { SLM_BOOK_LESSONS, SLM_BOOK_PROJECTS } from './niosSlmBookCatalog';
+import { MARATHI_BOOK_URLS, MARATHI_LESSONS, MARATHI_LESSON_LINKS, MARATHI_PROJECTS } from './balbharatiMarathiCatalog';
 
 export type CatalogStageCode = 'LEVEL_A' | 'LEVEL_B' | 'LEVEL_C' | 'SECONDARY_10';
 
@@ -30,6 +31,8 @@ export interface NiosSubjectProjectItem {
 }
 
 export const NIOS_SUBJECT_PDF_URLS: Record<string, string> = {
+  // Marathi (A111 / B111 / C111): no NIOS book; the level's first Balbharati class book.
+  ...MARATHI_BOOK_URLS,
   // Level A
   // Hindi language book (written in Hindi; language books have no English-medium edition)
   A101: 'https://nios.ac.in/media/documents/OBE_SLM/SLM%20Hindi%20A%20level.pdf',
@@ -341,8 +344,21 @@ const HAND_WRITTEN_PROJECTS: NiosSubjectProjectItem[] = [
  */
 export const NIOS_SUBJECT_PROJECTS_CATALOG: NiosSubjectProjectItem[] = [
   ...SLM_BOOK_PROJECTS,
+  // Marathi: our own projects for the Balbharati second-language lessons.
+  ...MARATHI_PROJECTS,
   ...HAND_WRITTEN_PROJECTS,
 ];
+
+/**
+ * The published catalog (database) plus bundled projects of subjects it does not have yet
+ * (e.g. Marathi), so a subject is never left without weekend projects.
+ */
+export function withBundledProjects(items: NiosSubjectProjectItem[]): NiosSubjectProjectItem[] {
+  if (items === NIOS_SUBJECT_PROJECTS_CATALOG) return items;
+  const present = new Set(items.map((i) => `${i.stageCode}|${i.subjectCode}`));
+  const extra = NIOS_SUBJECT_PROJECTS_CATALOG.filter((i) => !present.has(`${i.stageCode}|${i.subjectCode}`));
+  return extra.length ? [...items, ...extra] : items;
+}
 
 /**
  * Maps a stage code + subject selection string (either level-specific like "Science (C105)"
@@ -387,6 +403,10 @@ export function mapSelectedSubjectToStageCode(
   }
   if (s.includes('104') || s.includes('computer') || s.includes('data entry') || s.includes('coding')) {
     return `${prefix}104`;
+  }
+  // Marathi (111): Balbharati-based lessons and projects at Levels A–C.
+  if (/\b[abc]?111\b/.test(s) || s.includes('marathi') || s.includes('मराठी')) {
+    return `${prefix}111`;
   }
   if (s.includes('109') || s.includes('-eng') || s.includes('english') || s.includes('phonics')) {
     // English (109) is offered at Level C only; Levels A & B have no English subject.
@@ -590,7 +610,7 @@ export function selectDynamicWeekendProjectsForWeek(params: {
     catalogOverride && catalogOverride.length > 0
       ? catalogOverride
       : NIOS_SUBJECT_PROJECTS_CATALOG;
-  const stageItems = activeCatalog.filter((item) => item.stageCode === stageCode);
+  const stageItems = withBundledProjects(activeCatalog).filter((item) => item.stageCode === stageCode);
 
   const { assignedCodes, customSubjectNames } = getAssignedSubjectCodesForStage(
     stageCode,
@@ -819,6 +839,8 @@ export function getIdealSyllabusWeeksForStage(
 export const NIOS_SUBJECT_SYLLABUS_LESSONS: Record<string, string[]> = {
   // Real lessons from the NIOS SLM books (generated, see niosSlmBookCatalog.ts)
   ...SLM_BOOK_LESSONS,
+  // Marathi (no NIOS book): Balbharati second-language books, every class of the level in order.
+  ...MARATHI_LESSONS,
   // LEVEL A
   'A145/A146': [
     'Vijnana A146 · Lesson 1: Panchamahabhuta — Earth, Water, Fire, Air & Sky in Daily Life',
@@ -1116,28 +1138,32 @@ export function getProgressiveWeekdayTopicForSlot(params: {
   const clampedIdx = Math.max(0, Math.min(totalLessons - 1, rawIndex));
   const baseLesson = lessonList[clampedIdx];
 
-  // If the same subject appears multiple times within the same week, show either the next lesson
-  // (when pacing is fast, i.e., totalLessons > safeTotalWeeks) or the progressive sub-focus of that lesson
+  // Fast pacing (about a lesson a week or more): the week's sessions step through that week's
+  // lessons in order — lessons floor((w-1)·L/W) … floor(w·L/W)-1 — so none is skipped; extra
+  // sessions revisit them with a sub-focus. Slower pacing keeps one lesson with sub-focuses.
   const lessonsPerWeekRate = totalLessons / safeTotalWeeks;
   let chosenIdx = clampedIdx;
-  if (lessonsPerWeekRate >= 0.85 && slotOrderInWeek > 0) {
-    chosenIdx = Math.min(
-      totalLessons - 1,
-      clampedIdx + Math.floor(slotOrderInWeek * lessonsPerWeekRate)
-    );
+  let needsSubFocus = slotOrderInWeek > 0;
+  if (lessonsPerWeekRate >= 0.85) {
+    const weekStart = Math.min(totalLessons - 1, Math.floor(((safeWeek - 1) / safeTotalWeeks) * totalLessons));
+    const weekEnd = Math.max(weekStart, Math.min(totalLessons, Math.floor((safeWeek / safeTotalWeeks) * totalLessons)) - 1);
+    const lessonsThisWeek = weekEnd - weekStart + 1;
+    chosenIdx = weekStart + (slotOrderInWeek % lessonsThisWeek);
+    needsSubFocus = slotOrderInWeek >= lessonsThisWeek;
   }
 
   const selectedLessonStr = lessonList[chosenIdx];
-  const needsSubFocus = chosenIdx === clampedIdx && slotOrderInWeek > 0;
   const topicTitle = needsSubFocus
     ? `${selectedLessonStr} — ${focusSuffix}`
     : selectedLessonStr;
 
+  // Lessons from several books (Marathi): open the lesson's own book at its page.
+  const lessonPdf = lookupKey ? MARATHI_LESSON_LINKS[lookupKey]?.[chosenIdx]?.pdfUrl : undefined;
   return {
     topicTitle,
     lessonIndex: chosenIdx + 1,
     totalLessonsInSubject: totalLessons,
-    pdfUrl,
+    pdfUrl: lessonPdf || pdfUrl,
     phaseBadge: `Lesson ${chosenIdx + 1} of ${totalLessons}`,
   };
 }

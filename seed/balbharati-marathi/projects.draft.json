@@ -1,0 +1,3246 @@
+[
+  {
+    "key": "A111|class1|1,2,3",
+    "code": "A111",
+    "unitNumber": 1,
+    "classNumber": 1,
+    "lessons": [
+      "आला पाऊस आला (कविता)",
+      "शाळेचा पहिला दिवस (चित्रवर्णन)",
+      "मी आणि माझे कुटुंब"
+    ],
+    "projectTitle": "Rain Poem Actions: आला पाऊस आला! at home",
+    "steps": [
+      "Say the Marathi words for rain together: पाऊस आला, पाऊस आला.",
+      "Child stands up and acts out the rain: fingers falling down, then clapping for thunder.",
+      "Parent says each line slowly; child repeats it with the actions.",
+      "Child draws a rainy picture and says one sentence about it in Marathi: मला पाऊस आवडतो."
+    ],
+    "materials": [
+      "Paper",
+      "Crayons or pencil",
+      "Empty space to move around"
+    ],
+    "outcome": "Child recites the rain lines in Marathi with hand actions and says one sentence about their rain drawing.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:08:46.621Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class1|4,5,6",
+    "code": "A111",
+    "unitNumber": 2,
+    "classNumber": 1,
+    "lessons": [
+      "माझी जोडी",
+      "मला घरापर्यंत पोहोचव.",
+      "ठिपके जोड व गिरव."
+    ],
+    "projectTitle": "Family Pair Game: माझी जोडी with socks and cards",
+    "steps": [
+      "Mix up pairs of socks (or cards with matching pictures) on the floor.",
+      "Child picks one item and asks the parent: ही माझी जोडी आहे का?",
+      "Child finds the matching partner and says: ही जोडी आहे.",
+      "Play a dot-join game: parent draws dots on paper, child joins them with a pencil and says the number names in Marathi."
+    ],
+    "materials": [
+      "Pairs of socks or matching cards",
+      "Paper",
+      "Pencil"
+    ],
+    "outcome": "Child finds matching pairs and asks and answers the question ही जोडी आहे का? with a parent.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:08:46.622Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class1|7,8,9",
+    "code": "A111",
+    "unitNumber": 3,
+    "classNumber": 1,
+    "lessons": [
+      "अक्षरगट क्र. १ — क म ल अ आ",
+      "फरक ओळख.",
+      "असे कसे? (कविता)"
+    ],
+    "projectTitle": "Letter Hunt: find क म ल अ आ around the house",
+    "steps": [
+      "Parent writes the letters क, म, ल, अ, आ large on separate paper cards.",
+      "Child says each letter sound aloud, for example क, म, ल.",
+      "Child hunts the house for objects whose Marathi names start with those letters, like कप, मगर-style words the family knows.",
+      "Child draws each found object next to its letter and says the word in Marathi."
+    ],
+    "materials": [
+      "Paper cards",
+      "Marker",
+      "Household objects"
+    ],
+    "outcome": "Child names and reads the five letters and says at least three Marathi words that start with them.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:08:46.622Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class1|10,11,12",
+    "code": "A111",
+    "unitNumber": 4,
+    "classNumber": 1,
+    "lessons": [
+      "ओळख फळांची",
+      "अक्षरगट क्र. २ — घ र ब इ ई",
+      "बैलपोळा (चित्रवर्णन)"
+    ],
+    "projectTitle": "Make a फळे (fruits) picture dictionary",
+    "steps": [
+      "Parent and child look at real fruits or pictures of fruits at home or in the market.",
+      "Child says each fruit name in Marathi, such as आंबा, केळ, सफरचंद.",
+      "Child draws or pastes a picture of each fruit on a page and writes the first letter, like घ, र, ब, इ, ई if it appears.",
+      "Child reads the finished pages aloud to the family."
+    ],
+    "materials": [
+      "Real fruits or magazine pictures",
+      "Paper",
+      "Crayons",
+      "Glue stick"
+    ],
+    "outcome": "Child shows a small picture dictionary of fruits and reads at least four fruit names aloud in Marathi.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:08:46.622Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class1|13,14,15",
+    "code": "A111",
+    "unitNumber": 5,
+    "classNumber": 1,
+    "lessons": [
+      "झाडे लावू या (कविता)",
+      "ऐक व कृती कर.",
+      "माझे मित्र (पाठ)"
+    ],
+    "projectTitle": "Plant a seed and sing झाडे लावू या",
+    "steps": [
+      "Parent and child fill a small cup with soil and push in one seed, such as a bean or methi seed.",
+      "Child says: झाडे लावू या, पाणी घालू या.",
+      "Child waters the seed with a small cup each day and says the sentence again.",
+      "Child draws the plant at each stage on paper."
+    ],
+    "materials": [
+      "Small cup or yogurt container",
+      "Soil",
+      "Seed such as methi or bean",
+      "Water",
+      "Paper and crayons"
+    ],
+    "outcome": "Child plants a seed, says the planting sentence in Marathi, and shows drawings of the growing plant.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:08:46.622Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class1|16,17,18",
+    "code": "A111",
+    "unitNumber": 6,
+    "classNumber": 1,
+    "lessons": [
+      "अक्षरगट क्र. ३ — न स प त उ ऊ",
+      "पक्ष्यांचे जग",
+      "अक्षरगट क्र. ४ — च ळ ह झ ए"
+    ],
+    "projectTitle": "Bird Feeder Play: पक्ष्यांचे जग with letters न स प त उ ऊ",
+    "steps": [
+      "Parent writes the letters न, स, प, त, उ, ऊ on paper bird cutouts.",
+      "Child says the sound of each letter and picks a bird card that starts with it, saying the Marathi bird name.",
+      "Child makes a simple bird-spot chart and draws birds seen from a window.",
+      "Child tells the family one thing about a bird in Marathi: मला चिमणी आवडते."
+    ],
+    "materials": [
+      "Paper",
+      "Crayons",
+      "Pencil",
+      "Scissors for cutouts (optional)"
+    ],
+    "outcome": "Child reads the six letters aloud and describes at least two birds in simple Marathi sentences.",
+    "adultNeeded": true,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:08:46.622Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class1|19,20,21",
+    "code": "A111",
+    "unitNumber": 7,
+    "classNumber": 1,
+    "lessons": [
+      "बघ व सांग.",
+      "मोरा रे मोरा (कविता)",
+      "आम्ही कोठे राहतो?"
+    ],
+    "projectTitle": "Peacock Dance: मोरा रे मोरा with a paper mor",
+    "steps": [
+      "Parent and child look at a picture of a peacock together and name it: मोर.",
+      "Child says the poem lines aloud and makes peacock moves: slow walk, spread arms like feathers.",
+      "Parent folds a paper fan or child colours a paper feather; child says: हा मोराचा पिसारा आहे.",
+      "Child performs a short peacock dance for the family while saying the words."
+    ],
+    "materials": [
+      "Paper",
+      "Crayons",
+      "Picture of a peacock"
+    ],
+    "outcome": "Child recites the peacock poem with actions and names the peacock and its feathers in Marathi.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:08:46.622Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class1|22,23,24",
+    "code": "A111",
+    "unitNumber": 8,
+    "classNumber": 1,
+    "lessons": [
+      "अक्षरगट क्र. ५ — द ड व ग ऐ",
+      "सिंह आणि उंदीर (चित्रकथा)",
+      "खेळ (चित्रवर्णन)"
+    ],
+    "projectTitle": "Animal Puppet Story: सिंह आणि उंदीर with paper bag puppets",
+    "steps": [
+      "Parent and child make a lion puppet and a mouse puppet from paper bags, using crayons for faces.",
+      "Parent cuts the bag shapes with scissors; child colours and glues them.",
+      "Parent tells the story in simple Marathi; child moves the puppets and repeats key words like सिंह and उंदीर.",
+      "Child retells the story using the puppets and says one thing the mouse did in Marathi."
+    ],
+    "materials": [
+      "Paper bags",
+      "Crayons",
+      "Glue",
+      "Scissors",
+      "Old cloth scraps (optional)"
+    ],
+    "outcome": "Child retells the story with two puppets and says the names सिंह and उंदीर clearly in Marathi.",
+    "adultNeeded": true,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:08:46.622Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class1|25,26,27",
+    "code": "A111",
+    "unitNumber": 9,
+    "classNumber": 1,
+    "lessons": [
+      "माझे खेळ",
+      "अक्षरगट क्र. ६ — ध य फ ज श ओ",
+      "प्राण्यांचे जग"
+    ],
+    "projectTitle": "Animal sound hunt with ध य फ ज श ओ letters",
+    "steps": [
+      "Write the letters ध, य, फ, ज, श, ओ big on separate paper squares.",
+      "Ask the child to say each letter sound aloud and trace it with a finger.",
+      "Go on a home sound hunt: find things whose names start with these letters (for example, ओढणी or जहाज toy) and say them in Marathi.",
+      "Ask: तुला कोणता प्राणी आवडतो? and let the child draw that animal and label it with one letter word."
+    ],
+    "materials": [
+      "Plain paper",
+      "Sketch pen or crayons",
+      "Pencil",
+      "Household objects"
+    ],
+    "outcome": "The child names at least four household objects with the target letters in Marathi and draws one animal with a label.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:08:56.820Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class1|28,29,30",
+    "code": "A111",
+    "unitNumber": 10,
+    "classNumber": 1,
+    "lessons": [
+      "ससा (कविता)",
+      "अक्षरगट क्र. ७ — ण ख थ भ औ",
+      "चिनूची मदत (पाठ)"
+    ],
+    "projectTitle": "Puppet show: a रस्सी-free ससा and friends",
+    "steps": [
+      "Make a simple sock or paper-bag puppet of a ससा together.",
+      "Practise saying the letters ण, ख, थ, भ, औ and match each to a picture you draw.",
+      "Ask the child to make the ससा puppet say a short line: मी ससा आहे, मी उड्या मारतो.",
+      "Let the child perform a two-minute puppet talk using the letters' words."
+    ],
+    "materials": [
+      "Old sock or paper bag",
+      "Buttons or sticky dots for eyes",
+      "Sketch pen",
+      "Paper and crayons"
+    ],
+    "outcome": "The child performs a short puppet talk in Marathi and points to the letters ण, ख, थ, भ, औ.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:08:56.820Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class1|31,32,33",
+    "code": "A111",
+    "unitNumber": 11,
+    "classNumber": 1,
+    "lessons": [
+      "पाहुणा ओळख.",
+      "बाळाचे दोस्त (कविता)",
+      "मी आणि माझा जोडीदार"
+    ],
+    "projectTitle": "Make a माझा जोडीदार friendship card",
+    "steps": [
+      "Talk together about a friend or family member: तो/ती कोण आहे?",
+      "Ask the child to draw that person on a card.",
+      "Help the child write or copy two simple words such as माझा दोस्त or माझी आई.",
+      "Let the child say one sentence about the friend and give the card as a gift."
+    ],
+    "materials": [
+      "Thick paper or card",
+      "Crayons or colour pencils",
+      "Pencil"
+    ],
+    "outcome": "The child makes a drawn card and says one Marathi sentence describing their friend or partner.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:08:56.820Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class1|34,35,36",
+    "code": "A111",
+    "unitNumber": 12,
+    "classNumber": 1,
+    "lessons": [
+      "चिमणीची पिल्ले (पाठ)",
+      "माझा वर्ग",
+      "प्रजासत्ताक दिन (चित्रवर्णन)"
+    ],
+    "projectTitle": "Paper nest for चिमणीची पिल्ले",
+    "steps": [
+      "Read or tell a short story about a small sparrow family in simple Marathi.",
+      "Help the child tear and crumple paper strips to make a nest in a bowl.",
+      "Make two or three paper chicks with cotton balls and sketch pen eyes.",
+      "Ask the child to say: चिमणीची पिल्ले कुठे आहेत? and place the chicks in the nest."
+    ],
+    "materials": [
+      "Paper strips or newspaper",
+      "Small bowl",
+      "Cotton balls",
+      "Glue",
+      "Sketch pen"
+    ],
+    "outcome": "The child builds a paper nest with chicks and answers the question about where the chicks are in Marathi.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:08:56.820Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class1|37,38,39",
+    "code": "A111",
+    "unitNumber": 13,
+    "classNumber": 1,
+    "lessons": [
+      "अक्षरगट क्र. ८ — ट ढ ठ छ ष",
+      "माझं चित्र (कविता)",
+      "माझे घर"
+    ],
+    "projectTitle": "Draw my घर and label rooms in Marathi",
+    "steps": [
+      "Ask the child to name rooms of home in Marathi: स्वयंपाकघर, खोली, दार, खिडकी.",
+      "Draw a simple floor plan of your home with crayons.",
+      "Help the child trace and write the words ट, ढ, ठ, छ, ष where they appear in the words.",
+      "Let the child show the drawing and describe the house in two sentences: माझे घर छान आहे."
+    ],
+    "materials": [
+      "Paper",
+      "Crayons or pencils",
+      "Ruler or edge of a book"
+    ],
+    "outcome": "The child shows a labelled drawing of their home and describes it in two Marathi sentences.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:08:56.820Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class1|40,41,42",
+    "code": "A111",
+    "unitNumber": 14,
+    "classNumber": 1,
+    "lessons": [
+      "अक्षरगट क्र. ९ — क्ष ज्ञ ॲ ऑ अं अः ऋ",
+      "मुळाक्षरे",
+      "चौदाखडी"
+    ],
+    "projectTitle": "Build a चौदाखडी card set with playdough",
+    "steps": [
+      "Show the child the vowel and consonant pattern in simple form, reading each row aloud.",
+      "Ask the child to shape playdough or clay into each letter as you say it.",
+      "Play a matching game: place letter cards and say the sound, child finds the matching clay letter.",
+      "Finish by reading three letters the child made, saying each sound aloud."
+    ],
+    "materials": [
+      "Playdough or clay",
+      "Paper cards",
+      "Pencil"
+    ],
+    "outcome": "The child shapes at least five letters in playdough and reads them aloud with the adult.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:08:56.820Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class1|43,44",
+    "code": "A111",
+    "unitNumber": 15,
+    "classNumber": 1,
+    "lessons": [
+      "पानं (कविता)",
+      "भाज्या व फळे"
+    ],
+    "projectTitle": "Leaf rubbing and फळे-भाज्या picture chart",
+    "steps": [
+      "Collect a few leaves from a safe outdoor spot near home, with an adult supervising.",
+      "Place a leaf under paper and rub crayon over it to make a leaf print.",
+      "Ask the child to name the leaf in Marathi: पान, and say one fruit or vegetable name.",
+      "Make a simple chart of fruits and vegetables and let the child colour and say each name."
+    ],
+    "materials": [
+      "Leaves",
+      "Thin paper",
+      "Crayons",
+      "Chart paper or old cardboard"
+    ],
+    "outcome": "The child makes a leaf rubbing and names at least three fruits or vegetables in Marathi on the chart.",
+    "adultNeeded": true,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:08:56.820Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class1|45,46",
+    "code": "A111",
+    "unitNumber": 16,
+    "classNumber": 1,
+    "lessons": [
+      "ओळख भाज्यांची",
+      "माझी ओळख"
+    ],
+    "projectTitle": "Vegetable market role-play with माझी ओळख cards",
+    "steps": [
+      "Set up a small market with real or toy vegetables on a table.",
+      "Make name cards for each vegetable in Marathi, and a card with the child's own name.",
+      "Child plays shopkeeper and says: ही भाजी कोणती आहे? and introduces themselves with माझे नाव ...",
+      "Swap roles so the adult buys and the child answers with the vegetable names."
+    ],
+    "materials": [
+      "Real or toy vegetables",
+      "Paper cards",
+      "Pencil",
+      "Table or tray"
+    ],
+    "outcome": "The child names at least four vegetables and introduces themselves in one Marathi sentence during the role-play.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:08:56.820Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class2|1,2,3",
+    "code": "A111",
+    "unitNumber": 17,
+    "classNumber": 2,
+    "lessons": [
+      "झेलू या सरी (कविता)",
+      "कबुतर आणि मुंगी (चित्रकथा)",
+      "फुलपाखरू (कविता)"
+    ],
+    "projectTitle": "Rain Sounds Day: say पाऊस and draw the झेलू या सरी poem",
+    "steps": [
+      "Open the window or go to a balcony when it rains (or run a tap for 'rain' sounds) and listen together for 1 minute.",
+      "Child says the Marathi words for rain sounds with you: पाऊस, सर, थेंब.",
+      "Child draws raindrops on paper and labels each drop with a Marathi word they know.",
+      "Read the short poem aloud together, pausing so the child can say the last word of each line.",
+      "Child claps the rhythm of the poem while you hum it."
+    ],
+    "materials": [
+      "Paper",
+      "Crayons or pencils",
+      "Water tap or real rain",
+      "Small bowl of water (optional)"
+    ],
+    "outcome": "Child recites a few lines of the rain poem with rhythm and shows a labelled raindrop drawing.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:09.103Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class2|4,5,6",
+    "code": "A111",
+    "unitNumber": 18,
+    "classNumber": 2,
+    "lessons": [
+      "मीराचा वाढदिवस",
+      "ससा आणि कासव (चित्रकथा)",
+      "आपले घर"
+    ],
+    "projectTitle": "Sasa-Kasav race: retell the story with sock puppets",
+    "steps": [
+      "Make two sock puppets: one ससा (rabbit) and one कासव (tortoise), using buttons or markers for eyes.",
+      "Read or tell the story in simple Marathi sentences, and let the child say the animal names: ससा, कासव.",
+      "Act out the race in the living room; the child moves the puppets and says 'ससा जिंकला' or 'कासव जिंकले'.",
+      "Child tells the story back to you in 3 short sentences using the puppets.",
+      "Ask the child to draw their favourite moment and label it."
+    ],
+    "materials": [
+      "Two old socks",
+      "Buttons or marker pens for eyes",
+      "Glue or tape",
+      "Paper and crayons"
+    ],
+    "outcome": "Child retells the rabbit and tortoise story in short Marathi sentences using puppets and a labelled drawing.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:09.103Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class2|7,8,9",
+    "code": "A111",
+    "unitNumber": 19,
+    "classNumber": 2,
+    "lessons": [
+      "बेडूक बेडूक (कविता)",
+      "आजीबरोबरचा प्रवास",
+      "सिंह आणि कोल्हा (चित्रकथा)"
+    ],
+    "projectTitle": "Frog jump game: बेडूक बेडूक poem with action and count",
+    "steps": [
+      "Draw a simple frog on paper and cut out 5 lily pads (adult cuts the paper).",
+      "Lay the lily pads on the floor in a line.",
+      "Recite the frog poem together; child jumps to a new pad on each line and says 'बेडूक उडी'.",
+      "Count the jumps aloud in Marathi: एक, दोन, तीन, चार, पाच.",
+      "Child says one line of the poem alone and you clap for them."
+    ],
+    "materials": [
+      "Paper",
+      "Pencil and crayons",
+      "Scissors",
+      "Tape"
+    ],
+    "outcome": "Child recites a line of the frog poem while jumping and counts jumps from 1 to 5 in Marathi.",
+    "adultNeeded": true,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:09.103Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class2|10,11,12",
+    "code": "A111",
+    "unitNumber": 20,
+    "classNumber": 2,
+    "lessons": [
+      "वाचनालय",
+      "बीज (कविता)",
+      "पाणी बचत"
+    ],
+    "projectTitle": "Seed in a cup: grow बीज and make a पाणी बचत chart",
+    "steps": [
+      "Put a wet paper towel in a clear cup and press 2 beans or seeds between it and the glass.",
+      "Child says 'बीज' and names the parts they see with you.",
+      "Each day, child checks and says 'पाणी थोडे पुरेसे' (just enough water); pour only a small splash.",
+      "Make a simple chart with drawings of a tap, a bucket, and a 'बचत' tick for each day you save water.",
+      "Child reads or copies the words बीज and पाणी बचत on the chart."
+    ],
+    "materials": [
+      "Clear plastic cup or glass jar",
+      "Paper towel",
+      "Dried beans or seeds",
+      "Water",
+      "Paper and crayons"
+    ],
+    "outcome": "Child explains in Marathi that a seed needs water and shows a water-saving chart with two words read or copied.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:09.103Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class2|13,14,15",
+    "code": "A111",
+    "unitNumber": 21,
+    "classNumber": 2,
+    "lessons": [
+      "आनंद (कविता)",
+      "आमची सहल",
+      "भिंग भिंग भिंगरी (कविता)"
+    ],
+    "projectTitle": "Windmill craft: भिंग भिंग भिंगरी poem and a family आमची सहल",
+    "steps": [
+      "Cut a square of paper into a pinwheel shape along the diagonals (adult cuts), then fold corners to the center and pin.",
+      "Child decorates the windmill and says 'भिंग भिंग भिंगरी' while spinning it.",
+      "Recite the poem together, with the child blowing gently on the windmill to make it spin.",
+      "Child draws a picture of a family outing (आमची सहल) and says three things they saw in Marathi.",
+      "Child says one sentence about the outing to you."
+    ],
+    "materials": [
+      "Square paper",
+      "Scissors",
+      "Pin or pencil with eraser",
+      "Crayons",
+      "Straw or pencil (optional)"
+    ],
+    "outcome": "Child makes a spinning windmill, recites the poem, and describes a family outing picture in Marathi sentences.",
+    "adultNeeded": true,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:09.103Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class2|16,17,18",
+    "code": "A111",
+    "unitNumber": 22,
+    "classNumber": 2,
+    "lessons": [
+      "माझा आठवणीतील दिवस",
+      "कोल्ह्याला द्राक्षे… (चित्रकथा)",
+      "वारांची गंमत (गाणे)"
+    ],
+    "projectTitle": "Week-day song: sing वारांची गंमत with a weekday calendar",
+    "steps": [
+      "Write the seven weekday names in Marathi on separate paper strips with the child (adult helps with spelling).",
+      "Child sings the weekday song with you, pointing to each strip in order.",
+      "Child claps once for each day and says the day name aloud.",
+      "Child draws a small picture for today and puts it on the matching strip.",
+      "Ask the child: 'आज कोणता वार आहे?' and let them answer."
+    ],
+    "materials": [
+      "Paper strips",
+      "Marker or pencil",
+      "Crayons",
+      "Tape or glue"
+    ],
+    "outcome": "Child sings the weekday song and names the days in Marathi in order, with today's day identified.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:09.103Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class2|19,20,21",
+    "code": "A111",
+    "unitNumber": 23,
+    "classNumber": 2,
+    "lessons": [
+      "कोकिळा (कविता)",
+      "ऋतू",
+      "मोत्याची शेपटी"
+    ],
+    "projectTitle": "Koel and mango tree: draw ऋतू and a मोत्याची शेपटी-style tail",
+    "steps": [
+      "Look at a picture or real tree with the child and talk about the seasons: उन्हाळा, पावसाळा, हिवाळा.",
+      "Child draws a tree and paints it in the colour of each season, saying the season name for each.",
+      "Child makes a 'bird' from paper or cardboard and adds a long, decorated tail.",
+      "Child says 'कोकिळा गाते' and makes the bird call sound while you recite a line of the poem.",
+      "Child writes or copies one season word under its drawing."
+    ],
+    "materials": [
+      "Paper",
+      "Crayons or paints",
+      "Cardboard or paper for bird",
+      "Glue",
+      "Pencil"
+    ],
+    "outcome": "Child shows a three-season tree drawing with season names and recites a line about the koel bird.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:09.103Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class2|22,23",
+    "code": "A111",
+    "unitNumber": 24,
+    "classNumber": 2,
+    "lessons": [
+      "वेडं कोकरू (कविता)",
+      "मदत संगणकाची"
+    ],
+    "projectTitle": "Little lamb role-play: वेडं कोकरू and a computer-helper talk",
+    "steps": [
+      "Make a paper lamb with cotton balls glued on, or draw one on card.",
+      "Child holds the lamb and acts out playful jumps while you read a line of the poem.",
+      "Child says the lamb's words in Marathi, like 'मी उड्या मारतो' (I jump).",
+      "Talk together about one way a computer helps us, and child says it in Marathi: संगणक मदत करतो.",
+      "Child draws a computer and a lamb side by side and labels them."
+    ],
+    "materials": [
+      "Cotton balls",
+      "Paper or card",
+      "Glue",
+      "Crayons",
+      "Pencil"
+    ],
+    "outcome": "Child acts out the lamb's playful movements and says two Marathi sentences, one about the lamb and one about how a computer helps.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:09.103Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class3|1,2,3",
+    "code": "A111",
+    "unitNumber": 25,
+    "classNumber": 3,
+    "lessons": [
+      "शब्द माझे (गाणे)",
+      "सांबराची शिंगे (चित्रकथा)",
+      "रंगांची मजा"
+    ],
+    "projectTitle": "Colour hunt with रंग (colours) and a rainbow chart",
+    "steps": [
+      "Draw a big rainbow on paper and write the colour names together: लाल, निळा, हिरवा, पिवळा.",
+      "Go around the house and find one object for each colour. Child says: \"हे लाल आहे.\"",
+      "Colour each rainbow stripe with the matching crayon and read the names aloud.",
+      "Play 'मला सांगा': parent names a colour in Marathi, child points to an object."
+    ],
+    "materials": [
+      "Large plain paper",
+      "Crayons or colour pencils",
+      "Household objects of different colours",
+      "Pen or pencil"
+    ],
+    "outcome": "Child names at least four colours in Marathi and points to matching objects around the house.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:19.513Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class3|4,5,6",
+    "code": "A111",
+    "unitNumber": 26,
+    "classNumber": 3,
+    "lessons": [
+      "पाणी (कविता)",
+      "आरुषचा प्रामाणिकपणा",
+      "शेतकरीदादा (कविता)"
+    ],
+    "projectTitle": "Rain-water play with पाणी (water) sounds and words",
+    "steps": [
+      "Fill a tub with water and set out cups, spoons and a sponge.",
+      "Child pours and says the words: \"पाणी\", \"ओतणे\", \"भरणे\", \"थेंब\".",
+      "Sing or chant a simple water-themed rhyme together, with clapping for each drop.",
+      "Child draws three things that need water and labels them with a parent's help."
+    ],
+    "materials": [
+      "Shallow tub or basin",
+      "Water",
+      "Cups, spoons, sponge",
+      "Paper and crayons"
+    ],
+    "outcome": "Child uses at least three water words in Marathi while pouring and drawing.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:19.513Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class3|7,8,9",
+    "code": "A111",
+    "unitNumber": 27,
+    "classNumber": 3,
+    "lessons": [
+      "समीरची कल्पकता",
+      "हिरवे हिरवे झाड (कविता)",
+      "मोबाईल आणि पुस्तक"
+    ],
+    "projectTitle": "Make a home 'कल्पना' (imagination) box of new ideas",
+    "steps": [
+      "Ask the child: \"तुला काय नवीन बनवायला आवडेल?\" and listen to the answer in Marathi.",
+      "Child draws one imaginary invention using paper and crayons.",
+      "Together, label the drawing with 3 simple Marathi words such as नाव, रंग, काम.",
+      "Child tells the family about the invention in two Marathi sentences."
+    ],
+    "materials": [
+      "Paper",
+      "Crayons or pencils",
+      "Cardboard box (optional, to keep the ideas)"
+    ],
+    "outcome": "Child explains an invented object in two or more simple Marathi sentences.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:19.513Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class3|10,11,12",
+    "code": "A111",
+    "unitNumber": 28,
+    "classNumber": 3,
+    "lessons": [
+      "गुणी मुले (चित्रकथा)",
+      "वाढदिवसाची भेट",
+      "छोटेसे बहीण-भाऊ (कविता)"
+    ],
+    "projectTitle": "Plan a birthday card for a छोटे भावंड (younger sibling)",
+    "steps": [
+      "Talk about birthdays in Marathi: \"वाढदिवस\", \"भेट\", \"शुभेच्छा\".",
+      "Child decides a small gift idea and draws it on the card.",
+      "Child writes or copies a short greeting, such as \"वाढदिवसाच्या शुभेच्छा\", with adult help.",
+      "Child reads the card aloud to the sibling or family member."
+    ],
+    "materials": [
+      "Coloured paper or cardboard",
+      "Crayons, sketch pens",
+      "Glue stick",
+      "Stickers or leftover ribbon"
+    ],
+    "outcome": "Child reads a birthday greeting aloud in Marathi and gives the card to someone.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:19.513Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class3|13,14,15",
+    "code": "A111",
+    "unitNumber": 29,
+    "classNumber": 3,
+    "lessons": [
+      "आम्ही गोष्ट सांगतो. (चित्रकथा)",
+      "लपंडाव",
+      "गोगलगाय (कविता)"
+    ],
+    "projectTitle": "Sock-puppet story time: retell a गोष्ट (story) in Marathi",
+    "steps": [
+      "Read a short picture story together in Marathi and point to the main characters.",
+      "Child makes one or two sock puppets with buttons or drawn faces.",
+      "Child retells the story in order using words like पहिले, मग, शेवटी.",
+      "Perform the short story for the family, with the child speaking the puppet lines."
+    ],
+    "materials": [
+      "Old socks",
+      "Buttons, markers, cloth scraps",
+      "Paper",
+      "Picture book or drawn pictures"
+    ],
+    "outcome": "Child retells a short story in three Marathi sentences using puppets.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:19.513Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class3|16,17,18",
+    "code": "A111",
+    "unitNumber": 30,
+    "classNumber": 3,
+    "lessons": [
+      "औषधी वनस्पती",
+      "नदी माय (कविता)",
+      "धाडसी दिशा"
+    ],
+    "projectTitle": "Herb-leaf smell garden with औषधी वनस्पती (medicinal plants)",
+    "steps": [
+      "Look at a tulsi or mint plant at home or in a pot and say its name in Marathi: \"तुळस\", \"पुदिना\".",
+      "Child gently smells and touches one leaf, then says \"हे पान हिरवे आहे\".",
+      "Child draws the leaf and writes its name with adult help.",
+      "Do not eat or boil the leaves; just observe and talk about where plants grow."
+    ],
+    "materials": [
+      "Tulsi or mint plant in a pot (or a picture)",
+      "Paper and crayons",
+      "Pencil"
+    ],
+    "outcome": "Child names two plants in Marathi and describes one leaf in a simple sentence.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:19.513Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class3|19,20",
+    "code": "A111",
+    "unitNumber": 31,
+    "classNumber": 3,
+    "lessons": [
+      "परी (कविता)",
+      "चला ग्रंथालयात जाऊ या."
+    ],
+    "projectTitle": "Make a fairy-tale परी (fairy) puppet and read-aloud",
+    "steps": [
+      "Read or recite a short fairy rhyme in Marathi together, pointing at words as you go.",
+      "Child draws a परी on paper, colours her wings and adds a magic wand.",
+      "Cut out the fairy with scissors (adult cuts) and stick it on a stick or straw.",
+      "Child makes the fairy say three Marathi sentences, such as \"मी परी आहे.\""
+    ],
+    "materials": [
+      "Paper",
+      "Crayons",
+      "Scissors",
+      "Glue",
+      "Straw or thin stick"
+    ],
+    "outcome": "Child acts out a fairy character speaking three simple Marathi sentences.",
+    "adultNeeded": true,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:19.513Z",
+    "reviewed": false
+  },
+  {
+    "key": "A111|class3|21,22",
+    "code": "A111",
+    "unitNumber": 32,
+    "classNumber": 3,
+    "lessons": [
+      "कैवल्य शहाणा झाला.",
+      "थोरांची ओळख : संत गाडगेबाबा"
+    ],
+    "projectTitle": "Make a simple library card and visit a नाव (name) book corner",
+    "steps": [
+      "Talk about a library: \"ग्रंथालय\", \"पुस्तक\", \"वाचन\".",
+      "Child designs a library card with their name written in Marathi (adult helps).",
+      "Child picks a picture book at home and reads or names three things in it.",
+      "Family plays library: child lends books to a sibling and says \"हे पुस्तक घे\"."
+    ],
+    "materials": [
+      "Index card or stiff paper",
+      "Pencil and crayons",
+      "Picture books from home",
+      "Small sticker (optional)"
+    ],
+    "outcome": "Child makes a library card with their name and uses library words in Marathi while lending a book.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:19.513Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class4|1,2",
+    "code": "B111",
+    "unitNumber": 1,
+    "classNumber": 4,
+    "lessons": [
+      "प्रकाशातले तारे तुम्ही",
+      "लोभी कुत्रा (चित्रकथा)"
+    ],
+    "projectTitle": "Star-spotting night with Marathi words for तारे and चंद्र",
+    "steps": [
+      "On a clear evening, go to a balcony or open window with your child and look up at the sky together.",
+      "Ask your child to count the stars they can see and say the number in Marathi: एक, दोन, तीन...",
+      "Draw a simple star chart on paper and label it with the word तारा (star) and चंद्र (moon).",
+      "Have your child say one full sentence in Marathi, such as: मला आकाशात तारे दिसतात. (I can see stars in the sky.)"
+    ],
+    "materials": [
+      "Paper",
+      "Pencil or crayons",
+      "Flashlight (optional)"
+    ],
+    "outcome": "The child counts stars in Marathi, labels a star chart with तारा and चंद्र, and says a full Marathi sentence about what they saw.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:32.059Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class4|3,4",
+    "code": "B111",
+    "unitNumber": 2,
+    "classNumber": 4,
+    "lessons": [
+      "पावसा, पावसा ये! ये! (कविता)",
+      "पक्की मैत्री"
+    ],
+    "projectTitle": "Rain-song time: recite and act out a पाऊस poem",
+    "steps": [
+      "On a rainy day (or with a pretend rain sound), sing or chant the words पावसा, पावसा ये! ये! together with hand actions.",
+      "Ask your child to make up three rain actions, such as falling drops, dancing frogs, and splashing puddles.",
+      "Write the key words पाऊस, पाणी, छत्री on index cards and have your child match each card to a picture they draw.",
+      "Have your child say one line in Marathi describing their favourite action, such as: मी छत्री घेऊन नाचतो/नाचते."
+    ],
+    "materials": [
+      "Index cards or scrap paper",
+      "Crayons",
+      "Umbrella (optional)",
+      "Pot and spoon for rain sound"
+    ],
+    "outcome": "The child recites the rain chant with actions and reads and matches the words पाऊस, पाणी and छत्री.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:32.059Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class4|5,6",
+    "code": "B111",
+    "unitNumber": 3,
+    "classNumber": 4,
+    "lessons": [
+      "माझा रुमाल",
+      "मुंगीताई (कविता)"
+    ],
+    "projectTitle": "Handkerchief puppet show with माझा रुमाल words",
+    "steps": [
+      "Take an old clean cloth handkerchief and fold it into a simple puppet with a face drawn in marker.",
+      "Together, write three short Marathi words on paper for things you can do with a रुमाल: पुसणे, बांधणे, झाकणे.",
+      "Have your child act out each word with the puppet while saying a sentence, such as: मी रुमालाने हात पुसतो/पुसते.",
+      "Let your child say the sentences to a family member as a short puppet show."
+    ],
+    "materials": [
+      "Old clean cloth handkerchief or cotton scarf",
+      "Marker",
+      "Paper and pencil"
+    ],
+    "outcome": "The child performs a short handkerchief puppet show, reading three Marathi action words and saying a sentence for each.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:32.059Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class4|7,8",
+    "code": "B111",
+    "unitNumber": 4,
+    "classNumber": 4,
+    "lessons": [
+      "जाऊ फुलांच्या जगात (कविता)",
+      "मेट्रो प्रवास"
+    ],
+    "projectTitle": "Flower garden collage with फूल and रंग words",
+    "steps": [
+      "Collect a few fallen petals, leaves, or paper flowers from home and lay them on a table.",
+      "Ask your child to name each colour in Marathi: लाल, पिवळा, निळा, पांढरा, and to say which flower they would like to visit.",
+      "Glue the petals onto paper to make a flower garden, and label the picture with the word फूल.",
+      "Have your child write or say one sentence, such as: माझ्या बागेत लाल फूल आहे."
+    ],
+    "materials": [
+      "Paper",
+      "Glue stick",
+      "Dry petals or leaves, or coloured paper cut-outs",
+      "Pencil"
+    ],
+    "outcome": "The child names colours in Marathi, labels a flower garden collage with फूल, and writes or says a full sentence about it.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:32.059Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class4|9,10",
+    "code": "B111",
+    "unitNumber": 5,
+    "classNumber": 4,
+    "lessons": [
+      "मायेची पाखर",
+      "झुई झुई झोका (कविता)"
+    ],
+    "projectTitle": "Make a swing with family hugs and झोका words",
+    "steps": [
+      "Tie a cloth or dupatta between two sturdy chairs or hooks, or use a safe indoor swing, with an adult supervising throughout.",
+      "Take turns gently rocking a soft toy or doll and say: झुई झुई झोका. Ask your child to repeat it.",
+      "Ask your child to name family members in Marathi (आई, बाबा, ताई, दादा) and say one caring thing for each, such as: आई, तू मला मिठी मार.",
+      "Have your child draw a picture of the family on the swing and write one line about it."
+    ],
+    "materials": [
+      "Dupatta or cloth",
+      "Two sturdy chairs or hooks",
+      "Soft toy or doll",
+      "Paper and pencil"
+    ],
+    "outcome": "The child repeats झुई झुई झोका, names family members in Marathi, and writes one caring sentence beside a family drawing.",
+    "adultNeeded": true,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:32.059Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class4|11",
+    "code": "B111",
+    "unitNumber": 6,
+    "classNumber": 4,
+    "lessons": [
+      "ऐकावे कोणाचे?"
+    ],
+    "projectTitle": "Whose advice? Play a Marathi choice game",
+    "steps": [
+      "Write three simple situations on cards, such as: बाहेर पाऊस पडतो आहे, आईने सांगितले अभ्यास कर, मित्राने खेळायला बोलावले.",
+      "Read each situation aloud together and ask your child to choose one person whose advice to follow: आई, बाबा, मित्र.",
+      "Have your child say the reason in Marathi using the word कारण, such as: मी आईचे ऐकतो/ऐकते, कारण ती योग्य सांगते.",
+      "Let your child act out one choice in a short role play."
+    ],
+    "materials": [
+      "Index cards",
+      "Marker",
+      "Pencil and paper"
+    ],
+    "outcome": "The child chooses whose advice to follow in three situations and gives a reason in Marathi for each choice.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:32.059Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class4|12",
+    "code": "B111",
+    "unitNumber": 7,
+    "classNumber": 4,
+    "lessons": [
+      "आमचा शब्दकोश"
+    ],
+    "projectTitle": "Build a mini picture dictionary with Marathi word labels",
+    "steps": [
+      "Look around the house together and choose five objects, such as पुस्तक, पेन, खुर्ची, ताट, दार.",
+      "Help your child write each Marathi word on a card and draw a small picture beside it.",
+      "Arrange the cards in alphabetical order of the Marathi letters, with help from an adult if needed.",
+      "Have your child read each word aloud and use it in one short sentence."
+    ],
+    "materials": [
+      "Index cards or paper",
+      "Pencil and crayons",
+      "Stapler or string to bind the cards (optional)"
+    ],
+    "outcome": "The child creates a five-word picture dictionary, reads each Marathi word aloud, and uses each one in a short sentence.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:32.059Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class4|13",
+    "code": "B111",
+    "unitNumber": 8,
+    "classNumber": 4,
+    "lessons": [
+      "मी पणती (कविता)"
+    ],
+    "projectTitle": "Light a clay-lamp style paper दिवा and recite a poem",
+    "steps": [
+      "Ask your child to recite a short poem about a small lamp in Marathi, reading from a card written by an adult.",
+      "Make a paper lamp: fold a paper cup or cut a cardboard circle and decorate it with colour.",
+      "With an adult, place a tealight or battery candle inside the paper lamp (never a real flame unsupervised).",
+      "Have your child say: मी छोटी पणती आहे. Then ask them to describe in one sentence how their lamp glows."
+    ],
+    "materials": [
+      "Paper cup or cardboard",
+      "Crayons or paint",
+      "Battery tealight or small candle (adult handles)",
+      "Card with a short Marathi poem written by an adult"
+    ],
+    "outcome": "The child recites a short Marathi poem about a lamp and describes their decorated paper lamp in one Marathi sentence.",
+    "adultNeeded": true,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:32.059Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class4|14",
+    "code": "B111",
+    "unitNumber": 9,
+    "classNumber": 4,
+    "lessons": [
+      "चतुर बिरबल"
+    ],
+    "projectTitle": "Clever Birbal puppet show with paper-bag puppets",
+    "steps": [
+      "Draw two faces on paper bags: one for बिरबल and one for राजा.",
+      "Help your child pick one clever answer from the lesson and say it aloud in Marathi, like 'बिरबल हुशार आहे.'",
+      "Let your child act out the story with the puppets, using simple Marathi sentences.",
+      "Ask your child to retell the ending in two Marathi sentences."
+    ],
+    "materials": [
+      "Paper bags",
+      "Crayons or sketch pens",
+      "Glue",
+      "Cardboard strip or popsicle stick"
+    ],
+    "outcome": "The child performs a short puppet show and says at least two simple Marathi sentences about Birbal.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:41.687Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class4|15",
+    "code": "B111",
+    "unitNumber": 10,
+    "classNumber": 4,
+    "lessons": [
+      "सुंदर जग (कविता)"
+    ],
+    "projectTitle": "Recite a Marathi poem with a nature drawing",
+    "steps": [
+      "Read the poem aloud together twice, pointing at each line.",
+      "Ask your child to choose three nouns from the poem (for example, सूर्य, झाड, नदी) and say them aloud.",
+      "Child draws a picture for each word and labels it in Marathi letters.",
+      "Child recites one verse while showing the drawings."
+    ],
+    "materials": [
+      "Plain paper",
+      "Crayons or colour pencils",
+      "Pencil"
+    ],
+    "outcome": "The child recites one verse from memory while pointing to three labelled drawings.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:41.687Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class4|16",
+    "code": "B111",
+    "unitNumber": 11,
+    "classNumber": 4,
+    "lessons": [
+      "ताडोबाची सहल"
+    ],
+    "projectTitle": "Plan a jungle trip: write a Marathi packing list",
+    "steps": [
+      "Talk with your child about a jungle trip and name animals in Marathi, like वाघ, हत्ती, माकड.",
+      "Child writes a packing list of 5 items in simple Marathi, such as 'पाणी, टोपी, कॅमेरा.'",
+      "Make a pretend ticket and a map of the trip with a route of three stops.",
+      "Child says the trip plan aloud as a short story, starting with 'आम्ही ताडोबाला जातो.'"
+    ],
+    "materials": [
+      "Paper",
+      "Pencil",
+      "Old cardboard box (for a pretend bus or map)",
+      "Crayons"
+    ],
+    "outcome": "The child shows a written packing list and a route map and tells the trip plan in three Marathi sentences.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:41.687Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class4|17",
+    "code": "B111",
+    "unitNumber": 12,
+    "classNumber": 4,
+    "lessons": [
+      "गार्गीची सुट्टी"
+    ],
+    "projectTitle": "Write a holiday diary with a सुट्टी picture",
+    "steps": [
+      "Talk about what you did on a recent holiday or a pretend summer break.",
+      "Help your child write a 3-sentence diary entry in Marathi, starting with 'आज मी...'.",
+      "Child draws a picture of their favourite moment on the same page.",
+      "Read the diary aloud together and ask one question in Marathi, like 'तुला काय आवडले?'"
+    ],
+    "materials": [
+      "Notebook or sheets of paper",
+      "Pencil",
+      "Crayons"
+    ],
+    "outcome": "The child writes and reads aloud a three-sentence Marathi diary entry with an illustration.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:41.687Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class4|18",
+    "code": "B111",
+    "unitNumber": 13,
+    "classNumber": 4,
+    "lessons": [
+      "हुरडा मेजवानी (कविता)"
+    ],
+    "projectTitle": "Make a हुरडा tasting chart with fresh corn or peas",
+    "steps": [
+      "Adult boils or roasts a few corn cobs or green peas; child watches and counts the items.",
+      "Child tastes a small amount and says a simple Marathi word such as 'गोड' or 'खारट'.",
+      "Child draws three faces on paper (happy, okay, not liked) and labels them in Marathi.",
+      "Child recites a line from the poem while pointing to the chart."
+    ],
+    "materials": [
+      "Fresh corn cobs or green peas",
+      "Small pot or pan (adult use)",
+      "Paper",
+      "Crayons",
+      "Small bowl"
+    ],
+    "outcome": "The child completes a taste chart with Marathi words and recites one line of the poem.",
+    "adultNeeded": true,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:41.687Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class4|19",
+    "code": "B111",
+    "unitNumber": 14,
+    "classNumber": 4,
+    "lessons": [
+      "आमचे ग्रंथालय"
+    ],
+    "projectTitle": "Set up a home library corner with Marathi labels",
+    "steps": [
+      "Gather 10 books or magazines at home and sort them into piles.",
+      "Child writes a label in Marathi for each pile, such as 'गोष्टी' or 'चित्रपुस्तके'.",
+      "Child makes a simple library card for one book: title, author, and a Marathi sentence about it.",
+      "Child 'lends' a book to a family member and says 'हे पुस्तक तुम्ही वाचा.'"
+    ],
+    "materials": [
+      "Books or magazines from home",
+      "Paper strips",
+      "Pencil",
+      "Tape or glue",
+      "Shoebox or basket"
+    ],
+    "outcome": "The child shows a labelled book corner and a completed library card written in Marathi.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:41.687Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class4|20",
+    "code": "B111",
+    "unitNumber": 15,
+    "classNumber": 4,
+    "lessons": [
+      "दिनविशेष"
+    ],
+    "projectTitle": "Create a Marathi calendar of special days",
+    "steps": [
+      "Look at a calendar together and find the dates of three festivals or special days.",
+      "Child writes the name of each day in Marathi, such as 'दिवाळी' or 'स्वातंत्र्य दिन'.",
+      "Child draws a small picture for each special day.",
+      "Child says one sentence about each day, like 'दिवाळीत दिवे लावतात.'"
+    ],
+    "materials": [
+      "Paper or blank calendar",
+      "Pencil",
+      "Crayons",
+      "Old calendar (optional)"
+    ],
+    "outcome": "The child presents a three-day special calendar with Marathi names and one sentence each.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:41.687Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class4|21",
+    "code": "B111",
+    "unitNumber": 16,
+    "classNumber": 4,
+    "lessons": [
+      "जिंकू आम्ही लढाई (कविता)"
+    ],
+    "projectTitle": "Act out a brave-hero poem with a flag made at home",
+    "steps": [
+      "Read the poem aloud together and discuss who the 'winners' are in Marathi, like 'शूर'.",
+      "Child makes a small paper flag with a stick and writes one Marathi word on it, such as 'जिंकू'.",
+      "Child recites the poem with actions, like marching or raising the flag.",
+      "Child says one brave action from their own life in Marathi."
+    ],
+    "materials": [
+      "Paper",
+      "Crayons",
+      "Wooden stick or straw",
+      "Tape"
+    ],
+    "outcome": "The child recites the poem with actions while waving a flag labelled with a Marathi word.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:41.687Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class4|22",
+    "code": "B111",
+    "unitNumber": 17,
+    "classNumber": 4,
+    "lessons": [
+      "धाडसी चिमणी"
+    ],
+    "projectTitle": "Brave sparrow (धाडसी चिमणी) paper bird fun",
+    "steps": [
+      "Fold a square paper into a simple bird shape together, then draw eyes and a beak.",
+      "Child says 'मी धाडसी आहे' while flapping the bird across the table.",
+      "Child names 3 things that feel brave to them and writes one sentence: 'मला ... धाडस वाटते.'",
+      "Make the bird 'fly' from a chair to a box and cheer each landing."
+    ],
+    "materials": [
+      "A4 or old paper",
+      "Crayons or pencil",
+      "Tape",
+      "A small box"
+    ],
+    "outcome": "Child says and writes a short Marathi sentence about being brave, while showing their paper sparrow.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:51.876Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class4|23",
+    "code": "B111",
+    "unitNumber": 18,
+    "classNumber": 4,
+    "lessons": [
+      "कचरा टाळा."
+    ],
+    "projectTitle": "Garbage sorting game: कचरा कुठे टाकू?",
+    "steps": [
+      "Set up three boxes labelled 'ओला कचरा', 'सुका कचरा', 'घातक कचरा' using paper labels.",
+      "Gather clean household waste items (paper, peels, plastic wrappers, old batteries kept aside by adult).",
+      "Child picks each item, says its name in Marathi and drops it in the right box.",
+      "Child writes one sentence: 'कचरा कचरापेटीत टाका.' and draws a sign for the home."
+    ],
+    "materials": [
+      "3 cardboard boxes or bags",
+      "Marker",
+      "Sticky notes",
+      "Clean household waste items"
+    ],
+    "outcome": "Child sorts at least 6 items correctly and reads aloud the three box labels in Marathi.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:51.876Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class5|1,2",
+    "code": "B111",
+    "unitNumber": 19,
+    "classNumber": 5,
+    "lessons": [
+      "नाच रे मोरा (गाणे)",
+      "हत्तीचे चातुर्य (चित्रकथा)"
+    ],
+    "projectTitle": "Peacock dance with नाच रे मोरा song",
+    "steps": [
+      "Sing or play a simple Marathi song or rhyme for 'नाच रे मोरा' together, repeating the refrain.",
+      "Child draws a peacock with feathers on paper and colours it.",
+      "Child dances like a peacock while the parent sings and claps the beat.",
+      "Child says three Marathi action words they did: 'नाच', 'फिर', 'थांब'."
+    ],
+    "materials": [
+      "Paper",
+      "Crayons",
+      "Old scarf or ribbon (optional)"
+    ],
+    "outcome": "Child sings or hums the refrain, performs a peacock dance, and names three action words in Marathi.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:51.876Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class5|3,4",
+    "code": "B111",
+    "unitNumber": 20,
+    "classNumber": 5,
+    "lessons": [
+      "खेळूया शब्दांशी",
+      "ही पिसे कोणाची?"
+    ],
+    "projectTitle": "Word play with feathers: ही पिसे कोणाची?",
+    "steps": [
+      "Collect 4-5 feathers or draw feather shapes on paper from around the home.",
+      "Child guesses which bird each feather might belong to and says 'ही पीस ... ची आहे.'",
+      "Child sorts the feathers into two groups: 'मोठी' and 'लहान', saying each word.",
+      "Child writes the name of each bird they guessed in Marathi, in neat capital-like letters."
+    ],
+    "materials": [
+      "Feathers or paper cutouts",
+      "Paper",
+      "Pencil"
+    ],
+    "outcome": "Child matches at least 4 feathers to bird names and reads the sentence aloud in Marathi.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:51.876Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class5|5,6",
+    "code": "B111",
+    "unitNumber": 21,
+    "classNumber": 5,
+    "lessons": [
+      "डराव डराव! (कविता)",
+      "ऐकूया. खेळूया."
+    ],
+    "projectTitle": "Frog hop game: डराव डराव! poem",
+    "steps": [
+      "Recite a short Marathi frog poem together with a clapping rhythm.",
+      "Child draws a frog on a paper and cuts out a simple lily pad shape with adult help.",
+      "Child hops between paper lily pads on the floor while reciting 'डराव डराव'.",
+      "Child listens to a parent say a sound word and hops only when they hear 'डराव'."
+    ],
+    "materials": [
+      "Paper",
+      "Scissors",
+      "Crayons",
+      "Tape"
+    ],
+    "outcome": "Child recites the frog refrain with hops and responds correctly to listening cues.",
+    "adultNeeded": true,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:51.876Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class5|7,8",
+    "code": "B111",
+    "unitNumber": 22,
+    "classNumber": 5,
+    "lessons": [
+      "खेळत खेळत वाचूया!",
+      "कोणापासून काय घ्यावे? (कविता)"
+    ],
+    "projectTitle": "Reading aloud with a playful word hunt",
+    "steps": [
+      "Choose a short playful Marathi text the child can read (a rhyme or picture-card caption).",
+      "Child reads it aloud with a finger under each word, pausing at full stops.",
+      "Parent hides 6 small paper word cards around the room; child finds and reads each one.",
+      "Child makes one new sentence using two of the words they found."
+    ],
+    "materials": [
+      "Paper",
+      "Pencil",
+      "Crayons",
+      "Tape"
+    ],
+    "outcome": "Child reads at least 6 Marathi words aloud fluently and writes one new sentence.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:51.876Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class5|9,10",
+    "code": "B111",
+    "unitNumber": 23,
+    "classNumber": 5,
+    "lessons": [
+      "सिंह आणि बेडूक (चित्रकथा)",
+      "बैलपोळा (कविता)"
+    ],
+    "projectTitle": "Puppet show: lion and frog story retell",
+    "steps": [
+      "Make two simple paper bag puppets, one lion and one frog, with the adult helping with the tricky parts.",
+      "Parent tells the story in short Marathi lines, pausing for the child to say each character's line.",
+      "Child acts out the story with the puppets, changing voices for lion and frog.",
+      "Child draws the bullock (बैल) from the bullock-festival poem and says one line about it."
+    ],
+    "materials": [
+      "Paper bags",
+      "Crayons",
+      "Glue",
+      "Cotton wool or paper for decoration"
+    ],
+    "outcome": "Child retells the story using both puppets and says one Marathi line about a bullock.",
+    "adultNeeded": true,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:51.876Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class5|11,12",
+    "code": "B111",
+    "unitNumber": 24,
+    "classNumber": 5,
+    "lessons": [
+      "इंधनबचत",
+      "बोलावे कसे?"
+    ],
+    "projectTitle": "Energy saving check at home: इंधन बचत",
+    "steps": [
+      "Walk around the home together and find 5 things that use energy, like fans, lights, and taps.",
+      "Child says each item's name in Marathi and whether it is on or off.",
+      "Child and parent agree on one saving action, for example 'लाईट बंद करा', and practise saying it politely.",
+      "Child draws a poster showing the saving action and writes one Marathi sentence on it."
+    ],
+    "materials": [
+      "Paper",
+      "Crayons",
+      "Pencil"
+    ],
+    "outcome": "Child names five home energy items in Marathi and writes one polite sentence about saving energy.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:09:51.876Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class5|13",
+    "code": "B111",
+    "unitNumber": 25,
+    "classNumber": 5,
+    "lessons": [
+      "अनुभव — १"
+    ],
+    "projectTitle": "Experience Diary: My Day Words (माझा दिवस)",
+    "steps": [
+      "Sit together and talk about one fun thing you did this week in English, then ask your child to say it in simple Marathi, like 'मी शाळेत गेलो' or 'मी खेळलो'.",
+      "Give your child 5 small paper slips. Ask them to write one Marathi sentence per slip about a real experience.",
+      "Let your child read each sentence aloud to you, pointing to each word as they say it.",
+      "Stick the slips on a page titled 'माझे अनुभव' and let your child draw a small picture next to each one."
+    ],
+    "materials": [
+      "Plain paper or old notebook pages",
+      "Pencil and crayons",
+      "Tape or glue stick",
+      "Small paper slips"
+    ],
+    "outcome": "The child reads five self-written Marathi sentences about their own experiences, pointing to each word.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:03.022Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class5|14",
+    "code": "B111",
+    "unitNumber": 26,
+    "classNumber": 5,
+    "lessons": [
+      "चित्रसंदेश"
+    ],
+    "projectTitle": "Picture Message Cards: Send a चित्र संदेश",
+    "steps": [
+      "Draw three simple pictures on cards: a sun, a book, and a cup of चहा.",
+      "Ask your child to choose one card and make a short message for a family member using a picture clue, such as 'आई, मला पाणी हवे'.",
+      "Have your child write the message under the picture in Devanagari, copying from a word list you write first.",
+      "Let your child 'deliver' the card to the family member, who reads it back and replies with a picture card."
+    ],
+    "materials": [
+      "Index cards or cardboard pieces",
+      "Sketch pens or crayons",
+      "Pencil"
+    ],
+    "outcome": "The child writes and reads back a short picture message in Marathi and sends a reply card.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:03.022Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class5|15",
+    "code": "B111",
+    "unitNumber": 27,
+    "classNumber": 5,
+    "lessons": [
+      "नदीचे गाणे (कविता)"
+    ],
+    "projectTitle": "Sing the River Song with Actions (नदीचे गाणे)",
+    "steps": [
+      "Read a short rhyming poem about a river together, reading each line slowly and pointing to the words.",
+      "Ask your child to read the poem aloud line by line, then again with actions like flowing hands for the water.",
+      "Add a clap or a sway on the rhyming words so your child feels the beat.",
+      "Let your child recite the poem to a sibling or a teddy bear while you record a short video on a phone."
+    ],
+    "materials": [
+      "A short Marathi poem written on paper (you write it, or use a rhyming verse your child knows)",
+      "Phone for recording (optional)",
+      "A bowl of water for a visual"
+    ],
+    "outcome": "The child recites a short Marathi poem with hand actions and the rhythm of a river's flow.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:03.022Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class5|16",
+    "code": "B111",
+    "unitNumber": 28,
+    "classNumber": 5,
+    "lessons": [
+      "मी नदी बोलते…"
+    ],
+    "projectTitle": "Puppet Show: मी नदी बोलते",
+    "steps": [
+      "Make a simple sock puppet of a river and draw a face on it.",
+      "Ask your child to make the river puppet speak three short lines in Marathi, such as 'मी वाहते' or 'मी सगळ्यांना पाणी देते'.",
+      "Practise the lines together, then let your child act out the river telling a story from its journey.",
+      "Perform for the family, and ask the audience one question in Marathi, like 'तुम्हाला नदी आवडते का?'"
+    ],
+    "materials": [
+      "Old sock or paper bag",
+      "Markers or buttons for eyes",
+      "Paper for a small scene backdrop"
+    ],
+    "outcome": "The child performs a short puppet role-play in Marathi as a river and answers a question from the audience.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:03.022Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class5|17",
+    "code": "B111",
+    "unitNumber": 29,
+    "classNumber": 5,
+    "lessons": [
+      "आमची सहल"
+    ],
+    "projectTitle": "Plan a Pretend Trip: आमची सहल",
+    "steps": [
+      "Ask your child to plan a pretend family trip to a park or a seaside on paper, writing a list of three things to take.",
+      "Together, write a short sentence for each item in Marathi, like 'आम्ही डबा नेतो'.",
+      "Have your child draw a map or a route with simple arrows and label the places in Marathi.",
+      "Let your child present the trip plan to the family, telling them the order of events using words like 'प्रथम', 'नंतर', 'शेवटी'."
+    ],
+    "materials": [
+      "Paper",
+      "Pencil and crayons",
+      "Old magazine or a printed map (optional)"
+    ],
+    "outcome": "The child presents a pretend trip plan in Marathi, with a labelled map and three sentences in order.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:03.022Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class5|18",
+    "code": "B111",
+    "unitNumber": 30,
+    "classNumber": 5,
+    "lessons": [
+      "पैशांचे व्यवहार"
+    ],
+    "projectTitle": "Shop Role-Play: पैशांचे व्यवहार",
+    "steps": [
+      "Make play money from paper: draw coins and notes labelled ₹5, ₹10, and ₹20.",
+      "Set up a pretend shop at home with five items such as biscuits, pens, or fruits, each with a price tag written in Marathi numerals or words.",
+      "Take turns being the shopkeeper and buyer, using Marathi phrases like 'किती पैसे?' and 'हे घ्या'.",
+      "Let your child count the change and say the total in Marathi aloud."
+    ],
+    "materials": [
+      "Paper and pencil",
+      "Play money drawn on paper",
+      "Five small household items",
+      "Price tags (paper strips)"
+    ],
+    "outcome": "The child runs a pretend shop, asks prices and counts change in Marathi.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:03.022Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class5|19",
+    "code": "B111",
+    "unitNumber": 31,
+    "classNumber": 5,
+    "lessons": [
+      "अनुभव — २"
+    ],
+    "projectTitle": "Experience Journal Part 2: मी काय शिकलो",
+    "steps": [
+      "Talk with your child about one new thing they learned this month, in simple English first.",
+      "Help your child write three Marathi sentences about it, starting with 'मी शिकलो'.",
+      "Ask your child to add a small drawing and a star rating for how much they enjoyed it.",
+      "Read the journal together and let your child read one sentence to a family member."
+    ],
+    "materials": [
+      "Notebook or paper stapled into a booklet",
+      "Pencil and crayons"
+    ],
+    "outcome": "The child writes and reads three Marathi sentences in a personal journal about something new they learned.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:03.022Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class5|20",
+    "code": "B111",
+    "unitNumber": 32,
+    "classNumber": 5,
+    "lessons": [
+      "गमतीदार पत्र"
+    ],
+    "projectTitle": "Funny Letter Swap: गमतीदार पत्र लिहा",
+    "steps": [
+      "Read a short funny note aloud together, then ask your child what made it funny.",
+      "Ask your child to write a fun letter to a family member starting with 'प्रिय ...' and ending with 'तुमचा/तुमची ...'.",
+      "Help your child add one silly line, like a made-up animal visiting the house.",
+      "Post the letter in a special mailbox at home and have the family member write back a reply."
+    ],
+    "materials": [
+      "Paper or cardstock",
+      "Envelope",
+      "Pencil, crayons, stickers"
+    ],
+    "outcome": "The child writes a funny Marathi letter with a proper greeting and closing and sends it to a family member.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:03.022Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class5|21",
+    "code": "B111",
+    "unitNumber": 33,
+    "classNumber": 5,
+    "lessons": [
+      "छोटेसे बहीणभाऊ (कविता)"
+    ],
+    "projectTitle": "Sibling poem actions: act out छोटे भाऊ-बहीण with family",
+    "steps": [
+      "Say the words 'छोटेसे बहीण भाऊ' aloud together and point to the family members in the room.",
+      "Ask the child to make up three simple actions (clapping, hopping, hugging) for the words they say.",
+      "Child says a short line of their own in Marathi about a younger sibling, e.g. 'माझा छोटा भाऊ खेळतो.'",
+      "Perform the mini poem with actions for the family and record it on a phone if available."
+    ],
+    "materials": [
+      "Family members or stuffed toys",
+      "Paper and pencil",
+      "Phone camera (optional)"
+    ],
+    "outcome": "The child recites a short Marathi line about a sibling and performs it with matching actions.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:13.608Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class5|22",
+    "code": "B111",
+    "unitNumber": 34,
+    "classNumber": 5,
+    "lessons": [
+      "वाचूया. लिहूया."
+    ],
+    "projectTitle": "Marathi word hunt: find and write words around the house",
+    "steps": [
+      "Pick three Marathi letters (for example क, ब, म) and write them large on paper.",
+      "Walk around the home together and find five objects whose names start with those letters, saying each name in Marathi.",
+      "Child copies each object name in Devanagari on a card, e.g. 'पुस्तक', 'मांजर', 'बशी'.",
+      "Child reads the cards aloud to the parent and sorts them into piles by letter."
+    ],
+    "materials": [
+      "Paper",
+      "Pencil or crayons",
+      "Tape",
+      "Household objects"
+    ],
+    "outcome": "The child reads and writes five Marathi object words that start with the chosen letters.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:13.608Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class5|23",
+    "code": "B111",
+    "unitNumber": 35,
+    "classNumber": 5,
+    "lessons": [
+      "प्रामाणिक इस्त्रीवाला"
+    ],
+    "projectTitle": "Honest shopkeeper role-play with play money and a shop",
+    "steps": [
+      "Set up a small pretend shop at home with five household items and price tags written in numbers.",
+      "Parent plays a customer and child plays the honest shopkeeper, saying 'हे घ्या, तुमचे बरोबर पैसे' when giving change.",
+      "Child writes three simple Marathi sentences about being honest, such as 'मी खरे बोलतो.'",
+      "Child and parent swap roles and talk about why honesty matters in the family."
+    ],
+    "materials": [
+      "Five household items",
+      "Paper slips for price tags",
+      "Play money or coins",
+      "Pencil"
+    ],
+    "outcome": "The child role-plays an honest shopkeeper in Marathi and writes three simple sentences about honesty.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:13.608Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class5|24",
+    "code": "B111",
+    "unitNumber": 36,
+    "classNumber": 5,
+    "lessons": [
+      "ऐका. पाहा. करा."
+    ],
+    "projectTitle": "Listen, look, do: Marathi instruction game with household tasks",
+    "steps": [
+      "Parent writes five short Marathi commands on cards, such as 'उडी मारा', 'टाळी वाजवा', 'पाणी आणा'.",
+      "Parent reads a card aloud; child listens carefully and performs the action.",
+      "Child takes a turn giving commands to the parent using the cards.",
+      "Child draws a picture of their favourite command and labels it with the Marathi words."
+    ],
+    "materials": [
+      "Paper",
+      "Marker or pencil",
+      "Crayons"
+    ],
+    "outcome": "The child follows and gives five Marathi instructions correctly and labels a drawing with one command.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:13.608Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class5|25",
+    "code": "B111",
+    "unitNumber": 37,
+    "classNumber": 5,
+    "lessons": [
+      "मालतीची चतुराई"
+    ],
+    "projectTitle": "Clever puppet retelling: a smart-girl story with sock puppets",
+    "steps": [
+      "Parent tells a simple clever-character story in Marathi with three events, pausing for the child to guess what happens next.",
+      "Child makes a sock puppet or paper-bag puppet of the main character.",
+      "Child retells the story using the puppet, saying 'पहिले', 'मग', 'शेवटी' to link events.",
+      "Child writes the three key events as short Marathi sentences on paper."
+    ],
+    "materials": [
+      "Old socks or paper bags",
+      "Buttons, markers, or glue",
+      "Paper and pencil"
+    ],
+    "outcome": "The child retells a clever-character story with a puppet using three Marathi sequencing words and writes three sentences.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:13.608Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class5|26",
+    "code": "B111",
+    "unitNumber": 38,
+    "classNumber": 5,
+    "lessons": [
+      "पतंग (कविता)"
+    ],
+    "projectTitle": "Kite poem picture with a paper kite and Marathi words",
+    "steps": [
+      "Read a short Marathi kite-themed rhyme aloud together, then clap along to its rhythm.",
+      "Child draws a large kite on paper and colours it.",
+      "Child writes three Marathi words about kites on the paper, such as 'पतंग', 'दोरा', 'आकाश'.",
+      "Child recites a line of the rhyme while showing the kite picture."
+    ],
+    "materials": [
+      "Coloured paper",
+      "Crayons",
+      "Pencil",
+      "Glue"
+    ],
+    "outcome": "The child recites a line of a kite poem while showing a labelled kite drawing with three Marathi words.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:13.608Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class5|27",
+    "code": "B111",
+    "unitNumber": 39,
+    "classNumber": 5,
+    "lessons": [
+      "महर्षी विठ्ठल रामजी शिंदे"
+    ],
+    "projectTitle": "Life-story timeline: a helper's good deeds on a paper road",
+    "steps": [
+      "Parent shares three simple facts about a community helper who served others, in easy Marathi or English.",
+      "Child draws a long paper road and marks three stops with small pictures of the deeds.",
+      "Child writes a short Marathi sentence under each stop, such as 'त्यांनी शाळा उघडली.'",
+      "Child explains the timeline to the parent in Marathi."
+    ],
+    "materials": [
+      "Long strip of paper",
+      "Crayons",
+      "Pencil"
+    ],
+    "outcome": "The child presents a three-stop timeline of a helper's deeds with a Marathi sentence for each.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:13.608Z",
+    "reviewed": false
+  },
+  {
+    "key": "B111|class5|28",
+    "code": "B111",
+    "unitNumber": 40,
+    "classNumber": 5,
+    "lessons": [
+      "फुलपाखरू आणि मधमाशी"
+    ],
+    "projectTitle": "Butterfly and bee garden walk with a Marathi nature diary",
+    "steps": [
+      "Go to a balcony, park, or garden with the parent and spot a butterfly and a bee.",
+      "Child observes colours, size, and movement, and names them in Marathi: 'फुलपाखरू', 'मधमाशी'.",
+      "Child draws both insects in a small notebook and writes two Marathi sentences about each.",
+      "Child reads the sentences aloud to the parent when back home."
+    ],
+    "materials": [
+      "Small notebook",
+      "Pencil and crayons",
+      "Sun hat or cap (for outdoors)"
+    ],
+    "outcome": "The child names a butterfly and a bee in Marathi and writes two descriptive sentences for each in a nature diary.",
+    "adultNeeded": true,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:13.608Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class6|1",
+    "code": "C111",
+    "unitNumber": 1,
+    "classNumber": 6,
+    "lessons": [
+      "या भारतात बंधुभाव (प्रार्थना)"
+    ],
+    "projectTitle": "Make a बंधुभाव (brotherhood) handshake card for family",
+    "steps": [
+      "Fold a sheet of paper in half to make a card and draw two hands shaking on the front.",
+      "Ask the child to write inside: \"आपण सर्व एक आहोत\" (we are all one) and read it aloud to a family member.",
+      "Each family member signs the card with their name and a small kind wish written in Marathi, like \"सुखी रहा\" (stay happy).",
+      "Child reads each wish aloud in Marathi and the family says \"धन्यवाद\" (thank you) together."
+    ],
+    "materials": [
+      "A4 or thick paper",
+      "Pencil and colour pens",
+      "Family members"
+    ],
+    "outcome": "The child reads and writes short Marathi sentences about unity and reads each family member's wish aloud.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:24.919Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class6|2",
+    "code": "C111",
+    "unitNumber": 2,
+    "classNumber": 6,
+    "lessons": [
+      "चिमणीचं घरटं"
+    ],
+    "projectTitle": "Build a paper चिमणीचं घरटं (sparrow nest) model",
+    "steps": [
+      "Tear or shred old newspaper into thin strips with the child.",
+      "Help the child glue strips around a small bowl or cup to form a nest shape.",
+      "Child labels the nest in Marathi and writes three sentences about where a sparrow lives, such as \"चिमणी झाडावर राहते.\"",
+      "Place the nest on a balcony or windowsill and the child tells the family what they would put inside it."
+    ],
+    "materials": [
+      "Old newspaper",
+      "Glue or flour paste",
+      "Small bowl or cup",
+      "Paper for labels",
+      "Pencil"
+    ],
+    "outcome": "The child shows a paper nest with Marathi labels and says three sentences describing a sparrow's home.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:24.919Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class6|3",
+    "code": "C111",
+    "unitNumber": 3,
+    "classNumber": 6,
+    "lessons": [
+      "जिकडे तिकडे पाणीच पाणी (कविता)"
+    ],
+    "projectTitle": "Create a पाणी (water) rain-sound poem performance",
+    "steps": [
+      "Read a short Marathi poem about water with the child, pausing on words like \"पाऊस\" (rain) and \"पाणी\" (water).",
+      "Fill a jug with water and let the child pour it into bowls, saying \"पाणीच पाणी\" each time.",
+      "Child makes rain sounds with fingers on a table or pots and recites the lines while the family joins in.",
+      "Child draws a rain picture and writes one Marathi line under it."
+    ],
+    "materials": [
+      "Jug of water",
+      "Two or three bowls",
+      "Pots or table for drumming",
+      "Paper and crayons"
+    ],
+    "outcome": "The child recites a water-themed Marathi poem with actions and writes a caption for a rain drawing.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:24.919Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class6|4",
+    "code": "C111",
+    "unitNumber": 4,
+    "classNumber": 6,
+    "lessons": [
+      "आम्ही महाराष्ट्रकन्या (कविता)"
+    ],
+    "projectTitle": "Make a महाराष्ट्र (Maharashtra) brave-women profile poster",
+    "steps": [
+      "Talk with the child about women from Maharashtra they admire, such as family members or local heroes, and choose one.",
+      "Child writes five Marathi words describing her, like \"धाडसी\" (brave) and \"हुशार\" (clever).",
+      "Child draws a portrait and writes a short Marathi poem of four lines about her.",
+      "Child recites the poem standing tall, as if on stage, for the family."
+    ],
+    "materials": [
+      "Chart paper or large sheet",
+      "Colour pens",
+      "Pencil",
+      "Marathi word list paper"
+    ],
+    "outcome": "The child presents a poster and recites an original four-line Marathi poem about a brave woman.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:24.919Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class6|5",
+    "code": "C111",
+    "unitNumber": 5,
+    "classNumber": 6,
+    "lessons": [
+      "आईस पत्र…"
+    ],
+    "projectTitle": "Write a पत्र (letter) to Aai from a far-away place",
+    "steps": [
+      "Ask the child to imagine being away on a trip and missing Aai (mother).",
+      "Help the child write the opening \"प्रिय आई,\" and three lines about the trip in Marathi.",
+      "Child writes a closing line such as \"तुझा लाडका\" and signs their name.",
+      "Fold the letter into an envelope and the child reads it aloud to Aai, who replies in one Marathi sentence."
+    ],
+    "materials": [
+      "Writing paper",
+      "Envelope or folded paper",
+      "Pencil and pen"
+    ],
+    "outcome": "The child writes and reads a short personal Marathi letter with an opening, body and closing.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:24.919Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class6|6",
+    "code": "C111",
+    "unitNumber": 6,
+    "classNumber": 6,
+    "lessons": [
+      "अमुचा बाग कित्ती छान (कविता)"
+    ],
+    "projectTitle": "Plant a बाग (garden) in a pot and keep a Marathi diary",
+    "steps": [
+      "Fill a clean container with soil and plant seeds like coriander or beans together with the child.",
+      "Child names the plant in Marathi, such as \"कोथिंबीर\" (coriander), and writes it on a label.",
+      "Each day for a week the child writes one Marathi sentence about how the plant looks.",
+      "Child reads the diary entries aloud to the family at the end of the week."
+    ],
+    "materials": [
+      "Small pot or container",
+      "Soil",
+      "Seeds such as coriander or beans",
+      "Water",
+      "Paper and pencil"
+    ],
+    "outcome": "The child keeps a week of Marathi diary entries about a growing plant and reads them aloud.",
+    "adultNeeded": true,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:24.919Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class6|7",
+    "code": "C111",
+    "unitNumber": 7,
+    "classNumber": 6,
+    "lessons": [
+      "आजोबांचा तीन पुडांचा डबा"
+    ],
+    "projectTitle": "Retell a story with डबा (tiffin box) puppets",
+    "steps": [
+      "Gather three or four empty small boxes or tins and talk about what a tiffin box holds for grandfather.",
+      "Child decorates each box to look like a character and names it in Marathi, such as \"आजोबा\" (grandfather).",
+      "Child uses the boxes as puppets to retell the story's main events in simple Marathi sentences.",
+      "Family members guess the order of events, and the child names each event in Marathi."
+    ],
+    "materials": [
+      "Three or four small boxes or tins",
+      "Paper, glue and colour pens",
+      "Yarn or paper scraps for decoration"
+    ],
+    "outcome": "The child retells a story in Marathi using tiffin box puppets and names each event in order.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:24.919Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class6|8",
+    "code": "C111",
+    "unitNumber": 8,
+    "classNumber": 6,
+    "lessons": [
+      "नव्या युगाची गाणी (कविता)"
+    ],
+    "projectTitle": "Compose a नवे (new) song with a rhythm and clap beat",
+    "steps": [
+      "Sit together and clap a simple beat on the table or thighs while saying a Marathi rhyme you both know.",
+      "Child chooses four themes for new lines, such as शाळा (school), सण (festival), मित्र (friend) and खेळ (play).",
+      "Child writes one Marathi line for each theme and fits them to the clap beat.",
+      "Child sings the new song to the family with claps and a short dance."
+    ],
+    "materials": [
+      "Paper and pencil",
+      "Table or thighs for clapping",
+      "Optional small drum or pots"
+    ],
+    "outcome": "The child performs an original four-line Marathi song with a clap rhythm for the family.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:24.919Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class6|9",
+    "code": "C111",
+    "unitNumber": 9,
+    "classNumber": 6,
+    "lessons": [
+      "निसर्गरम्य माथेरान"
+    ],
+    "projectTitle": "Hill-station hunt: a डोंगर (hill) picture postcard",
+    "steps": [
+      "Look at pictures or a map of Matheran together and talk about what a hill station is like in English and Marathi.",
+      "Ask the child to name 5 things they would see there, saying each in Marathi: झाडे, डोंगर, धुकं, रस्ता, माकड.",
+      "Child draws a simple scene of Matheran on paper and labels each item with its Marathi word.",
+      "Child writes a short 3-line postcard to a friend: 'माथेरान खूप सुंदर आहे. तिथे धुकं आहे. मला आवडते.'"
+    ],
+    "materials": [
+      "Paper",
+      "Colour pencils or crayons",
+      "A pencil",
+      "Printed picture or map of Matheran (optional)"
+    ],
+    "outcome": "The child presents a labelled drawing and reads aloud a three-line Marathi postcard about Matheran.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:36.449Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class6|10",
+    "code": "C111",
+    "unitNumber": 10,
+    "classNumber": 6,
+    "lessons": [
+      "मी मोठा की लहान?"
+    ],
+    "projectTitle": "Big or small? Measuring things with मोठा and लहान",
+    "steps": [
+      "Gather 6 household objects of different sizes, such as a spoon, a book, a cup, a shoe, a pillow and a towel.",
+      "Child compares pairs and says aloud: 'हे मोठे आहे' or 'ते लहान आहे.'",
+      "Child sorts the objects into two piles, मोठे and लहान, and writes the names on sticky notes.",
+      "Child says a short comparison: 'माझी चप्पल आईच्या चप्पलपेक्षा लहान आहे.'"
+    ],
+    "materials": [
+      "6 household objects",
+      "Sticky notes or small paper strips",
+      "Pencil"
+    ],
+    "outcome": "The child sorts objects into मोठे and लहान groups and says full comparison sentences in Marathi.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:36.449Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class6|11",
+    "code": "C111",
+    "unitNumber": 11,
+    "classNumber": 6,
+    "lessons": [
+      "गवतफुला रे! गवतफुला! (कविता)"
+    ],
+    "projectTitle": "Act out the गवतफुला poem with a paper flower",
+    "steps": [
+      "Read the poem together aloud, slowly, and let the child repeat each line after you.",
+      "Child chooses 4 actions for the poem, such as bending like grass, opening like a flower, dancing and calling out.",
+      "Child makes a small paper flower on a stick and recites the poem while acting it out.",
+      "Child draws a picture of the गवतफुला and writes its name in Marathi under it."
+    ],
+    "materials": [
+      "Paper",
+      "Colour pencils",
+      "Thin stick or straw",
+      "Glue or tape"
+    ],
+    "outcome": "The child recites the poem from memory with actions while holding a paper flower.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:36.449Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class6|12",
+    "code": "C111",
+    "unitNumber": 12,
+    "classNumber": 6,
+    "lessons": [
+      "जाहिरात"
+    ],
+    "projectTitle": "Create a jaahirat: an advertisement for a home-made snack",
+    "steps": [
+      "Talk together about adverts you have seen: what makes you want to buy something? Discuss words like स्वस्त, चवदार, ताजे.",
+      "Pick a simple item at home, such as a drawing of a lemon sherbet, a handmade bookmark or a toy you own.",
+      "Child writes a 3-line advert in Marathi, for example: 'ताजे आणि चवदार! आजच घ्या!'",
+      "Child performs the advert like a shop helper, with a poster and a short spoken pitch."
+    ],
+    "materials": [
+      "Paper",
+      "Markers",
+      "Old box or cardboard for a poster stand",
+      "Item to advertise (real or drawn)"
+    ],
+    "outcome": "The child presents a colourful poster and performs a three-line spoken advert in Marathi.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:36.449Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class6|13",
+    "code": "C111",
+    "unitNumber": 13,
+    "classNumber": 6,
+    "lessons": [
+      "गणितातील एक कूटप्रश्न"
+    ],
+    "projectTitle": "Solve a number riddle: एक कूट प्रश्न with counters",
+    "steps": [
+      "Parent makes a simple riddle in Marathi using numbers from 1 to 20, for example: 'मी एक संख्या आहे. मला दोनने भागले तर पाच येतो. मी कोण?'",
+      "Child reads the riddle aloud and says the numbers in Marathi: एक, दोन, तीन...",
+      "Child uses buttons or beans to act out the riddle and find the answer.",
+      "Child makes their own riddle for the parent to solve and writes it on paper."
+    ],
+    "materials": [
+      "Paper",
+      "Pencil",
+      "10 to 20 buttons, beans or coins"
+    ],
+    "outcome": "The child reads a Marathi number riddle aloud, solves it with counters, and writes one new riddle of their own.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:36.449Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class6|14",
+    "code": "C111",
+    "unitNumber": 14,
+    "classNumber": 6,
+    "lessons": [
+      "सुगी (कविता)"
+    ],
+    "projectTitle": "Harvest season: make a सुगी (harvest) picture collage",
+    "steps": [
+      "Look at pictures of harvest or talk about farm foods like धान्य, गहू, भात and ऊस, and name them in Marathi.",
+      "Adult cuts out pictures from old magazines or the child draws them.",
+      "Child sorts the pictures into a collage and says the name of each item aloud.",
+      "Child reads or recites a short Marathi line about the harvest, such as: 'शेतात सोनं पिकलं.'"
+    ],
+    "materials": [
+      "Old magazines or newspapers",
+      "Scissors",
+      "Chart paper or old cardboard",
+      "Glue stick"
+    ],
+    "outcome": "The child shows a finished harvest collage and names each item in Marathi.",
+    "adultNeeded": true,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:36.449Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class6|15",
+    "code": "C111",
+    "unitNumber": 15,
+    "classNumber": 6,
+    "lessons": [
+      "थोरांची ओळख"
+    ],
+    "projectTitle": "Interview a बुजुर्ग (elder) about their life",
+    "steps": [
+      "Help the child prepare 4 simple questions in Marathi, such as: 'तुमचं नाव काय?' 'तुम्ही कुठे लहानाचे मोठे झालात?'",
+      "Child asks a grandparent, relative or neighbour the questions by phone or in person, and listens carefully.",
+      "Child writes 4 short sentences answering the questions in Marathi, with help if needed.",
+      "Child reads the answers aloud to the family and says one thing they learned about that person."
+    ],
+    "materials": [
+      "Paper",
+      "Pencil",
+      "Phone (optional, for a video call)"
+    ],
+    "outcome": "The child conducts a short Marathi interview and reads four written answers aloud to the family.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:36.449Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class6|16",
+    "code": "C111",
+    "unitNumber": 16,
+    "classNumber": 6,
+    "lessons": [
+      "मायबोली (कविता)"
+    ],
+    "projectTitle": "Mayboli poster: my favourite Marathi words",
+    "steps": [
+      "Read the poem together and talk about why our language is special to us, using simple Marathi words like आई, मायबोली and आपली भाषा.",
+      "Child chooses 5 favourite Marathi words and writes them in large Devanagari letters.",
+      "Child draws a small picture next to each word to show its meaning.",
+      "Child recites one favourite line from the poem or says one sentence in Marathi about why they love the language."
+    ],
+    "materials": [
+      "Chart paper or large sheet",
+      "Colour pencils or markers",
+      "Ruler"
+    ],
+    "outcome": "The child shows a decorated poster of five favourite Marathi words and recites a line in Marathi about their language.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:36.449Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class6|17",
+    "code": "C111",
+    "unitNumber": 17,
+    "classNumber": 6,
+    "lessons": [
+      "आपली संस्कृती, आपल्या परंपरा"
+    ],
+    "projectTitle": "Family festival album: our संस्कृती and परंपरा",
+    "steps": [
+      "Ask the child to name 3 family traditions (सण, जेवण, पोशाख) in Marathi with help from a parent.",
+      "Help the child draw or paste photos of each tradition on a sheet and label each with a short Marathi caption.",
+      "Child reads the captions aloud and explains one tradition in 2–3 Marathi sentences to a family member."
+    ],
+    "materials": [
+      "Plain paper or old calendar pages",
+      "Crayons or sketch pens",
+      "Old family photos or magazine pictures",
+      "Glue stick"
+    ],
+    "outcome": "The child presents a small illustrated album and reads Marathi captions explaining three family traditions.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:45.895Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class6|18",
+    "code": "C111",
+    "unitNumber": 18,
+    "classNumber": 6,
+    "lessons": [
+      "नवा ऋतू (कविता)"
+    ],
+    "projectTitle": "Recite a नवा ऋतू poem with actions and drawings",
+    "steps": [
+      "Read the poem together once aloud, pausing so the child can hear the rhythm.",
+      "Child picks 4 key words for seasons, nature or weather and draws a small picture for each.",
+      "Child recites the poem line by line while acting out the actions or changes in nature, then recites it again from memory with the drawings held up."
+    ],
+    "materials": [
+      "Paper",
+      "Crayons",
+      "Tape or a clothes peg to hang drawings"
+    ],
+    "outcome": "The child recites the poem from memory with actions and shows four matching drawings.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:45.895Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class6|19",
+    "code": "C111",
+    "unitNumber": 19,
+    "classNumber": 6,
+    "lessons": [
+      "भिकूतात्यांची भंबेरी"
+    ],
+    "projectTitle": "Puppet retelling of a funny Marathi story",
+    "steps": [
+      "Read the story together and list the main characters on a sheet in Marathi with a parent's help.",
+      "Make a simple paper-bag or sock puppet for each character.",
+      "Child retells the story to the family using the puppets, speaking 5–6 short Marathi sentences in order (सुरुवात, मध्य, शेवट)."
+    ],
+    "materials": [
+      "Paper bags or old socks",
+      "Buttons, yarn, glue",
+      "Markers"
+    ],
+    "outcome": "The child performs a puppet show retelling the story in order in short Marathi sentences.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:45.895Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class6|20",
+    "code": "C111",
+    "unitNumber": 20,
+    "classNumber": 6,
+    "lessons": [
+      "विचारधन"
+    ],
+    "projectTitle": "Write a Marathi वचन card and share it",
+    "steps": [
+      "Read a short saying or thought from the unit aloud, then talk with the child about what it means in English.",
+      "Child chooses one idea and writes it in Marathi on a card, starting with: मला वाटते की...",
+      "Child decorates the card and reads it aloud to a family member, explaining why it matters to them."
+    ],
+    "materials": [
+      "Coloured card paper",
+      "Pencil and sketch pens",
+      "Small ribbon or sticker"
+    ],
+    "outcome": "The child writes and reads aloud a Marathi thought card with a sentence explaining their view.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:45.895Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class7|1",
+    "code": "C111",
+    "unitNumber": 21,
+    "classNumber": 7,
+    "lessons": [
+      "प्रार्थना"
+    ],
+    "projectTitle": "Create a calm prayer corner with Marathi words",
+    "steps": [
+      "Read the prayer together and identify 5 key words (such as देव, शांती, आशीर्वाद) with the child.",
+      "Child writes these words on small paper slips in Devanagari and decorates them.",
+      "Child places the slips in a small box or on a shelf corner and reads them aloud each evening for one week, saying one sentence about what they are thankful for."
+    ],
+    "materials": [
+      "Small paper slips",
+      "Pencil and markers",
+      "Small box or tray",
+      "Small plant or flower (optional)"
+    ],
+    "outcome": "The child builds a decorated prayer corner and reads five Marathi words with a thankful sentence.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:45.895Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class7|2",
+    "code": "C111",
+    "unitNumber": 22,
+    "classNumber": 7,
+    "lessons": [
+      "श्यामचे बंधुप्रेम"
+    ],
+    "projectTitle": "Sibling kindness diary in Marathi",
+    "steps": [
+      "Talk with the child about a time a sibling or friend helped them, in English first, then find the Marathi words for helping and sharing.",
+      "Child writes a short diary entry of 4–5 sentences in Marathi about this kindness.",
+      "Child plans one small act of kindness for a sibling this week and writes one sentence about it in Marathi."
+    ],
+    "materials": [
+      "Notebook",
+      "Pencil",
+      "Dictionary or word list"
+    ],
+    "outcome": "The child writes a five-sentence Marathi diary entry and a plan for one act of kindness.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:45.895Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class7|3",
+    "code": "C111",
+    "unitNumber": 23,
+    "classNumber": 7,
+    "lessons": [
+      "माझ्या अंगणात (कविता)"
+    ],
+    "projectTitle": "Draw and act out a Marathi garden poem",
+    "steps": [
+      "Read the poem aloud together twice, then ask the child to find 5 nature words (झाड, फूल, पक्षी, etc.).",
+      "Child draws a garden scene with those things and labels each with its Marathi word.",
+      "Child recites the poem while pointing to the drawings, then performs one line as a short action."
+    ],
+    "materials": [
+      "Paper",
+      "Crayons or colour pencils",
+      "Pencil"
+    ],
+    "outcome": "The child labels a garden drawing with five Marathi words and recites the poem while pointing to them.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:45.895Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class7|4",
+    "code": "C111",
+    "unitNumber": 24,
+    "classNumber": 7,
+    "lessons": [
+      "गोपाळचे शौर्य"
+    ],
+    "projectTitle": "Make a hero comic strip: गोपाळचे शौर्य",
+    "steps": [
+      "Talk through the story's brave moment in English, then find 4 Marathi words for courage (शौर्य, धैर्य, मदत, धाडस).",
+      "Child folds a sheet of paper into 4 boxes and draws the story in order.",
+      "Child writes a short Marathi caption under each box and reads the comic strip aloud to a family member."
+    ],
+    "materials": [
+      "A4 or plain paper",
+      "Pencil and crayons",
+      "Ruler (optional)"
+    ],
+    "outcome": "The child reads a four-panel Marathi comic strip showing a brave act in order.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:45.895Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class7|5",
+    "code": "C111",
+    "unitNumber": 25,
+    "classNumber": 7,
+    "lessons": [
+      "दादास पत्र"
+    ],
+    "projectTitle": "Write a letter to Dada (दादा) about our week",
+    "steps": [
+      "Sit together and talk in simple Marathi: \"तुम्ही कसे आहात?\" Ask the child to answer in one sentence.",
+      "Child writes a short letter to a grandparent or relative, starting with \"प्रिय दादा,\" and includes 3 news items about the week.",
+      "Child ends the letter with \"तुमचा नातू/नात\" and folds it into an envelope.",
+      "Child reads the letter aloud in Marathi to the parent, who answers with a reply in Marathi."
+    ],
+    "materials": [
+      "Paper",
+      "Pencil or pen",
+      "Envelope",
+      "Coloured sketch pens for decoration"
+    ],
+    "outcome": "The child writes and reads aloud a complete Marathi letter with a greeting, news and a closing.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:56.946Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class7|6",
+    "code": "C111",
+    "unitNumber": 26,
+    "classNumber": 7,
+    "lessons": [
+      "टप् टप् पडती (कविता)"
+    ],
+    "projectTitle": "Rain poem actions: act out टप् टप् पडती",
+    "steps": [
+      "Parent reads the poem aloud once slowly, then the child repeats each line after the parent.",
+      "Child picks one action for each line, such as tapping fingers for the drops and swaying arms for the wind.",
+      "Child recites the poem with the actions while the parent claps the rhythm.",
+      "Child draws a rainy scene and labels 3 words from the poem, such as पाऊस and छत्री."
+    ],
+    "materials": [
+      "Printed or handwritten copy of the poem",
+      "Paper",
+      "Crayons or colour pencils"
+    ],
+    "outcome": "The child recites the poem from memory with matching actions and labels a drawing with three Marathi words.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:56.946Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class7|7",
+    "code": "C111",
+    "unitNumber": 27,
+    "classNumber": 7,
+    "lessons": [
+      "आजारी पडण्याचा प्रयोग"
+    ],
+    "projectTitle": "Pretend doctor visit: describe being unwell in Marathi",
+    "steps": [
+      "Parent plays a doctor and asks \"तुम्हाला काय होतंय?\" and the child answers with simple sentences like \"मला ताप आला आहे.\"",
+      "Child makes a list of 5 body parts and symptoms in Marathi, such as डोके दुखत आहे and पोट दुखत आहे.",
+      "Swap roles: child is the doctor and gives advice in Marathi such as \"पाणी प्या आणि विश्रांती घ्या.\"",
+      "Child writes a short note saying what they felt and what the doctor advised."
+    ],
+    "materials": [
+      "Paper and pencil",
+      "Toy stethoscope or a folded paper strip",
+      "Small cushion or teddy bear as patient"
+    ],
+    "outcome": "The child describes symptoms and gives simple advice in Marathi during role play and writes a short note.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:56.946Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class7|8",
+    "code": "C111",
+    "unitNumber": 28,
+    "classNumber": 7,
+    "lessons": [
+      "शब्दांचे घर (कविता)"
+    ],
+    "projectTitle": "Build a word house: make a शब्दांचे घर collage",
+    "steps": [
+      "Child picks 10 Marathi words from around the house, such as दार, खिडकी, पलंग, and says each aloud.",
+      "Child writes each word on a small paper card in Devanagari.",
+      "Child sticks the word cards onto a large paper shaped like a house, placing each word in the room where it belongs.",
+      "Child reads the whole house aloud as a short rhyming verse, making up 2 lines of their own."
+    ],
+    "materials": [
+      "Old magazines or newspaper",
+      "Glue stick",
+      "Sheet of chart paper",
+      "Small paper for word cards",
+      "Pencil"
+    ],
+    "outcome": "The child reads 10 Marathi household words in their correct places on a word-house poster and recites two self-made lines.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:56.946Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class7|9",
+    "code": "C111",
+    "unitNumber": 29,
+    "classNumber": 7,
+    "lessons": [
+      "वाचनाचे वेड"
+    ],
+    "projectTitle": "Reading habit chart: track my वाचनाचे वेड",
+    "steps": [
+      "Child chooses a Marathi story book or comic and reads for 15 minutes, saying the title aloud in Marathi.",
+      "Child draws a chart with days of the week and colours a box each day they read.",
+      "At the end of the week, child tells the parent in Marathi one sentence about their favourite part.",
+      "Child writes 3 new words they learned and their meanings in English."
+    ],
+    "materials": [
+      "Marathi book or comic",
+      "Paper",
+      "Coloured pens",
+      "Sticky notes"
+    ],
+    "outcome": "The child shows a completed weekly reading chart and shares one favourite moment and three new words in Marathi.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:56.946Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class7|10",
+    "code": "C111",
+    "unitNumber": 30,
+    "classNumber": 7,
+    "lessons": [
+      "पंडिता रमाबाई"
+    ],
+    "projectTitle": "Mini biography poster: learn about a woman pioneer",
+    "steps": [
+      "Parent and child look at a library book or trusted website on a notable Indian woman educator, and talk about what she did.",
+      "Child writes 5 short sentences in Marathi about her life, starting with \"ती ...\" for each fact.",
+      "Child draws or pastes a picture of the woman on a poster and adds the sentences underneath.",
+      "Child presents the poster to the parent in 2 minutes in Marathi."
+    ],
+    "materials": [
+      "Library book or internet access",
+      "Chart paper or sheet of paper",
+      "Glue stick",
+      "Coloured pens"
+    ],
+    "outcome": "The child presents a illustrated poster with five Marathi sentences about a woman educator.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:56.946Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class7|11",
+    "code": "C111",
+    "unitNumber": 31,
+    "classNumber": 7,
+    "lessons": [
+      "लेक (कविता)"
+    ],
+    "projectTitle": "Poem of a daughter: write and recite your own कविता",
+    "steps": [
+      "Parent reads a short Marathi poem aloud and the child notes which words rhyme at the end of lines.",
+      "Child picks a theme from home, such as आई, घर or शाळा, and brainstorms 6 words about it in Marathi.",
+      "Child writes a 4-line poem on that theme, trying to rhyme the end of lines 1 and 2, and 3 and 4.",
+      "Child recites the poem with expression and draws a picture to go with it."
+    ],
+    "materials": [
+      "Paper",
+      "Pencil",
+      "Coloured pens"
+    ],
+    "outcome": "The child writes and recites an original four-line Marathi poem with a matching drawing.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:56.946Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class7|12",
+    "code": "C111",
+    "unitNumber": 32,
+    "classNumber": 7,
+    "lessons": [
+      "रोजनिशी"
+    ],
+    "projectTitle": "Start my own रोजनिशी: one week of diary entries",
+    "steps": [
+      "Parent and child talk about the day in Marathi: \"आज काय केलंस?\" The child answers in 2-3 sentences.",
+      "Child writes a short diary entry each evening, starting with the date in Marathi and writing about one good thing that happened.",
+      "Child adds one small drawing or sticker to each entry.",
+      "At the end of the week, child reads one entry aloud to the parent in Marathi."
+    ],
+    "materials": [
+      "Small notebook or stapled paper",
+      "Pencil",
+      "Stickers or sketch pens"
+    ],
+    "outcome": "The child completes a week of at least four short Marathi diary entries and reads one aloud.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:10:56.946Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class7|13",
+    "code": "C111",
+    "unitNumber": 33,
+    "classNumber": 7,
+    "lessons": [
+      "अदलाबदल"
+    ],
+    "projectTitle": "Swap Game: अदलाबदल with household objects",
+    "steps": [
+      "Gather 8 small household objects and place them in a row on the table.",
+      "Ask the child to say the Marathi names of the objects, e.g. पेन, चमचा, कप.",
+      "Play a swap game: the child swaps two objects' places and says 'अदलाबदल झाली!' and then describes the new order in one Marathi sentence.",
+      "Let the child write 3 sentences in Marathi saying what was swapped and why it might be useful in daily life."
+    ],
+    "materials": [
+      "8 small household objects (pen, spoon, cup, book, key, etc.)",
+      "Paper",
+      "Pencil"
+    ],
+    "outcome": "The child names the objects in Marathi, explains the swaps in short sentences, and writes three Marathi sentences about the swap game.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:11:08.218Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class7|14",
+    "code": "C111",
+    "unitNumber": 34,
+    "classNumber": 7,
+    "lessons": [
+      "संतवाणी"
+    ],
+    "projectTitle": "Saint Voices Chant: संतवाणी with a simple tune",
+    "steps": [
+      "Read together a short, well-known saint verse from the family's own books or a recorded collection, and say the words aloud slowly.",
+      "Ask the child to repeat each line after you, focusing on pronunciation of words like विठ्ठल and हरि.",
+      "Together, clap or tap a simple rhythm on the lines and let the child chant the verse three times.",
+      "Ask the child to say in English what feeling the verse gives, and to write one Marathi line they liked."
+    ],
+    "materials": [
+      "A short saint verse written on paper (from a family or library source)",
+      "Paper and pencil",
+      "Phone or speaker (optional, for a recording)"
+    ],
+    "outcome": "The child chants a saint verse with rhythm, explains its feeling in English, and writes one Marathi line from it.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:11:08.218Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class8|1",
+    "code": "C111",
+    "unitNumber": 35,
+    "classNumber": 8,
+    "lessons": [
+      "आम्ही चालवू हा पुढे वारसा (गीत)"
+    ],
+    "projectTitle": "Heritage Chain Song: आम्ही चालवू पुढे वारसा",
+    "steps": [
+      "Ask the child to think of 3 things they learned from parents or grandparents, such as a recipe, a game, or a skill.",
+      "Help the child write a four-line rhyming chant in Marathi about passing these on, using simple words.",
+      "Practise chanting the lines with hand actions, passing an imaginary baton to the next family member each line.",
+      "Perform the chant for the family and ask each person to say one thing they will pass on."
+    ],
+    "materials": [
+      "Paper and pencil",
+      "A small object to use as a baton (spoon or pen)"
+    ],
+    "outcome": "The child performs an original four-line Marathi chant with actions and names three things they will pass on to the next generation.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:11:08.218Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class8|2",
+    "code": "C111",
+    "unitNumber": 36,
+    "classNumber": 8,
+    "lessons": [
+      "मी चित्रकार कसा झालो!"
+    ],
+    "projectTitle": "Draw a Story: मी चित्रकार कसा झालो!",
+    "steps": [
+      "Ask the child to recall a time they drew or painted something they were proud of.",
+      "Help the child draw three panels on paper showing the beginning, middle and end of that story.",
+      "Under each panel, the child writes one Marathi sentence starting with 'मी' describing what happened.",
+      "The child shows the comic to the family and reads the sentences aloud in Marathi."
+    ],
+    "materials": [
+      "Plain paper",
+      "Crayons or pencils",
+      "Coloured pencils (optional)"
+    ],
+    "outcome": "The child creates a three-panel picture story and reads three Marathi sentences about how they became an artist.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:11:08.218Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class8|3",
+    "code": "C111",
+    "unitNumber": 37,
+    "classNumber": 8,
+    "lessons": [
+      "प्रभात (कविता)"
+    ],
+    "projectTitle": "Morning Poem Act-Out: प्रभात with a sunrise chart",
+    "steps": [
+      "Read a short Marathi poem about morning aloud together and talk about what the morning looks and sounds like.",
+      "Ask the child to recite the first two lines with expression, matching their voice to the sunrise mood.",
+      "Draw a sunrise sky on paper, adding one Marathi word label for each thing they see (सूर्य, पक्षी, दव).",
+      "Act out the poem's morning scene for the family, with the child moving like the sun rising."
+    ],
+    "materials": [
+      "Short Marathi morning poem written on paper",
+      "Paper",
+      "Crayons or paints",
+      "Pencil"
+    ],
+    "outcome": "The child recites two lines with feeling, acts out the morning scene, and labels a sunrise drawing with Marathi words.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:11:08.218Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class8|4",
+    "code": "C111",
+    "unitNumber": 38,
+    "classNumber": 8,
+    "lessons": [
+      "आपण सारे एक"
+    ],
+    "projectTitle": "Unity Paper Chain: आपण सारे एक",
+    "steps": [
+      "Ask the child to name family members, neighbours or friends who help each other, and say their names in Marathi.",
+      "Cut strips of coloured paper and help the child write one Marathi word for togetherness on each strip, such as एकता or मैत्री.",
+      "Link the strips into a paper chain, with the child saying 'आपण सारे एक' as each link is added.",
+      "Hang the chain in the home and have the child explain in two Marathi sentences what the chain means."
+    ],
+    "materials": [
+      "Coloured paper",
+      "Scissors",
+      "Glue or tape",
+      "Pencil"
+    ],
+    "outcome": "The child makes a colourful paper chain with Marathi unity words and explains its meaning in two Marathi sentences.",
+    "adultNeeded": true,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:11:08.218Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class8|5",
+    "code": "C111",
+    "unitNumber": 39,
+    "classNumber": 8,
+    "lessons": [
+      "घाटात घाट वरंधाघाट"
+    ],
+    "projectTitle": "Mountain Road Map: घाटात घाट वरंधाघाट",
+    "steps": [
+      "Look at a map of Maharashtra or Google Maps together and find the Western Ghats and the Varandha Ghat area.",
+      "Ask the child to draw a simple winding mountain road on paper, labelling it घाट and adding hairpin curves.",
+      "The child writes five Marathi place or nature words on the map (डोंगर, दरी, रस्ता, धबधबा, ढग).",
+      "The child explains the route to a parent in simple Marathi sentences, pretending to be a travel guide."
+    ],
+    "materials": [
+      "Paper",
+      "Pencil and coloured pencils",
+      "Map of Maharashtra (printed or on phone)"
+    ],
+    "outcome": "The child draws and labels a mountain road map with five Marathi words and describes the route as a guide.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:11:08.218Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class8|6",
+    "code": "C111",
+    "unitNumber": 40,
+    "classNumber": 8,
+    "lessons": [
+      "आभाळाची अम्ही लेकरे (कविता)"
+    ],
+    "projectTitle": "Sky Children Poster: आभाळाची आम्ही लेकरे",
+    "steps": [
+      "Read together a short Marathi poem about the sky and clouds, and ask the child what they imagine when they hear the word आभाळ.",
+      "Ask the child to draw a big sky scene with sun, moon, birds and clouds on paper.",
+      "The child writes four Marathi lines inspired by their picture, starting each with 'आम्ही आभाळाची लेकरे'.",
+      "The child presents the poster and recites the lines to the family."
+    ],
+    "materials": [
+      "A large sheet of paper",
+      "Crayons or paints",
+      "Pencil"
+    ],
+    "outcome": "The child presents a sky poster and recites four original Marathi lines beginning with 'आम्ही आभाळाची लेकरे'.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:11:08.218Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class8|7",
+    "code": "C111",
+    "unitNumber": 41,
+    "classNumber": 8,
+    "lessons": [
+      "नातवंडांस पत्र"
+    ],
+    "projectTitle": "Write a letter to a नातवंड (grandchild) from Grandma's chair",
+    "steps": [
+      "Sit together and look at a photo of a grandparent or a relative you miss.",
+      "Child says aloud: प्रिय नातवंडांस, तुझी खूप आठवण येते. (Dear grandchild, I miss you very much.)",
+      "Child writes a short 5-line letter in Marathi to a grandparent, starting with प्रिय आजी/आजोबा.",
+      "Child adds one line about a favourite thing they did this week, using 'मी ... केले'.",
+      "Post it in an envelope or read it aloud to the grandparent on a video call."
+    ],
+    "materials": [
+      "Plain paper",
+      "Pen or pencil",
+      "Envelope",
+      "Photo of a relative"
+    ],
+    "outcome": "The child writes and reads aloud a five-line Marathi letter addressed to a grandparent.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:11:18.950Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class8|8",
+    "code": "C111",
+    "unitNumber": 42,
+    "classNumber": 8,
+    "lessons": [
+      "गिर्यारोहणाचा अनुभव"
+    ],
+    "projectTitle": "Tell a hiking adventure using a पर्वत (mountain) map at home",
+    "steps": [
+      "Look at a local hill or park photo together and talk about what climbing feels like.",
+      "Child draws a simple mountain path on paper with a start, a rest stop and a summit.",
+      "Child labels each stop in Marathi: सुरुवात, विश्रांती, शिखर.",
+      "Child narrates the climb in 4 short Marathi sentences, starting with 'आम्ही चढायला सुरुवात केली'.",
+      "Parent records the narration or the child tells it to a sibling."
+    ],
+    "materials": [
+      "Paper",
+      "Coloured pencils",
+      "Photo of a hill or mountain (printed or on phone)",
+      "Sticky notes"
+    ],
+    "outcome": "The child presents a labelled mountain-path drawing and narrates a four-sentence Marathi climbing story.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:11:18.950Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class8|9",
+    "code": "C111",
+    "unitNumber": 43,
+    "classNumber": 8,
+    "lessons": [
+      "झुळूक (कविता)"
+    ],
+    "projectTitle": "Recite a झुळूक (breeze) poem with hand-fan actions",
+    "steps": [
+      "Parent reads a short gentle Marathi poem about a breeze aloud twice, with a fan or paper fan in hand.",
+      "Child repeats each line after the parent, copying the rhythm.",
+      "Child makes a simple action for each line, like waving the fan slowly or swaying arms.",
+      "Child recites the poem with actions, then says one Marathi word they liked (for example हलकी, गार).",
+      "Child draws a picture of the breeze on paper."
+    ],
+    "materials": [
+      "Paper fan or hand fan",
+      "Paper",
+      "Crayons"
+    ],
+    "outcome": "The child recites a poem from memory with matching actions and names one favourite word in Marathi.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:11:18.950Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class8|10",
+    "code": "C111",
+    "unitNumber": 44,
+    "classNumber": 8,
+    "lessons": [
+      "आम्ही हवे आहोत का?"
+    ],
+    "projectTitle": "Create a 'आम्ही हवे आहोत का?' (Do we belong?) class vote game",
+    "steps": [
+      "Parent asks the child to think of three everyday groups they belong to, like family, class, or a sports team.",
+      "Child writes each group on a small card and says in Marathi: मला हा गट आवडतो कारण ...",
+      "Child and parent take turns drawing a card and answering with 'हो, मी आहे' or 'मला वाटतं ...' to practise discussing belonging.",
+      "Child chooses one card and writes two lines on how they can make someone new feel welcome.",
+      "Child reads the two lines aloud to the family."
+    ],
+    "materials": [
+      "Index cards or paper scraps",
+      "Pen",
+      "Small bowl to draw cards from"
+    ],
+    "outcome": "The child discusses three groups they belong to in Marathi and writes two lines about welcoming others.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:11:18.950Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class8|11",
+    "code": "C111",
+    "unitNumber": 45,
+    "classNumber": 8,
+    "lessons": [
+      "जीवन गाणे (कविता)"
+    ],
+    "projectTitle": "Compose a jeevan (life) song with a home drum",
+    "steps": [
+      "Parent sings a simple Marathi song or rhyme with a steady beat, clapping the rhythm.",
+      "Child chooses four life words in Marathi, such as आनंद, मैत्री, कष्ट, आशा.",
+      "Child writes a four-line verse using those words, one per line, and reads it aloud.",
+      "Child taps the beat on a pot or table while reciting the verse.",
+      "Child performs the verse for the family."
+    ],
+    "materials": [
+      "Paper and pen",
+      "Pot, pan or cardboard box as a drum",
+      "Wooden spoon"
+    ],
+    "outcome": "The child performs an original four-line Marathi verse about life, keeping a steady beat.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:11:18.950Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class8|12",
+    "code": "C111",
+    "unitNumber": 46,
+    "classNumber": 8,
+    "lessons": [
+      "शब्दकोश (स्थूलवाचन)"
+    ],
+    "projectTitle": "Make a home शब्दकोश (mini dictionary) of kitchen words",
+    "steps": [
+      "Walk around the kitchen together and pick six objects, such as भांडे, चमचा, डबा, ताट, पाट, पेला.",
+      "Child writes each Marathi word on a card and draws the object beside it.",
+      "Child writes the meaning in English for each word and checks spellings with the parent.",
+      "Child arranges the cards in alphabetical order by Marathi letters, with help if needed.",
+      "Child tests the parent by pointing at an object and saying its Marathi name."
+    ],
+    "materials": [
+      "Index cards or paper",
+      "Pencil and crayons",
+      "Safety pins or rubber band to bind"
+    ],
+    "outcome": "The child produces a six-word illustrated Marathi-English mini dictionary and quizzes a parent on it.",
+    "adultNeeded": false,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:11:18.950Z",
+    "reviewed": false
+  },
+  {
+    "key": "C111|class8|13",
+    "code": "C111",
+    "unitNumber": 47,
+    "classNumber": 8,
+    "lessons": [
+      "संतवाणी"
+    ],
+    "projectTitle": "Act out a संतवाणी (saint's words) with finger puppets",
+    "steps": [
+      "Parent reads a short saintly saying or verse in Marathi aloud, slowly.",
+      "Child picks out two or three words they understand and says what they think they mean.",
+      "Child draws simple paper finger puppets of a saint and a student or a villager.",
+      "Child and parent act out a short dialogue in which the saint shares the lesson using 'मी सांगतो' and 'तू ऐक'.",
+      "Child explains the lesson in one English sentence to finish."
+    ],
+    "materials": [
+      "Paper",
+      "Crayons or markers",
+      "Pen",
+      "Scissors (adult to cut if needed)"
+    ],
+    "outcome": "The child acts out a short puppet dialogue with a saint's lesson and explains its meaning in one English sentence.",
+    "adultNeeded": true,
+    "provider": "claude",
+    "generatedAt": "2026-12-22T10:11:18.950Z",
+    "reviewed": false
+  }
+]
