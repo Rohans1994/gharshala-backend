@@ -65,6 +65,12 @@ const envSchema = z.object({
   // tried if the first one fails; the built-in NIOS question engine is the last fallback.
   AI_PROVIDER: z.enum(['auto', 'claude', 'gemini']).default('auto'),
 
+  /** Neighbourhood circles for parents (false = "Coming soon"; the parent community API answers 503). */
+  COMMUNITY_ENABLED: z
+    .enum(['true', 'false', '1', '0', ''])
+    .optional()
+    .transform((v) => (v === undefined || v === '' ? true : v === 'true' || v === '1')),
+
   // --- Anthropic Claude ---
   ANTHROPIC_API_KEY: optionalString,
   ANTHROPIC_MODEL: z.string().default('claude-haiku-5-5'),
@@ -134,6 +140,9 @@ export const env = {
     },
   },
   aiProvider: raw.AI_PROVIDER,
+  features: {
+    community: raw.COMMUNITY_ENABLED,
+  },
   bunnyStream: {
     libraryId: raw.BUNNY_STREAM_LIBRARY_ID,
     apiKey: raw.BUNNY_STREAM_API_KEY,

@@ -33,6 +33,7 @@
  */
 import express, { Router } from 'express';
 import { authenticate } from '../../middleware/authenticate';
+import { requireCommunityEnabled } from '../../middleware/featureFlags';
 import { authRateLimiter } from '../../middleware/rateLimit';
 import { validate } from '../../middleware/validate';
 import { ALLOWED_DOCUMENT_MIME_TYPES, TUTOR_DOC_MAX_BYTES } from '../tutors/tutor-documents.service';
@@ -84,6 +85,8 @@ router.put(
 );
 
 // Neighbourhood circles near the parent's profile PIN code (active circles only)
+// Neighbourhood circles, their feed, meetups and notifications: 503 while COMMUNITY_ENABLED=false.
+router.use(['/me/circles', '/me/meetups', '/me/notifications', '/me/community-guidelines'], requireCommunityEnabled);
 router.get('/me/circles', authenticate('parent'), myCircles);
 router.post('/me/circles/:circleId/join', authenticate('parent'), validate({ params: circleIdParams }), joinCircle);
 router.post('/me/circles/:circleId/leave', authenticate('parent'), validate({ params: circleIdParams }), leaveCircle);
